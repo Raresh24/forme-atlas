@@ -1,0 +1,21 @@
+export default {
+id:'editorial-magazine', name:['Revistă Editorială','Editorial Magazine'], al:'editorial,magazine,serif,long read,print inspired,revista,publishing',
+desc:[`Ritm de revistă: titluri cu serife, coloane, litere ornamentale și citate pull-quote. Conținutul e tratat ca publicație.`,`Magazine rhythm: serif headlines, columns, drop caps and pull quotes. Content is treated as a publication.`],
+cats:'editorial,luxury', tags:[`serife,coloane,literă ornamentală,pull-quote,fotografie mare,ritm vertical`,`serifs,columns,drop cap,pull quote,large photography,vertical rhythm`],
+cx:2, mo:1, ix:2, th:'light', mood:'mono', proj:'blog,portfolio,education,landing',
+pros:[`Lectură plăcută;Credibilitate;Se potrivește cu fotografia`,`Pleasant reading;Credibility;Pairs well with photography`],
+cons:[`Cere conținut bun;Mai puțin potrivit pentru aplicații`,`Needs strong content;Less suited to apps`],
+pal:['#FAF7F2','#FFFFFF','#1A1816','#B3261E','#1A1816','#6B655C'],
+font:{d:'Playfair Display',dw:800,b:'Source Serif 4',bw:400,df:'serif',bf:'serif'},
+dna:{sc:[18,1.414],r:'0',bd:'1px solid #1A1816',sh:'none',tex:[`Hârtie caldă plată; linii subțiri și duble pentru separare`,`Flat warm paper; thin and double rules for separation`],sp:8,grid:[`Text pe 2–3 coloane cu gutter de 32px, imagini care ies din coloană`,`Text on 2–3 columns with 32px gutters, images breaking out of the column`],dur:'240ms',ease:'ease-out',comps:'Masthead,Drop cap,Pull quote,Byline,Caption',st:[`hover: linkul primește subliniere roșie; focus: contur de 2px; cititul păstrează poziția`,`hover: links get a red underline; focus: 2px outline; reading position is preserved`]},
+lay:'editorial', shape:'sharp', dens:4, expr:6, orig:5, sim:'swiss-grid,noir-cinematic,botanical-earth', cov:'3/4',
+bp:{comp:[`Un masthead cu titlu mare, o linie dublă, apoi un articol pe două coloane cu literă ornamentală, citat decupat și imagine pe toată lățimea.`,`A masthead with a large title and a double rule, then a two-column article with a drop cap, a pull quote and a full-bleed image.`],
+type:[`Playfair Display 800 la 48–96px pentru titluri, Source Serif 4 la 18–19px pentru text (line-height 1.65), legende în small-caps.`,`Playfair Display 800 at 48–96px for headlines, Source Serif 4 at 18–19px for text (line-height 1.65), small-caps captions.`],
+color:[`Hârtie crem, cerneală aproape neagră și un singur roșu de revistă pentru litere ornamentale și linii.`,`Cream paper, near-black ink and one magazine red for drop caps and rules.`],
+img:[`Fotografii mari, editoriale, cu legende; decupaje drepte, fără colțuri rotunjite.`,`Large editorial photographs with captions; straight crops, no rounded corners.`],
+nav:[`Navigare în masthead cu rubrici (Cultură, Design, Tehnologie) și o bară de progres a lecturii; pe telefon, meniu cu rubrici pe rânduri.`,`Masthead navigation with sections (Culture, Design, Tech) and a reading progress bar; sectioned menu rows on phones.`],
+mot:[`Aproape static; imaginile apar cu un fade de 240ms; bara de progres urmărește derularea.`,`Almost static; images fade in over 240ms; the progress bar follows scroll.`],
+ix:[`Mod de lectură: mărime text și număr de coloane controlabile; hover pe pull-quote evidențiază pasajul; bară de progres.`,`Reading mode: adjustable text size and column count; pull-quote hover highlights the passage; progress bar.`],
+avoid:[`Sans-serif pentru textul lung, carduri cu umbre, culori multiple, animații decorative, linii de text peste 75 de caractere.`,`Sans-serif for long text, shadowed cards, multiple colours, decorative animation, lines longer than 75 characters.`]},
+resp:[`Desktop: 3 coloane de text. Tabletă: 2 coloane. Telefon: o coloană de 18px, litera ornamentală rămâne, pull-quote pe toată lățimea.`,`Desktop: three text columns. Tablet: two. Phone: one 18px column, drop cap kept, full-width pull quote.`]
+};

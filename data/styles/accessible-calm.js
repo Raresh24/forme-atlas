@@ -1,0 +1,21 @@
+export default {
+id:'accessible-calm', name:['Calm Accesibil','Accessible Calm'], al:'accessible,a11y,calm ui,inclusive design,wcag,hyperlegible,design incluziv',
+desc:[`Contrast ridicat, ținte mari, text clar și mișcare minimă. Liniștea vine din predictibilitate, nu din decor.`,`High contrast, large targets, clear text and minimal motion. Calm comes from predictability, not decoration.`],
+cats:'minimal,soft', tags:[`contrast AAA,ținte mari,coloană unică,erori clare,mișcare redusă`,`AAA contrast,large targets,single column,clear errors,reduced motion`],
+cx:1, mo:1, ix:3, th:'both', mood:'pastel', proj:'education,saas,blog,shop,landing',
+pros:[`Folosibil de toată lumea;Încredere și claritate;Cost redus de întreținere`,`Usable by everyone;Trust and clarity;Low maintenance cost`],
+cons:[`Mai puțin spectaculos;Cere conținut bine scris`,`Less spectacular;Needs well-written content`],
+pal:['#F2E8D5','#FFFCF5','#1F2933','#0B6E4F','#1D4E89','#52606D'], palDark:['#14181C','#1D2329','#EDEFF2','#5BD6A5','#8DB8F0','#A9B4BF'],
+font:{d:'Atkinson Hyperlegible',dw:700,b:'Atkinson Hyperlegible',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[18,1.2],r:'12px',bd:'2px solid #1F2933',sh:'none',tex:[`Fără texturi; suprafețe plate cu borduri vizibile`,`No textures; flat surfaces with visible borders`],sp:8,grid:[`Coloană unică de 680px, spațiere verticală de 24–32px`,`Single 680px column with 24–32px vertical spacing`],dur:'150ms',ease:'ease-out',comps:'Field with hint,Inline error,Large button,Text-size control,Skip link',st:[`focus: inel de 3px cu offset 2px; eroare: iconiță + text + bordură; hover: doar schimbare de culoare`,`focus: 3px ring with 2px offset; error: icon + text + border; hover: colour change only`]},
+lay:'stack', shape:'round', dens:2, expr:2, orig:2, sim:'wabi-sabi-minimal,command-palette-saas', cov:'3/4',
+bp:{comp:[`O singură coloană: titlu, explicație scurtă, apoi formular cu etichete deasupra câmpurilor și un panou de ajutor lipit sub fiecare câmp.`,`One column: heading, short explanation, then a form with labels above fields and a help line attached below each field.`],
+type:[`Atkinson Hyperlegible 18px corp (line-height 1.6), titluri 700 la 32–44px; fără majuscule lungi sau italic pe paragrafe.`,`Atkinson Hyperlegible 18px body (line-height 1.6), 700 headings at 32–44px; no long uppercase or italic paragraphs.`],
+color:[`Fundal cald, text gri-albastru închis (contrast 13:1), verde pădure pentru acțiuni, albastru pentru linkuri; erorile folosesc și text, nu doar roșu.`,`Warm ground, deep blue-grey text (13:1 contrast), forest green for actions, blue for links; errors use text, not only red.`],
+img:[`Ilustrații simple cu text alternativ; fotografii cu subiect clar; fără text în imagini.`,`Simple illustrations with alt text; photography with a clear subject; no text baked into images.`],
+nav:[`Link „Sari la conținut”, bară simplă cu trei destinații și etichete text; breadcrumb unde e nevoie.`,`A “Skip to content” link, a simple bar with three labelled destinations; breadcrumbs where needed.`],
+mot:[`Doar tranziții de 150ms pe culoare și contur; animațiile esențiale se opresc cu prefers-reduced-motion.`,`Only 150ms colour and outline transitions; essential animations stop under prefers-reduced-motion.`],
+ix:[`Verificare de formular cu mesaje clare și focus mutat pe prima eroare; control pentru mărimea textului; mod luminos/întunecat.`,`Form validation with clear messages and focus moved to the first error; a text-size control; light/dark mode.`],
+avoid:[`Ținte sub 44px, culoare ca unic indiciu, placeholder în loc de etichetă, auto-play, timeout-uri scurte.`,`Targets under 44px, colour as the only cue, placeholders instead of labels, autoplay, short timeouts.`]},
+resp:[`Desktop: coloană de 680px centrată cu ajutor lateral. Tabletă: aceeași coloană. Telefon: margini de 16px, butoane pe toată lățimea, text 18px menținut.`,`Desktop: centred 680px column with side help. Tablet: the same column. Phone: 16px margins, full-width buttons, 18px text kept.`]
+};

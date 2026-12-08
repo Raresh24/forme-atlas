@@ -1,0 +1,21 @@
+export default {
+id:'rpg-quest-ui', name:['Quest UI (RPG)','RPG Quest UI'], al:'rpg,quest log,fantasy ui,inventory,game ui,medieval,gamified dashboard,stats',
+desc:[`Jurnal de misiuni, inventar și bare de statistici într-un decor de pergament și lemn. Munca devine o aventură.`,`A quest log, inventory and stat bars in a parchment-and-wood setting. Work becomes an adventure.`],
+cats:'game,retro,craft', tags:[`jurnal de misiuni,inventar,bare de statistici,pergament,ornamente,progres`,`quest log,inventory,stat bars,parchment,ornaments,progression`],
+cx:4, mo:3, ix:5, th:'dark', mood:'earth', proj:'game,education,dashboard,portfolio',
+pros:[`Gamificare naturală;Foarte clar pentru progres;Imersiv`,`Natural gamification;Very clear progress;Immersive`],
+cons:[`Tematic îngust;Mult asset grafic`,`Thematically narrow;Heavy on graphic assets`],
+pal:['#2A1F14','#3B2D1E','#F3E3C3','#E0A526','#6BBF59','#C2AD87'], x:['#B3412E'],
+font:{d:'MedievalSharp',dw:400,b:'Alegreya Sans',bw:400,df:'serif',bf:'sans'},
+dna:{sc:[17,1.25],r:'6px',bd:'3px double #C2AD87',sh:'0 6px 0 #140E08',tex:[`Pergament cu fibre, margini arse, ramă de lemn cu nituri, ornamente de colț`,`Fibrous parchment, burnt edges, a riveted wooden frame, corner ornaments`],sp:8,grid:[`Trei panouri: jurnal de misiuni (stânga), scenă/hartă (centru), inventar (dreapta)`,`Three panels: quest log (left), scene/map (centre), inventory (right)`],dur:'220ms',ease:'cubic-bezier(.3,1.2,.5,1)',comps:'Quest card,Inventory slot,Stat bar,Tooltip,Dialogue box',st:[`hover: slotul se luminează aurit și apare tooltip; active: obiectul se echipează; focus: contur auriu`,`hover: slot glows gold and a tooltip appears; active: item equips; focus: gold outline`]},
+lay:'grid', shape:'sharp', dens:4, expr:7, orig:6, sim:'pixel-art,art-deco-luxe,retro-desktop', cov:'4/3',
+bp:{comp:[`Trei panouri: jurnal de misiuni cu pași bifabili, o hartă centrală cu marcaje și un inventar 4×3 cu bare de statistici dedesubt.`,`Three panels: a quest log with checkable steps, a central map with markers and a 4×3 inventory with stat bars beneath.`],
+type:[`MedievalSharp la 28–56px pentru titluri, Alegreya Sans 18px pentru text; majuscule pentru etichete de statistici.`,`MedievalSharp at 28–56px for titles, Alegreya Sans 18px for text; capitals for stat labels.`],
+color:[`Lemn întunecat, pergament cald, auriu pentru accent, verde pentru viață, roșu-cărămiziu pentru pericol.`,`Dark wood, warm parchment, gold accent, green for health, brick red for danger.`],
+img:[`Pictograme de obiecte desenate original (sabie, poțiune, cheie), hartă ilustrată; fără IP existent.`,`Original object icons (sword, potion, key), an illustrated map; no existing IP.`],
+nav:[`File de jurnal și un meniu de „taverna”; tastele I, Q, M deschid inventar, misiuni, hartă; pe telefon, tab-uri jos.`,`Journal tabs and a “tavern” menu; the I, Q, M keys open inventory, quests, map; bottom tabs on phones.`],
+mot:[`Ridicare de 220ms a slotului, bare de statistici care se umplu 600ms, text de dialog literă cu literă.`,`220ms slot lift, stat bars filling over 600ms, typewriter dialogue text.`],
+ix:[`Inventar real: echipezi obiecte care schimbă statisticile; misiuni bifabile cu recompense; tooltip-uri cu detalii.`,`A working inventory: equip items that change stats; checkable quests with rewards; detail tooltips.`],
+avoid:[`Personaje sau simboluri din jocuri existente, texturi grele sub text, culori neon, tipografie fantasy ilizibilă la corp mic.`,`Characters or symbols from existing games, heavy textures under text, neon colour, fantasy type illegible at body size.`]},
+resp:[`Desktop: trei panouri. Tabletă: două panouri + tab pentru al treilea. Telefon: un panou pe ecran cu tab-bar jos.`,`Desktop: three panels. Tablet: two panels plus a tab for the third. Phone: one panel per screen with a bottom tab bar.`]
+};

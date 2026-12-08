@@ -1,0 +1,21 @@
+export default {
+id:'terminal-tui', name:['Terminal / TUI','Terminal / TUI'], al:'terminal,cli,tui,console,command line,hacker,ascii,monospace ui',
+desc:[`Interfață de terminal: text monospațiat, panouri cu cadre ASCII și comenzi. Totul se face din tastatură.`,`A terminal interface: monospace text, ASCII-framed panes and commands. Everything works from the keyboard.`],
+cats:'technical,retro', tags:[`monospațiat,cadre ASCII,comenzi,cursor blocat,verde fosfor,tastatură`,`monospace,ASCII frames,commands,block cursor,phosphor green,keyboard-first`],
+cx:2, mo:1, ix:5, th:'dark', mood:'mono', proj:'portfolio,saas,dashboard,blog,game',
+pros:[`Autentic pentru dezvoltatori;Foarte ușor ca greutate;Excelent pentru documentație`,`Authentic for developers;Extremely light;Great for documentation`],
+cons:[`Intimidant pentru publicul larg;Grafica e limitată`,`Intimidating for a broad audience;Limited graphics`],
+pal:['#0C0F0A','#141A10','#CFE8C0','#7CFF6B','#FFB000','#86A07A'],
+font:{d:'VT323',dw:400,b:'IBM Plex Mono',bw:400,df:'mono',bf:'mono'},
+dna:{sc:[15,1.2],r:'0',bd:'1px solid #3A5A2E',sh:'none',tex:[`Linii de scanare 4%, strălucire fosfor pe text, cadre cu caractere box-drawing`,`4% scanlines, phosphor glow on text, frames drawn with box-drawing characters`],sp:8,grid:[`Grilă de caractere (ch): panouri de 40–80ch, linie de 1.5`,`Character grid (ch): 40–80ch panes, 1.5 line height`],dur:'0ms',ease:'steps(1, end)',comps:'Prompt,Pane,Status line,Command palette,ASCII table',st:[`focus: cursor bloc intermitent; hover: inversare culori; comenzile răspund imediat`,`focus: blinking block cursor; hover: colour inversion; commands respond instantly`]},
+lay:'grid', shape:'sharp', dens:5, expr:3, orig:5, sim:'dark-futuristic,retro-desktop,command-palette-saas', cov:'16/10',
+bp:{comp:[`Două panouri cu cadre ASCII: stânga o listă de fișiere/proiecte, dreapta un terminal cu prompt activ; o linie de stare jos.`,`Two ASCII-framed panes: a file/project list on the left, a terminal with an active prompt on the right; a status line below.`],
+type:[`IBM Plex Mono 15px pentru tot textul, VT323 pentru titluri mari; line-height 1.5; fără altă familie de fonturi.`,`IBM Plex Mono 15px for all text, VT323 for large headings; 1.5 line height; no other font family.`],
+color:[`Negru verzui, text verde-pal, accent verde fosfor și chihlimbar pentru avertismente; fără alte culori.`,`Green-black ground, pale green text, phosphor green accent and amber for warnings; no other colours.`],
+img:[`Fără fotografii: ASCII art, tabele, grafice cu bare din caractere.`,`No photography: ASCII art, tables, bar charts drawn with characters.`],
+nav:[`Comenzi (help, ls, cd, open) și scurtături de tastatură; un meniu ascuns se deschide cu „?”; pe telefon, butoane-comandă rapide.`,`Commands (help, ls, cd, open) and keyboard shortcuts; a hidden menu opens with “?”; quick command buttons on phones.`],
+mot:[`Fără tranziții; cursor intermitent la 1s; text care apare rând cu rând.`,`No transitions; 1s blinking cursor; text appearing line by line.`],
+ix:[`Terminal funcțional: help, ls, open, theme, clear, whoami; istoric cu săgeți; autocompletare cu Tab; teme de culoare.`,`A working terminal: help, ls, open, theme, clear, whoami; arrow-key history; Tab autocompletion; colour themes.`],
+avoid:[`Colțuri rotunjite, umbre, fonturi proporționale, imagini rastru, gradient, animații de tip „fade”.`,`Rounded corners, shadows, proportional fonts, raster images, gradients, fade animations.`]},
+resp:[`Desktop: două panouri. Tabletă: panourile se stivuiesc. Telefon: un singur panou, bară de comenzi rapide și tastatură virtuală de sistem.`,`Desktop: two panes. Tablet: stacked panes. Phone: a single pane, a quick-command bar and the system keyboard.`]
+};

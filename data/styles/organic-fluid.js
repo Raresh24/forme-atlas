@@ -1,0 +1,21 @@
+export default {
+id:'organic-fluid', name:['Organic Fluid','Organic Fluid'], al:'organic shapes,blob,fluid,liquid shapes,morphing,forme organice,curbe',
+desc:[`Forme care curg: blob-uri, margini ondulate și tranziții care se topesc una în alta. Nimic nu are colț drept.`,`Flowing forms: blobs, wavy edges and transitions that melt into each other. Nothing has a straight corner.`],
+cats:'organic,soft,playful', tags:[`blob-uri,margini ondulate,morphing SVG,culori acvatice,secțiuni curbe`,`blobs,wavy edges,SVG morphing,aquatic colour,curved sections`],
+cx:3, mo:4, ix:3, th:'light', mood:'pastel', proj:'landing,education,portfolio,blog',
+pros:[`Primitor și viu;Se potrivește cu bunăstarea și natura;Original`,`Welcoming and alive;Fits wellness and nature;Original`],
+cons:[`Dificil de aliniat cu conținut tabular;SVG-urile cer optimizare`,`Hard to align with tabular content;SVGs need optimisation`],
+pal:['#E8F6FA','#FFFFFF','#0D2B3A','#0891B2','#FF7A59','#4A6575'], x:['#B5E8F2'],
+font:{d:'Fraunces',dw:600,b:'DM Sans',bw:400,df:'serif',bf:'sans'},
+dna:{sc:[17,1.333],r:'60% 40% 55% 45% / 50% 60% 40% 50%',bd:'none',sh:'0 20px 40px rgba(8,145,178,.18)',tex:[`Blob-uri cu gradient acvatic, separatoare-val SVG între secțiuni`,`Gradient aquatic blobs, SVG wave dividers between sections`],sp:8,grid:[`Compoziție fluidă pe 8 coloane; imaginile ies din cadru prin forme`,`Fluid composition on 8 columns; images break the frame through shapes`],dur:'700ms',ease:'cubic-bezier(.5,0,.2,1)',comps:'Morph blob,Wave divider,Ripple button,Fluid card,Orbit chip',st:[`hover: forma se transformă (morph) și apare un ondulat; active: ripple din punctul atingerii`,`hover: shape morphs and a ripple appears; active: ripple from the touch point`]},
+lay:'stack', shape:'organic', dens:2, expr:8, orig:7, sim:'botanical-earth,aurora-gradient,claymorphism', cov:'3/4',
+bp:{comp:[`Un blob mare animat în spatele titlului, secțiuni separate de valuri SVG și carduri cu contur organic care se suprapun.`,`A large animated blob behind the headline, sections divided by SVG waves and cards with organic outlines that overlap.`],
+type:[`Fraunces 600 cu aspect moale la 44–72px, DM Sans 17px pentru text; linii de text scurte (60 de caractere).`,`Soft-looking Fraunces 600 at 44–72px, 17px DM Sans text; short line lengths (60 characters).`],
+color:[`Albastru-apă foarte deschis, turcoaz profund pentru accent, corai pentru acțiuni; text bleumarin închis.`,`Very light water blue, deep teal accent, coral for actions; deep navy text.`],
+img:[`Fotografii decupate în forme de blob; ilustrații cu linii curbe; fără colțuri drepte.`,`Photos cropped into blobs; curved-line illustrations; no right-angle corners.`],
+nav:[`Meniu-pastilă ondulat; elementul activ e o „picătură” care alunecă; pe telefon, meniu care se extinde dintr-un blob.`,`A wavy pill menu; the active item is a “droplet” that slides; a menu that expands out of a blob on phones.`],
+mot:[`Morphing lent de 700ms, unde care se propagă, blob-uri care plutesc 12–20s.`,`Slow 700ms morphing, propagating ripples, blobs drifting over 12–20s.`],
+ix:[`Slider care schimbă forma blob-ului; ripple la click; picătură de navigare; pagini care se topesc una în alta.`,`A slider that reshapes the blob; click ripples; a navigation droplet; pages that melt into each other.`],
+avoid:[`Colțuri drepte, tabele dense, blob-uri sub text lung, animații rapide, mai mult de două forme mari pe ecran.`,`Right-angle corners, dense tables, blobs under long text, fast animation, more than two large shapes per screen.`]},
+resp:[`Desktop: blob mare + text pe 6 coloane. Tabletă: blob mai mic. Telefon: o coloană, valuri mai joase și blob de 60vw.`,`Desktop: large blob plus six-column text. Tablet: smaller blob. Phone: one column, lower waves and a 60vw blob.`]
+};

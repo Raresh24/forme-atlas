@@ -1,0 +1,60 @@
+import { $, $$, esc, t, lang, L, store, toast, STYLES, BY_ID, styleName, imgs, pic, goto, debounce } from '../core.js';
+const PRESETS = [[375, 812, '375'], [768, 1024, '768'], [1280, 800, '1280'], [1920, 1080, '1920']];
+const TRIG_HELP = () => t('Click or focus an element outlined in pink. It shows what it does without running it.', 'Fă click sau focalizează un element conturat cu roz. Îți arată ce face, fără să-l execute.');
+function index(host) {
+  host.innerHTML = `<div class="wrap pg"><header><div><h1>Live Style Playground</h1><p>${t('Forty working mini-sites, each in a sandboxed frame with an intro, components and an exercise. Pick one to open it.', 'Patruzeci de mini-site-uri funcționale, fiecare într-un frame izolat, cu intro, componente și exercițiu. Alege unul ca să-l deschizi.')}</p></div></header><div class="cols">${STYLES.map(s => `<a class="colcard" href="#/play/${s.id}" style="text-decoration:none;display:block"><div class="mos" style="grid-template-columns:1fr;grid-auto-rows:150px"><div>${pic(imgs(s.id)?.cover, { alt: styleName(s) })}</div></div><div class="b"><b style="font:500 20px var(--serif)">${String(s.n).padStart(2, '0')} · ${esc(styleName(s))}</b></div></a>`).join('')}</div></div>`;
+}
+export default async function (host, { parts }) {
+  const s = BY_ID[parts[0]]; if (!s) return index(host);
+  store.set('last', { id: s.id, path: 'play/' + s.id, label: { ro: 'playground', en: 'playground' } });
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches; const saved = store.get('pg', {});
+  const st = { w: saved.w || 1280, h: saved.h || 800, anim: saved.anim ?? !reduce, theme: '', insp: false, full: false, ...{} };
+  const i = STYLES.indexOf(s), prev = STYLES[(i + STYLES.length - 1) % STYLES.length], next = STYLES[(i + 1) % STYLES.length]; const hasDark = !!s.palDark || s.themes.length > 1;
+  host.innerHTML = `<div class="wrap pg" style="padding-top:18px"><header style="margin-bottom:12px"><div><p class="eyebrow"><a href="#/s/${s.id}">← ${esc(styleName(s))}</a> · ${String(s.n).padStart(2, '0')}/${STYLES.length}</p><h1 style="font-size:clamp(30px,4vw,52px)">${esc(styleName(s))} · Playground</h1></div><div class="row"><a class="btn sm" href="#/play/${prev.id}" rel="prev">← ${esc(styleName(prev))}</a><a class="btn sm" href="#/play/${next.id}" rel="next">${esc(styleName(next))} →</a></div></header>
+  <div class="pgd"><div><div class="lab-bar" role="toolbar" aria-label="${t('Responsive lab', 'Responsive Lab')}"><span class="seg" role="group" aria-label="${t('Presets', 'Presetări')}">${PRESETS.map(p => `<button data-pre="${p[0]}" aria-pressed="false">${p[2]}</button>`).join('')}</span><label class="f" style="flex-direction:row;align-items:center;gap:6px"><span class="sr">${t('Width in pixels', 'Lățime în pixeli')}</span><input class="inp" id="wi" type="number" inputmode="numeric" min="280" max="3840" step="1" style="width:92px" aria-describedby="werr"><span class="muted mono" style="font-size:12px">px</span></label><button class="btn sm" id="orient" aria-pressed="false">⟳ ${t('Rotate', 'Rotește')}</button><button class="btn sm" id="vr">${t('Reset viewport', 'Resetează viewport')}</button><button class="btn sm" id="dr">${t('Reset demo', 'Resetează demo')}</button><button class="btn sm" id="fs">⛶ ${t('Fullscreen', 'Ecran complet')}</button><span class="readout" id="ro" aria-live="polite"></span></div><p id="werr" class="muted" style="font-size:12.5px;margin:0 0 8px;min-height:1em;color:var(--acc)"></p>
+   <div class="stage" id="stage"><div class="frame-wrap" id="fw"><iframe id="fr" title="${esc(styleName(s))} demo" sandbox="allow-scripts allow-same-origin allow-forms" loading="lazy"></iframe><div class="rh" id="rh" role="separator" aria-orientation="vertical" aria-label="${t('Resize handle', 'Mâner de redimensionare')}" tabindex="0"></div></div></div></div>
+  <aside class="stackv" style="gap:14px"><div class="panel stackv"><h3>${t('Zones', 'Zone')}</h3><div class="zones" role="group"><button class="btn sm" data-z="intro">${t('Intro', 'Intro')}</button><button class="btn sm" data-z="components">${t('Components', 'Componente')}</button><button class="btn sm" data-z="exercise">${t('Exercise', 'Exercițiu')}</button></div>
+   <label class="row" style="gap:8px"><input type="checkbox" id="an" ${st.anim ? 'checked' : ''}> ${t('Animations', 'Animații')}</label>${reduce ? `<p class="muted" style="margin:0;font-size:12.5px">${t('Your system asks for reduced motion, so animations start off.', 'Sistemul tău cere mișcare redusă, deci animațiile pornesc dezactivate.')}</p>` : ''}
+   <div class="f"><span class="muted" style="font-size:13px">${t('Theme', 'Temă')}</span><div class="opt" role="radiogroup" id="th">${[['', t('Default', 'Implicită')], ['light', t('Light', 'Deschis')], ['dark', t('Dark', 'Întunecat')]].map(([v, l]) => `<button role="radio" data-th="${v}" aria-checked="${v === ''}" ${v && !hasDark ? 'disabled' : ''}>${l}</button>`).join('')}</div>${hasDark ? '' : `<span class="muted" style="font-size:12px">${t('This style has no dark variant.', 'Acest stil nu are variantă întunecată.')}</span>`}</div></div>
+  <div class="panel stackv"><h3>Interaction Inspector</h3><label class="row" style="gap:8px"><input type="checkbox" id="in"> ${t('Inspect mode', 'Mod inspecție')}</label><div id="ix" class="insp muted">${TRIG_HELP()}</div></div>
+  <div class="panel stackv"><h3>${t('Use this style', 'Folosește stilul')}</h3><a class="btn primary" href="#/s/${s.id}">${t('Copy prompt', 'Copiază promptul')}</a><a class="btn" href="#/dna/${s.id}">Design DNA</a><a class="btn" href="#/builder/${s.id}">Builder</a><a class="btn ghost" href="demos/${s.id}.html" target="_blank" rel="noopener">${t('Open demo alone ↗', 'Deschide demo-ul separat ↗')}</a></div></aside></div></div>`;
+  const fr = $('#fr'), fw = $('#fw'), stage = $('#stage'); let zones = [], measured = null;
+  const send = m => { try { fr.contentWindow?.postMessage({ forme: 1, ...m }, location.origin); } catch {} };
+  const conf = () => send({ type: 'config', lang, theme: st.theme, motion: st.anim ? 'on' : 'off', inspector: st.insp });
+  const url = () => `demos/${s.id}.html?lang=${lang}&motion=${st.anim ? 'on' : 'off'}${st.theme ? '&theme=' + st.theme : ''}`;
+  function fit() {
+    const full = document.fullscreenElement === stage || stage.classList.contains('full'); const aw = stage.clientWidth - (full ? 0 : 24), ah = full ? stage.clientHeight : Infinity;
+    const sc = Math.min(1, aw / st.w, full ? ah / st.h : 1); fw.style.width = st.w * sc + 'px'; fw.style.height = st.h * sc + 'px'; fr.style.width = st.w + 'px'; fr.style.height = st.h + 'px'; fr.style.transformOrigin = '0 0'; fr.style.transform = `scale(${sc})`;
+    $('#ro').textContent = `${t('Real width', 'Lățime reală')} ${st.w}px · ${t('scale', 'scală')} ${Math.round(sc * 100)}%${measured != null && measured !== st.w ? ` · ${t('frame reports', 'frame raportează')} ${measured}px` : ''}`;
+    $('#wi').value = st.w; $$('[data-pre]').forEach(b => b.setAttribute('aria-pressed', +b.dataset.pre === st.w || +b.dataset.pre === st.h)); store.set('pg', { w: st.w, h: st.h, anim: st.anim });
+  }
+  function setW(w, h) { w = Math.round(+w); if (!Number.isFinite(w) || w < 280 || w > 3840) { $('#werr').textContent = t('Width must be a whole number between 280 and 3840.', 'Lățimea trebuie să fie un număr întreg între 280 și 3840.'); $('#wi').setAttribute('aria-invalid', 'true'); return false; } $('#werr').textContent = ''; $('#wi').removeAttribute('aria-invalid'); st.w = w; st.h = h || (w < 600 ? 812 : w < 1000 ? 1024 : 800); fit(); return true; }
+  const onMsg = e => { if (e.source !== fr.contentWindow || e.origin !== location.origin) return; const d = e.data; if (!d || d.forme !== 1) return;
+    if (d.type === 'ready') { zones = Array.isArray(d.zones) ? d.zones : []; $$('[data-z]').forEach(b => b.disabled = !zones.includes(b.dataset.z)); conf(); }
+    else if (d.type === 'viewport' && Number.isFinite(d.w)) { measured = d.w; fit(); }
+    else if (d.type === 'ix' && d.info) { const i = d.info, a = i.anim || {}; $('#ix').innerHTML = `<dl><dt>${t('Element', 'Element')}</dt><dd>${esc(String(i.name).slice(0, 80))}</dd><dt>${t('Purpose', 'Rol')}</dt><dd>${esc(String(i.purpose).slice(0, 200))}</dd><dt>${t('Trigger', 'Declanșator')}</dt><dd>${esc(String(i.type).slice(0, 60))}</dd><dt>${t('Motion', 'Mișcare')}</dt><dd>${a.kind === 'none' ? t('no CSS transition or animation', 'fără tranziție sau animație CSS') : esc(`${a.kind} · ${a.dur} · ${a.ease} · ${a.what}`.slice(0, 200))}</dd></dl>`; } };
+  window.addEventListener('message', onMsg);
+  fr.addEventListener('load', () => { if (!zones.length) setTimeout(conf, 50); });
+  fetch(`demos/${s.id}.html`, { method: 'HEAD' }).then(r => { if (!r.ok) throw 0; fr.src = url(); }).catch(() => { fw.innerHTML = `<div class="empty" style="background:var(--card);height:100%;display:grid;place-content:center"><h3>${t('Demo not available', 'Demo indisponibil')}</h3><p class="muted">demos/${s.id}.html</p></div>`; });
+  const root = host.firstElementChild;
+  root.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+    if (b.dataset.pre) { const p = PRESETS.find(x => x[0] === +b.dataset.pre); const land = $('#orient').getAttribute('aria-pressed') === 'true'; setW(land ? p[1] : p[0], land ? p[0] : p[1]); }
+    else if (b.id === 'orient') { const on = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', on); const w = st.w; st.w = st.h; st.h = w; fit(); }
+    else if (b.id === 'vr') { $('#orient').setAttribute('aria-pressed', 'false'); setW(1280, 800); }
+    else if (b.id === 'dr') { zones = []; measured = null; fr.src = url(); toast(t('Demo reset', 'Demo resetat')); }
+    else if (b.id === 'fs') { if (document.fullscreenElement) document.exitFullscreen(); else if (stage.requestFullscreen) stage.requestFullscreen().catch(() => { stage.classList.add('full'); fit(); }); else { stage.classList.add('full'); fit(); } }
+    else if (b.dataset.z) send({ type: 'go', zone: b.dataset.z });
+    else if (b.dataset.th !== undefined && !b.disabled) { st.theme = b.dataset.th; $$('[data-th]').forEach(x => x.setAttribute('aria-checked', x === b)); conf(); }
+  });
+  $('#wi').addEventListener('change', e => setW(e.target.value)); $('#wi').addEventListener('keydown', e => { if (e.key === 'Enter') setW(e.target.value); });
+  $('#an').onchange = e => { st.anim = e.target.checked; conf(); fit(); }; $('#in').onchange = e => { st.insp = e.target.checked; conf(); $('#ix').innerHTML = st.insp ? TRIG_HELP() : `<span class="muted">${t('Inspect mode is off.', 'Modul inspecție este oprit.')}</span>`; };
+  const onFs = () => { if (!document.fullscreenElement) stage.classList.remove('full'); fit(); }; document.addEventListener('fullscreenchange', onFs);
+  const escKey = e => { if (e.key === 'Escape' && stage.classList.contains('full')) { stage.classList.remove('full'); fit(); } }; document.addEventListener('keydown', escKey);
+  let drag = null; const rh = $('#rh');
+  rh.addEventListener('pointerdown', e => { e.preventDefault(); rh.setPointerCapture(e.pointerId); const sc = fw.getBoundingClientRect().width / st.w; drag = { x: e.clientX, w: st.w, sc }; fr.style.pointerEvents = 'none'; });
+  rh.addEventListener('pointermove', e => { if (!drag) return; const w = Math.max(280, Math.min(3840, Math.round(drag.w + (e.clientX - drag.x) / drag.sc))); st.w = w; fit(); });
+  const endDrag = () => { drag = null; fr.style.pointerEvents = ''; }; rh.addEventListener('pointerup', endDrag); rh.addEventListener('pointercancel', endDrag);
+  rh.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { e.preventDefault(); setW(st.w + (e.key === 'ArrowRight' ? 10 : -10) * (e.shiftKey ? 5 : 1), st.h); } });
+  const ro = new ResizeObserver(debounce(fit, 30)); ro.observe(stage); fit();
+  return () => { window.removeEventListener('message', onMsg); document.removeEventListener('fullscreenchange', onFs); document.removeEventListener('keydown', escKey); ro.disconnect(); fr.src = 'about:blank'; fr.remove(); };
+}

@@ -1,0 +1,21 @@
+export default {
+id:'comic-halftone', name:['Comic Halftone','Comic Halftone'], al:'comic,pop art,halftone,graphic novel,speech bubble,benzi desenate,ben-day',
+desc:[`Panouri de benzi desenate, puncte de tramă, onomatopee și baloane de dialog. Povestea se citește pe cadre.`,`Comic panels, halftone dots, onomatopoeia and speech bubbles. The story is read frame by frame.`],
+cats:'playful,bold,craft', tags:[`panouri,tramă cu puncte,balon de dialog,onomatopee,contururi negre`,`panels,halftone dots,speech bubbles,onomatopoeia,black outlines`],
+cx:3, mo:3, ix:3, th:'light', mood:'vivid', proj:'education,landing,blog,game,portfolio',
+pros:[`Narativ și expresiv;Se citește rapid;Foarte distinct`,`Narrative and expressive;Reads quickly;Highly distinct`],
+cons:[`Se obosește dacă e folosit pe tot site-ul;Ilustrații necesare`,`Tires when used site-wide;Requires illustration`],
+pal:['#FFF3C4','#FFFFFF','#14141E','#E71D36','#2EC4B6','#4A4A5E'], x:['#FFD400','#2D6BFF'],
+font:{d:'Bangers',dw:400,b:'Comic Neue',bw:700,df:'display',bf:'sans'},
+dna:{sc:[18,1.333],r:'0',bd:'4px solid #14141E',sh:'6px 6px 0 #14141E',tex:[`Tramă cu puncte (radial-gradient 6px), linii de mișcare, margini groase de cerneală`,`Halftone dots (6px radial-gradient), speed lines, thick ink borders`],sp:8,grid:[`Pagină de benzi desenate: grilă de panouri 3×3 cu panouri care ocupă 1–2 celule`,`Comic page: a 3×3 panel grid with panels spanning 1–2 cells`],dur:'180ms',ease:'cubic-bezier(.3,1.5,.5,1)',comps:'Panel,Speech bubble,Burst,Caption box,Halftone fill',st:[`hover: panoul se înclină 1°; active: apare un „POW!”; focus: contur galben`,`hover: panel tilts 1°; active: a “POW!” burst appears; focus: yellow outline`]},
+lay:'grid', shape:'sharp', dens:4, expr:9, orig:6, sim:'neo-brutalism,risograph-duotone,memphis-pop', cov:'4/3',
+bp:{comp:[`O pagină de 5–6 panouri de dimensiuni diferite, un titlu-explozie, un balon cu text și un panou final-cu-acțiune.`,`A page of five or six panels of different sizes, an explosive title, a bubble with text and a final call-to-action panel.`],
+type:[`Bangers pentru titluri și onomatopee la 40–96px, Comic Neue 700 pentru baloane la 17px; majuscule în baloane.`,`Bangers for titles and onomatopoeia at 40–96px, Comic Neue 700 for bubbles at 17px; capitals in bubbles.`],
+color:[`Galben-hârtie, roșu, turcoaz, albastru și negru de cerneală; puncte de tramă în culori primare.`,`Paper yellow, red, teal, blue and ink black; halftone dots in primary colours.`],
+img:[`Ilustrații vectoriale cu contur gros, fotografii transformate în tramă; efecte de viteză.`,`Thick-outline vector illustrations, photographs converted to halftone; speed effects.`],
+nav:[`Navigare prin pagini și panouri: săgeți în colțuri, numerotare pe pagină; pe telefon, panouri unul sub altul.`,`Navigation by pages and panels: corner arrows, page numbering; panels stacked on phones.`],
+mot:[`Panouri care intră cu un mic zoom (180ms); onomatopee care apar cu bounce; fără mișcare continuă.`,`Panels entering with a small zoom (180ms); onomatopoeia popping in with a bounce; no continuous motion.`],
+ix:[`Editor de baloane: scrii replica și alegi stilul (vorbit, gând, strigăt); panouri întoarse la click; efect POW la acțiune.`,`A speech-bubble editor: type the line and pick a style (speech, thought, shout); panels flipped on click; a POW effect on action.`],
+avoid:[`Gradiente fine, umbre moi, fonturi elegante, panouri aliniate perfect, tramă peste text lung.`,`Fine gradients, soft shadows, elegant fonts, perfectly aligned panels, halftone behind long text.`]},
+resp:[`Desktop: grilă 3×3 de panouri. Tabletă: 2 coloane. Telefon: panouri unul sub altul, baloanele rămân suprapuse parțial.`,`Desktop: 3×3 panel grid. Tablet: two columns. Phone: panels stacked, bubbles still partly overlapping.`]
+};

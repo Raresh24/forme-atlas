@@ -1,0 +1,21 @@
+export default {
+id:'neon-maximalism', name:['Neon Maximalism','Neon Maximalism'], al:'maximalism,neon,glitch,club,nightlife,loud design,rave,cyber pop',
+desc:[`Mai mult este mai mult: straturi, neon, text care pâlpâie și marquee-uri suprapuse. Un club noaptea, în browser.`,`More is more: layers, neon, flickering text and overlapping marquees. A club at night, in the browser.`],
+cats:'bold,futuristic,playful', tags:[`neon,straturi,glitch,marquee,suprapuneri,contrast maxim`,`neon,layers,glitch,marquee,overlaps,maximum contrast`],
+cx:4, mo:5, ix:3, th:'dark', mood:'neon', proj:'landing,portfolio,shop',
+pros:[`Impact maxim;Perfect pentru evenimente și muzică;Foarte memorabil`,`Maximum impact;Perfect for events and music;Highly memorable`],
+cons:[`Obositor, dificil de citit;Mișcare excesivă pentru unii utilizatori`,`Tiring, hard to read;Excess motion for some users`],
+pal:['#0A0A0A','#151515','#FFFFFF','#C6FF00','#FF2D95','#B0B0B0'], x:['#00E5FF','#7B2CFF'],
+font:{d:'Monoton',dw:400,b:'Rajdhani',bw:700,df:'display',bf:'sans'},
+dna:{sc:[18,1.5],r:'0',bd:'2px solid #C6FF00',sh:'0 0 12px #C6FF00, 0 0 36px rgba(198,255,0,.5)',tex:[`Glow multiplu pe text (text-shadow în 3 straturi), linii de scanare, grăunte`,`Triple-layer text glow (text-shadow), scanlines, grain`],sp:8,grid:[`Compoziție în straturi suprapuse; marquee-uri la unghi de −4°`,`Overlapping layered composition; marquees at −4°`],dur:'180ms',ease:'steps(3, end)',comps:'Neon sign,Marquee,Glitch title,Sticker burst,Flicker button',st:[`hover: pâlpâire de 180ms și inversare de culoare; focus: contur dublu neon`,`hover: 180ms flicker and colour invert; focus: double neon outline`]},
+lay:'layered', shape:'sharp', dens:5, expr:10, orig:8, sim:'synthwave-grid,kinetic-typography,anti-design-chaos,dark-futuristic', cov:'1/1',
+bp:{comp:[`Un semn neon uriaș în centru, trei marquee-uri suprapuse pe diagonală și stickere-explozie care ies din marginea ecranului.`,`A giant neon sign at centre, three overlapping diagonal marquees and sticker bursts breaking out of the screen edge.`],
+type:[`Monoton doar pentru titluri scurte la 48–120px, Rajdhani 700 pentru text la 18px; mai multe corpuri în același titlu.`,`Monoton only for short 48–120px titles, Rajdhani 700 at 18px for text; multiple sizes inside one title.`],
+color:[`Negru, lime acid, magenta; cyan și violet ca straturi secundare; text alb pur pentru lectură.`,`Black, acid lime, magenta; cyan and violet as secondary layers; pure white for reading text.`],
+img:[`Forme geometrice, stickere vectoriale, fotografii în duotone neon; fără imagini fine.`,`Geometric shapes, vector stickers, neon-duotone photographs; no delicate imagery.`],
+nav:[`Linkuri mari ca semne neon aprinse; un meniu complet-ecran cu marquee; pe telefon, buton-sticker mare.`,`Large links as lit neon signs; a full-screen menu with marquee; a large sticker button on phones.`],
+mot:[`Pâlpâiri în trepte, marquee continuu 12s, glitch de 180ms; toate dezactivate la prefers-reduced-motion.`,`Stepped flicker, 12s continuous marquee, 180ms glitch; all disabled under prefers-reduced-motion.`],
+ix:[`Constructor de semn neon: scrii textul, alegi culoarea și intensitatea pâlpâirii; stickere care explodează la click.`,`A neon-sign builder: type the text, pick the colour and flicker intensity; stickers that burst on click.`],
+avoid:[`Text lung pe straturi, mișcare fără oprire, mai mult de trei efecte pe un singur cuvânt, contrast mic pe text de lectură.`,`Long text on layers, motion with no off switch, more than three effects on one word, low contrast on reading text.`]},
+resp:[`Desktop: straturi complete. Tabletă: două marquee. Telefon: un marquee, semn neon la 90% lățime, stickere reduse.`,`Desktop: all layers. Tablet: two marquees. Phone: one marquee, neon sign at 90% width, fewer stickers.`]
+};

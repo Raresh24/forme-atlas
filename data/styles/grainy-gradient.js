@@ -1,0 +1,21 @@
+export default {
+id:'grainy-gradient', name:['Gradient cu Grăunte','Grainy Gradient'], al:'grain,noise gradient,film grain,textured gradient,gradient serif,warm grain',
+desc:[`Gradiente calde cu zgomot de film și o serifă elegantă. Digital, dar cu senzația unei fotografii pe hârtie.`,`Warm gradients with film grain and an elegant serif. Digital, yet with the feel of a photograph on paper.`],
+cats:'soft,editorial', tags:[`zgomot,gradiente calde,serif,aer,centrat,fotografic`,`grain,warm gradients,serif,air,centred,photographic`],
+cx:2, mo:2, ix:3, th:'light', mood:'pastel', proj:'portfolio,landing,blog,shop',
+pros:[`Cald și elegant;Se potrivește cu branduri creative;Ușor de generat`,`Warm and elegant;Fits creative brands;Easy to generate`],
+cons:[`Grăuntele cere optimizare;Gradientul devine zgomot pe ecrane slabe`,`Grain needs optimisation;Gradient turns to noise on weak screens`],
+pal:['#FBF3EA','#FFFFFF','#2A1A14','#E8553D','#7A5CFA','#6F5C52'], x:['#FFB36B','#F6D1C1'],
+font:{d:'Instrument Serif',dw:400,b:'Instrument Sans',bw:400,df:'serif',bf:'sans'},
+dna:{sc:[17,1.414],r:'24px',bd:'none',sh:'0 20px 50px rgba(232,85,61,.18)',tex:[`Zgomot SVG feTurbulence la 10–14% overlay peste gradiente radiale`,`SVG feTurbulence noise at 10–14% overlay over radial gradients`],sp:8,grid:[`Compoziție centrată, panouri late de 960px, mult spațiu vertical`,`Centred composition, 960px wide panels, generous vertical space`],dur:'420ms',ease:'cubic-bezier(.3,.7,.2,1)',comps:'Grain hero,Gradient card,Serif quote,Pill button,Marquee strip',st:[`hover: gradientul se mută, grăuntele rămâne fix; focus: contur închis de 2px`,`hover: the gradient shifts while grain stays fixed; focus: dark 2px outline`]},
+lay:'centered', shape:'round', dens:2, expr:8, orig:6, sim:'aurora-gradient,risograph-duotone,wabi-sabi-minimal', cov:'4/3',
+bp:{comp:[`Titlu serif mare în centru peste un gradient radial cald cu grăunte, un rând de trei carduri-gradient și o citare într-un panou lat.`,`A large serif title at centre over a warm radial gradient with grain, a row of three gradient cards and a quote in a wide panel.`],
+type:[`Instrument Serif 400 la 64–120px (italic pentru cuvinte-cheie), Instrument Sans 17px pentru text.`,`Instrument Serif 400 at 64–120px (italic for key words), Instrument Sans 17px for text.`],
+color:[`Piersică, coral, violet și crem; text maro-închis; fiecare card are propriul gradient radial.`,`Peach, coral, violet and cream; dark brown text; each card has its own radial gradient.`],
+img:[`Gradiente generate cu grăunte; fotografii cu lumină caldă și grăunte de film aplicat.`,`Generated gradients with grain; warm-light photographs with film grain applied.`],
+nav:[`Bară minimală cu logo serif și trei linkuri; la derulare devine pastilă; pe telefon, un meniu cu litere mari.`,`A minimal bar with a serif logo and three links; becomes a pill on scroll; a large-type menu on phones.`],
+mot:[`Gradiente care derivă lent (20–30s), reveal de 420ms; grăuntele este static ca să nu obosească.`,`Gradients drifting slowly (20–30s), 420ms reveals; grain is static to avoid fatigue.`],
+ix:[`Generator de gradient: alegi culori, mărimea grăuntelui și copiezi CSS; carduri cu gradient care urmărește cursorul.`,`A gradient generator: pick colours and grain amount, copy the CSS; cards whose gradient follows the pointer.`],
+avoid:[`Grăunte peste text mic, gradiente reci neonate, umbre dure, mai mult de trei culori într-un gradient, fonturi geometrice.`,`Grain over small text, cold neon gradients, hard shadows, more than three colours in a gradient, geometric fonts.`]},
+resp:[`Desktop: hero + trei carduri. Tabletă: carduri în două coloane. Telefon: o coloană, grăunte la 8% pentru performanță, titlu la 56px.`,`Desktop: hero plus three cards. Tablet: two-column cards. Phone: one column, 8% grain for performance, 56px title.`]
+};

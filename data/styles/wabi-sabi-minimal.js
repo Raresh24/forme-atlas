@@ -1,0 +1,21 @@
+export default {
+id:'wabi-sabi-minimal', name:['Wabi-Sabi Minimal','Wabi-Sabi Minimal'], al:'wabi-sabi,japandi,ma,zen,quiet minimal,japanese minimal,minimalism cald',
+desc:[`Spațiu gol folosit conștient, imperfecțiune caldă și ritm lent. Liniștea vine din ce lipsește.`,`Deliberately empty space, warm imperfection and a slow rhythm. Calm comes from what is missing.`],
+cats:'minimal,organic', tags:[`spațiu negativ,text vertical,pământuri calde,asimetrie liniștită,ritm lent`,`negative space,vertical text,warm earth tones,quiet asymmetry,slow rhythm`],
+cx:1, mo:1, ix:2, th:'both', mood:'earth', proj:'portfolio,blog,shop,landing',
+pros:[`Calm și rafinat;Foarte rapid;Pune conținutul în valoare`,`Calm and refined;Very fast;Makes content shine`],
+cons:[`Prea puțin pentru produse complexe;Cere imagini excelente`,`Too little for complex products;Demands excellent imagery`],
+pal:['#EFEBE4','#F7F4EE','#2B2824','#8C4A2F','#5B6B5A','#6E675E'], palDark:['#1B1916','#24211D','#EDE8DF','#D08A68','#9DB09B','#B2AA9D'],
+font:{d:'Cormorant Garamond',dw:500,b:'Karla',bw:400,df:'serif',bf:'sans'},
+dna:{sc:[17,1.333],r:'2px',bd:'1px solid rgba(43,40,36,.18)',sh:'none',tex:[`Hârtie caldă cu zgomot discret; o linie de cerneală imperfectă ca separator`,`Warm paper with faint grain; one imperfect ink line as divider`],sp:12,grid:[`Margini de 10–15% din lățime; conținut pe 5 din 12 coloane, mult aer`,`10–15% side margins; content on 5 of 12 columns, plenty of air`],dur:'900ms',ease:'cubic-bezier(.25,.1,.25,1)',comps:'Vertical title,Ink line,Quiet card,Slow reveal,Season switch',st:[`hover: opacitatea crește lent (900ms); focus: subliniere groasă; active: nicio animație agresivă`,`hover: opacity rises slowly (900ms); focus: thick underline; active: no aggressive animation`]},
+lay:'asym', shape:'organic', dens:1, expr:3, orig:6, sim:'accessible-calm,botanical-earth', cov:'3/4',
+bp:{comp:[`Un titlu vertical la dreapta, un singur paragraf scurt la stânga jos, o fotografie mare cu mult aer în jur și o linie de cerneală.`,`A vertical title on the right, one short paragraph bottom-left, one large photograph with generous air and a single ink line.`],
+type:[`Cormorant Garamond 500 la 40–72px (uneori vertical), Karla 16px pentru text; spațiere generoasă, fără majuscule groase.`,`Cormorant Garamond 500 at 40–72px (sometimes vertical), Karla 16px for text; generous spacing, no heavy capitals.`],
+color:[`Crem de hârtie, cărbune cald, ruginiu stins și verde-salvie; mod nocturn cu maro adânc.`,`Paper cream, warm charcoal, muted rust and sage green; a deep-brown night mode.`],
+img:[`O singură imagine pe ecran, fotografii naturale cu lumină moale, obiecte imperfecte; fără colaje.`,`One image per screen, natural photographs in soft light, imperfect objects; no collages.`],
+nav:[`Trei linkuri mici vertical pe margine; la derulare apar doar când e nevoie; pe telefon, un singur cuvânt „Meniu”.`,`Three small vertical links on the margin; they appear only when needed on scroll; a single word “Menu” on phones.`],
+mot:[`Reveal lent (900ms) și rare; fără parallax; dispoziția se schimbă cu sezonul, nu cu efecte.`,`Slow (900ms), rare reveals; no parallax; mood shifts with the season, not with effects.`],
+ix:[`Comutator de sezon care schimbă lent paleta; text care apare lent la derulare; sunet opțional de ceainic dezactivat implicit.`,`A season switch that slowly shifts the palette; text that surfaces slowly on scroll; an optional kettle sound off by default.`],
+avoid:[`Mai mult de un element focal pe ecran, culori saturate, carduri cu umbre, icon-uri decorative, mai mult de două fonturi.`,`More than one focal element per screen, saturated colour, shadowed cards, decorative icons, more than two typefaces.`]},
+resp:[`Desktop: margini largi, titlu vertical. Tabletă: margini de 8%. Telefon: titlul devine orizontal, o imagine pe ecran, margini de 20px.`,`Desktop: wide margins, vertical title. Tablet: 8% margins. Phone: the title turns horizontal, one image per screen, 20px margins.`]
+};

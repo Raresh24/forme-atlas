@@ -1,0 +1,21 @@
+export default {
+id:'immersive-3d', name:['3D Imersiv','Immersive 3D'], al:'3d web,css 3d,webgl look,3d scene,cube,perspective,obiecte 3d',
+desc:[`Obiecte și scene cu perspectivă reală, rotite cu mouse-ul sau degetul. Utilizatorul explorează în loc să deruleze.`,`Objects and scenes with real perspective, rotated by mouse or finger. Users explore instead of scrolling.`],
+cats:'immersive,futuristic', tags:[`perspectivă,rotație la drag,obiecte 3D,lumină,explorare`,`perspective,drag rotation,3D objects,lighting,exploration`],
+cx:5, mo:4, ix:5, th:'dark', mood:'vivid', proj:'portfolio,shop,game,landing',
+pros:[`Efect de wow;Excelent pentru produse;Interacțiune naturală`,`Wow factor;Great for products;Natural interaction`],
+cons:[`Cel mai costisitor stil;Accesibilitate dificilă fără alternative`,`Most expensive style;Accessibility needs fallbacks`],
+pal:['#14161B','#1E2128','#F2F0EA','#FF6B2C','#4DD0E1','#A4A8B3'], x:['#FFC83D'],
+font:{d:'Syne',dw:800,b:'DM Sans',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[16,1.333],r:'6px',bd:'1px solid rgba(242,240,234,.16)',sh:'0 40px 80px rgba(0,0,0,.5)',tex:[`Lumină pe fețe (gradient 135°) și umbră de contact sub obiecte`,`Face lighting (135° gradients) and contact shadows under objects`],sp:8,grid:[`Scenă centrală de 560px cu perspectivă 1200px; controale în margini`,`Central 560px stage with 1200px perspective; controls on the edges`],dur:'600ms',ease:'cubic-bezier(.2,.9,.2,1)',comps:'Stage,Cube,Angle slider,Perspective control,Hotspot',st:[`hover: obiectul se înclină spre cursor; drag: rotație directă; active: inerție 600ms`,`hover: object tilts toward the pointer; drag: direct rotation; release: 600ms inertia`]},
+lay:'layered', shape:'sharp', dens:2, expr:9, orig:8, sim:'spatial-ui,isometric-world,skeuo-hardware', cov:'1/1',
+bp:{comp:[`Un obiect 3D mare în centru pe o scenă întunecată, cu etichete (hotspot) atașate muchiilor și controale de unghi într-o coloană în dreapta.`,`A large 3D object at centre on a dark stage, hotspot labels attached to its edges and angle controls in a right-hand column.`],
+type:[`Syne ExtraBold pentru titluri la 48–88px, DM Sans pentru etichete; textul rămâne plat, în fața scenei.`,`ExtraBold Syne for 48–88px headings, DM Sans for labels; text stays flat, in front of the stage.`],
+color:[`Fundal grafit, accent portocaliu pe fața luminată și turcoaz pe fața din umbră; negru nu e total pentru profunzime.`,`Graphite ground, orange accent on lit faces and teal on shaded faces; never pure black, to keep depth.`],
+img:[`Obiecte construite din CSS 3D sau WebGL, texturate cu gradient; fără PNG-uri plate care imită 3D.`,`Objects built from CSS 3D or WebGL with gradient texturing; no flat PNGs pretending to be 3D.`],
+nav:[`Navigarea e o bară minimală sus; „capitolele” sunt hotspot-uri pe obiect; pe telefon, săgeți mari și puncte de pagină.`,`Minimal top bar; “chapters” are hotspots on the object; on phones large arrows and page dots.`],
+mot:[`Rotație cu inerție de 600ms, auto-rotire lentă oprită la interacțiune; transform și opacity doar.`,`600ms inertial rotation, slow auto-rotate that stops on interaction; transform and opacity only.`],
+ix:[`Rotație prin drag/atingere; slidere pentru unghi X/Y și perspectivă; hotspot-uri care deschid detalii; buton de resetare a camerei.`,`Drag/touch rotation; X/Y angle and perspective sliders; hotspots that open details; camera reset button.`],
+avoid:[`Obiecte fără alternativă text, auto-rotire nesfârșită, scene pe tot ecranul fără control tastatură, texte rotite 3D.`,`Objects with no text alternative, endless auto-rotate, full-screen scenes without keyboard control, 3D-rotated text.`]},
+resp:[`Desktop: scenă + coloană de controale. Tabletă: controalele trec sub scenă. Telefon: scenă la 100% lățime, rotație prin atingere și slidere sub ea.`,`Desktop: stage plus control column. Tablet: controls move beneath the stage. Phone: full-width stage, touch rotation and sliders beneath.`]
+};

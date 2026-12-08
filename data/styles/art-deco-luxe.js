@@ -1,0 +1,21 @@
+export default {
+id:'art-deco-luxe', name:['Art Deco Luxe','Art Deco Luxe'], al:'art deco,gatsby,gold,luxury geometric,deco,lux auriu',
+desc:[`Simetrie, aur pe verde-nocturn și ornamente geometrice în evantai. Eleganță care promite o seară lungă.`,`Symmetry, gold on night green and geometric fan ornaments. Elegance that promises a long evening.`],
+cats:'luxury,editorial', tags:[`simetrie,aur,evantaie,linii paralele,majuscule înalte,rame ornate`,`symmetry,gold,fans,parallel lines,tall capitals,ornate frames`],
+cx:3, mo:2, ix:3, th:'dark', mood:'luxe', proj:'landing,shop,portfolio,blog',
+pros:[`Percepție premium;Identitate clară;Se potrivește cu ospitalitatea`,`Premium perception;Clear identity;Suits hospitality`],
+cons:[`Ornamentele cer finețe;Poate părea festiv în exces`,`Ornaments demand finesse;Can feel overly festive`],
+pal:['#101820','#1A2A33','#F3E9D2','#C9A24B','#2E8B7A','#B3A98F'],
+font:{d:'Cinzel',dw:700,b:'Josefin Sans',bw:400,df:'serif',bf:'sans'},
+dna:{sc:[17,1.333],r:'0',bd:'1px solid #C9A24B',sh:'0 0 0 4px #101820, 0 0 0 5px #C9A24B',tex:[`Linii aurii paralele, evantaie SVG în colțuri, fundal verde-nocturn plat`,`Parallel gold rules, SVG corner fans, flat night-green ground`],sp:8,grid:[`Simetrie axială: coloană centrală de 760px, panouri laterale decorative`,`Axial symmetry: 760px central column, decorative side panels`],dur:'400ms',ease:'cubic-bezier(.4,0,.2,1)',comps:'Framed card,Fan ornament,Gold rule,Stepper,Engraved button',st:[`hover: aurul se luminează, linia dublă se extinde; active: umplere aurie de 100ms`,`hover: gold brightens and the double rule extends; active: 100ms gold fill`]},
+lay:'centered', shape:'sharp', dens:3, expr:7, orig:6, sim:'noir-cinematic,editorial-magazine,rpg-quest-ui', cov:'3/4',
+bp:{comp:[`Titlu centrat sub un evantai auriu, o rezervare în trei pași într-o ramă cu colțuri tăiate și panouri decorative simetrice pe margini.`,`A centred title beneath a gold fan, a three-step reservation in a corner-cut frame and symmetrical decorative panels at the edges.`],
+type:[`Cinzel 700 la 36–64px cu spațiere largă, Josefin Sans 17px pentru text; majuscule înalte pentru etichete.`,`Cinzel 700 at 36–64px with wide tracking, Josefin Sans 17px for text; tall capitals for labels.`],
+color:[`Verde-nocturn, aur antic, crem cald și un verde-jad pentru acțiuni secundare.`,`Night green, antique gold, warm cream and a jade green for secondary actions.`],
+img:[`Ilustrații geometrice aurii (evantaie, soare, scări), fotografii în rame cu colțuri tăiate.`,`Golden geometric illustrations (fans, sun, stairs), photographs in corner-cut frames.`],
+nav:[`Bară centrată cu linkuri separate de romburi aurii; pe telefon, meniu cu linii paralele aurii.`,`A centred bar with links separated by gold diamonds; a menu with parallel gold rules on phones.`],
+mot:[`Linii care se extind simetric (400ms), aurul care strălucește lent; fără mișcări bruște.`,`Rules extending symmetrically (400ms), gold glinting slowly; no abrupt movement.`],
+ix:[`Rezervare în trei pași cu stepper; ramă care se desenează la hover; galerie cu carduri în evantai.`,`A three-step reservation stepper; frames that draw themselves on hover; a fan-shaped card gallery.`],
+avoid:[`Asimetrie, pastel, aur lucios plat pe text mic, ornamente peste conținut, mai mult de o culoare metalică.`,`Asymmetry, pastels, flat shiny gold on small text, ornaments over content, more than one metallic colour.`]},
+resp:[`Desktop: panouri decorative laterale. Tabletă: panouri ascunse, evantai peste titlu. Telefon: ramă pe toată lățimea, stepper vertical.`,`Desktop: decorative side panels. Tablet: panels hidden, fan above the title. Phone: full-width frame, vertical stepper.`]
+};

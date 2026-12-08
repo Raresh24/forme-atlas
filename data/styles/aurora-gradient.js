@@ -1,0 +1,21 @@
+export default {
+id:'aurora-gradient', name:['Gradient Aurora','Aurora Gradient'], al:'aurora,mesh gradient,gradient blur,soft gradient,gradient fluid',
+desc:[`Câmpuri de culoare difuze care se mișcă lent în spatele unui conținut aerisit. Atmosfera e calmă, optimistă și clară.`,`Diffuse fields of colour drifting slowly behind airy content. The mood is calm, optimistic and clear.`],
+cats:'soft,minimal', tags:[`gradient mesh,blur larg,fundal luminos,mișcare lentă,centrat`,`mesh gradient,wide blur,light ground,slow motion,centred`],
+cx:3, mo:4, ix:3, th:'light', mood:'pastel', proj:'landing,saas,portfolio,education',
+pros:[`Primitor și modern;Ușor de citit;Se potrivește cu produse AI/SaaS`,`Friendly and modern;Easy to read;Suits AI/SaaS products`],
+cons:[`Foarte răspândit;Gradientul poate domina conținutul`,`Widely used;The gradient can overpower content`],
+pal:['#FBF9FF','#FFFFFF','#1B1537','#6D4AFF','#FF4FA8','#5E5A7A'], x:['#36E2C9','#FFB86B'],
+font:{d:'Outfit',dw:600,b:'Manrope',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[16,1.333],r:'20px',bd:'1px solid rgba(27,21,55,.10)',sh:'0 10px 40px rgba(109,74,255,.14)',tex:[`Zgomot fin (opacitate 4%) peste gradient pentru a evita benzile`,`Fine noise (4% opacity) over the gradient to avoid banding`],sp:8,grid:[`Coloană centrală de 720px, secțiuni late de 1120px pentru carduri`,`720px centred column, 1120px wide bands for cards`],dur:'500ms',ease:'cubic-bezier(.4,0,.2,1)',comps:'Aurora hero,Mood chips,Soft card,Gradient button,Pill badge',st:[`hover: gradientul butonului se deplasează; focus: inel violet de 3px`,`hover: button gradient shifts; focus: 3px violet ring`]},
+lay:'centered', shape:'round', dens:2, expr:8, orig:5, sim:'grainy-gradient,liquid-glass,spatial-ui', cov:'4/3',
+bp:{comp:[`Un titlu centrat deasupra a trei câmpuri de aurora (violet, roz, mentă); sub el, un rând de chipuri-stare care schimbă paleta fundalului.`,`A centred headline above three aurora fields (violet, pink, mint); beneath it a row of mood chips that recolour the backdrop.`],
+type:[`Outfit semi-bold la 56–80px cu spațiere strânsă; Manrope 17px pentru corp; text închis pe fundal luminos.`,`Semi-bold Outfit at 56–80px with tight tracking; Manrope 17px body; dark text on a light ground.`],
+color:[`Alb cu nuanță de lavandă, text indigo închis, câmpuri violet–roz–mentă la 55–70% opacitate, blur de 80–120px.`,`Lavender-tinted white, deep indigo text, violet–pink–mint fields at 55–70% opacity, 80–120px blur.`],
+img:[`Gradienți generați, fără fotografii; opțional mockup-uri de produs pe suprafețe albe cu umbră violet.`,`Generated gradients, no photography; optional product mockups on white surfaces with a violet shadow.`],
+nav:[`Bară mică în formă de pastilă, centrată sus, cu fundal alb 70% și blur; pe telefon se restrânge la logo și buton meniu.`,`A small pill bar centred on top, 70% white with blur; collapses to logo plus menu button on phones.`],
+mot:[`Câmpuri care derivă 18–30s pe transform; tranziție de paletă 500ms; reacție lentă la cursor.`,`Fields drift over 18–30s on transform; 500ms palette transition; slow pointer reaction.`],
+ix:[`Chipuri „dispoziție” (calm, energie, noapte) care recolorează aurora; cursorul atrage un câmp de culoare; buton cu gradient care curge.`,`“Mood” chips (calm, energy, night) that recolour the aurora; pointer attracts a colour field; gradient button that flows.`],
+avoid:[`Gradienți saturați sub text, mai mult de patru culori, animații rapide, benzi vizibile fără zgomot.`,`Saturated gradients behind text, more than four colours, fast animation, visible banding without noise.`]},
+resp:[`Desktop: hero centrat + trei carduri. Tabletă: carduri în două coloane. Telefon: o coloană, câmpurile scad la două pentru performanță.`,`Desktop: centred hero plus three cards. Tablet: two-column cards. Phone: one column, fields reduced to two for performance.`]
+};

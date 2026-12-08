@@ -1,0 +1,21 @@
+export default {
+id:'memphis-pop', name:['Memphis Pop','Memphis Pop'], al:'memphis,postmodern,geometric pattern,pop,80s pattern,confetti',
+desc:[`Forme geometrice, pattern-uri jucăușe și culori în coliziune. Nimic nu e aliniat prea serios.`,`Geometric shapes, playful patterns and colliding colours. Nothing is aligned too seriously.`],
+cats:'playful,retro,bold', tags:[`forme geometrice,zigzag,confetti,culori pop,asimetrie jucăușă`,`geometric shapes,zigzags,confetti,pop colour,playful asymmetry`],
+cx:2, mo:3, ix:3, th:'light', mood:'vivid', proj:'landing,education,shop,portfolio',
+pros:[`Energie și bună dispoziție;Ușor de recunoscut;Ieftin ca imagini (vectori)`,`Energy and good mood;Easily recognisable;Cheap on assets (vectors)`],
+cons:[`Zgomot vizual;Greu de folosit pentru subiecte serioase`,`Visual noise;Hard to use for serious subjects`],
+pal:['#FFD9E7','#FFFFFF','#1B1B3A','#E8294B','#00B8A9','#52527A'], x:['#FFD23F','#7B4BFF'],
+font:{d:'Bowlby One',dw:400,b:'Work Sans',bw:500,df:'sans',bf:'sans'},
+dna:{sc:[17,1.414],r:'0',bd:'3px solid #1B1B3A',sh:'8px 8px 0 #FFD23F',tex:[`Pattern-uri: zigzag, puncte, linii ondulate; forme plutitoare de fundal`,`Patterns: zigzag, dots, wavy lines; floating background shapes`],sp:8,grid:[`Compoziție liberă cu un schelet de 6 coloane; forme care ies din cadru`,`Free composition on a 6-column skeleton; shapes breaking out of frame`],dur:'220ms',ease:'cubic-bezier(.3,1.5,.5,1)',comps:'Shape sticker,Pattern block,Pill button,Zigzag divider,Confetti burst',st:[`hover: forma se rotește 8°; active: confetti; focus: contur dublu`,`hover: shape rotates 8°; active: confetti burst; focus: double outline`]},
+lay:'scatter', shape:'sharp', dens:3, expr:10, orig:7, sim:'neo-brutalism,dopamine-playful,anti-design-chaos', cov:'1/1',
+bp:{comp:[`Un titlu uriaș încadrat de un cerc, un triunghi și un zigzag; secțiunile sunt blocuri cu pattern diferit, rotite ușor.`,`A giant headline framed by a circle, a triangle and a zigzag; sections are blocks with different patterns, slightly rotated.`],
+type:[`Bowlby One pentru titluri la 48–96px, Work Sans 500 pentru text; cuvinte colorate individual.`,`Bowlby One for 48–96px headlines, Work Sans 500 for text; individually coloured words.`],
+color:[`Roz pal ca fundal, indigo închis, corai, turcoaz, galben și violet; fiecare bloc primește maximum două culori vii.`,`Pale pink ground, deep indigo, coral, teal, yellow and violet; each block gets at most two vivid colours.`],
+img:[`Forme geometrice vectoriale și pattern-uri; fotografii doar în decupaje de cerc sau triunghi.`,`Vector geometric shapes and patterns; photos only in circle or triangle crops.`],
+nav:[`Linkuri-pastilă colorate într-un rând; hover rotește pastila; pe telefon, o stivă de pastile mari.`,`Coloured pill links in a row; hover rotates the pill; a stack of large pills on phones.`],
+mot:[`Rotiri și bounce de 220ms; formele de fundal plutesc lent; confetti la acțiuni reușite.`,`220ms rotations and bounce; background shapes float slowly; confetti on successful actions.`],
+ix:[`Generator de forme: adaugi cercuri/triunghiuri/zigzaguri și le tragi pe pagină; pastile care se rotesc; confetti.`,`A shape generator: add circles/triangles/zigzags and drag them around; rotating pills; confetti.`],
+avoid:[`Aliniere perfectă a tuturor elementelor, culori pastel plictisitoare, pattern-uri sub text lung, mai mult de trei pattern-uri într-un bloc.`,`Perfect alignment of everything, dull pastels, patterns under long text, more than three patterns in one block.`]},
+resp:[`Desktop: forme libere în jurul titlului. Tabletă: forme reduse la jumătate. Telefon: blocuri stivuite cu pattern, formele devin decor la margine.`,`Desktop: free shapes around the headline. Tablet: half the shapes. Phone: stacked pattern blocks, shapes become edge decoration.`]
+};

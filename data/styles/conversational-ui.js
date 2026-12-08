@@ -1,0 +1,21 @@
+export default {
+id:'conversational-ui', name:['Interfață Conversațională','Conversational UI'], al:'chat ui,conversational,chatbot,messaging ui,assistant ui,ai chat',
+desc:[`Interfața e o conversație: întrebări scurte, răspunsuri rapide și carduri care apar în flux. Utilizatorul nu completează formulare, vorbește.`,`The interface is a conversation: short questions, quick replies and cards appearing in the flow. Users talk instead of filling in forms.`],
+cats:'soft,narrative', tags:[`bule de chat,răspunsuri rapide,carduri în flux,indicator de scriere,pas cu pas`,`chat bubbles,quick replies,in-flow cards,typing indicator,step by step`],
+cx:3, mo:3, ix:5, th:'light', mood:'pastel', proj:'saas,shop,education,landing',
+pros:[`Reduce abandonul la formulare;Intuitiv;Ghidează deciziile`,`Reduces form abandonment;Intuitive;Guides decisions`],
+cons:[`Lent pentru utilizatorii experți;Greu de scanat și de revenit`,`Slow for expert users;Hard to scan or revisit`],
+pal:['#E3F3EA','#FFFFFF','#12281F','#0B7A55','#F59E0B','#4F655A'],
+font:{d:'Onest',dw:700,b:'Onest',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[16,1.2],r:'20px',bd:'1px solid rgba(27,34,54,.08)',sh:'0 2px 8px rgba(27,34,54,.08)',tex:[`Fără texturi; bule plate cu colțul apropiat de emițător mai mic`,`No textures; flat bubbles with a smaller corner toward the sender`],sp:8,grid:[`Coloană de conversație de 560px, carduri de 100% din coloană`,`560px conversation column, cards at 100% of the column`],dur:'280ms',ease:'cubic-bezier(.2,.8,.2,1)',comps:'Bubble,Quick reply,Typing dots,Choice card,Composer',st:[`mesaj nou: apare cu slide de 8px; hover pe răspuns rapid: umplere; focus: contur albastru`,`new message: slides in 8px; quick-reply hover: fills; focus: blue outline`]},
+lay:'stack', shape:'round', dens:2, expr:4, orig:4, sim:'accessible-calm,command-palette-saas,claymorphism', cov:'3/4',
+bp:{comp:[`O fereastră de conversație centrată cu antet de agent, bule alternate și, în fluxul mesajelor, un card de alegere cu trei planuri; un compozitor jos.`,`A centred chat window with an agent header, alternating bubbles and, inside the flow, a choice card with three plans; a composer below.`],
+type:[`Onest 16px pentru mesaje, 700 pentru titluri de card; mesajele scurte, sub 120 de caractere.`,`Onest 16px for messages, 700 for card titles; short messages under 120 characters.`],
+color:[`Fundal verde-mentă foarte deschis, bule albe pentru agent, verde-pădure pentru utilizator, chihlimbar pentru avertismente.`,`Very light mint ground, white bubbles for the agent, forest green for the user, amber for warnings.`],
+img:[`Avatar rotund simplu, pictograme mici în carduri; fără ilustrații mari în flux.`,`A simple round avatar, small icons in cards; no large illustrations in the flow.`],
+nav:[`Fără meniu clasic: sugestii de acțiuni rapide sub compozitor și un buton „începe din nou”; pe telefon, ecran complet.`,`No classic menu: quick-action suggestions under the composer and a “start over” button; full screen on phones.`],
+mot:[`Mesaje cu slide de 8px și fade de 280ms, puncte de „scrie…” 1.2s; scroll automat la capăt.`,`Messages with 8px slide and 280ms fade, 1.2s “typing…” dots; auto-scroll to the end.`],
+ix:[`Flux real: botul întreabă, utilizatorul alege răspunsuri rapide sau scrie, apar carduri cu planuri; istoric derulabil; editare ultim răspuns.`,`A working flow: the bot asks, the user picks quick replies or types, plan cards appear; scrollable history; edit last answer.`],
+avoid:[`Mesaje lungi, botul care nu poate fi ocolit, fără opțiune de contact uman, animații care întârzie răspunsul.`,`Long messages, a bot with no way around it, no human-contact option, animation that delays the answer.`]},
+resp:[`Desktop: fereastră de 560px centrată cu panou de rezumat lateral. Tabletă: fără panou lateral. Telefon: conversație pe tot ecranul, compozitor lipit jos.`,`Desktop: centred 560px window with a side summary panel. Tablet: no side panel. Phone: full-screen conversation, composer pinned to the bottom.`]
+};

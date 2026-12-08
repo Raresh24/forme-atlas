@@ -1,0 +1,21 @@
+export default {
+id:'claymorphism', name:['Claymorphism','Claymorphism'], al:'clay,3d clay,soft 3d,inflated ui,puffy,plasticine,argila',
+desc:[`Forme umflate, ca din plastilină, cu lumină interioară și umbre moi. Interfața pare gata să fie apăsată cu degetul.`,`Inflated, plasticine-like forms with inner light and soft shadows. The interface looks ready to be poked by a finger.`],
+cats:'soft,playful', tags:[`forme umflate,umbră interioară,pastel,rotunjire mare,butoane care se strivesc`,`inflated shapes,inner shadow,pastel,large radius,squishy buttons`],
+cx:3, mo:3, ix:4, th:'light', mood:'pastel', proj:'education,landing,shop,saas,game',
+pros:[`Prietenos și tactil;Excelent pentru public tânăr;Aspect distinct`,`Friendly and tactile;Great for young audiences;Distinct look`],
+cons:[`Umbre complexe de întreținut;Se vede „jucăuș” în contexte serioase`,`Complex shadows to maintain;Reads as playful in serious contexts`],
+pal:['#FDE7E1','#FFF3EE','#3A2A35','#FF7A59','#7A8CFF','#7B6470'], x:['#9AE6B4'],
+font:{d:'Fredoka',dw:600,b:'Nunito',bw:500,df:'sans',bf:'sans'},
+dna:{sc:[17,1.25],r:'32px',bd:'none',sh:'12px 12px 24px rgba(160,90,80,.28), -8px -8px 18px rgba(255,255,255,.85), inset -6px -6px 12px rgba(160,90,80,.18), inset 6px 6px 12px rgba(255,255,255,.9)',tex:[`Trei umbre: ambientală, lumină sus-stânga și două interioare pentru volum`,`Three shadows: ambient, top-left light and two inner ones for volume`],sp:8,grid:[`Carduri umflate pe 2–3 coloane, goluri de 24px`,`Puffy cards on 2–3 columns, 24px gaps`],dur:'220ms',ease:'cubic-bezier(.3,1.6,.5,1)',comps:'Puffy button,Clay card,Squish toggle,Blob icon,Slider',st:[`hover: se umflă 2%; active: se strivește (scale .94, umbre interioare mai adânci)`,`hover: inflates 2%; active: squashes (scale .94, deeper inner shadows)`]},
+lay:'grid', shape:'round', dens:2, expr:7, orig:5, sim:'soft-neumorphism,dopamine-playful,bento-grid', cov:'1/1',
+bp:{comp:[`Un erou cu un buton uriaș umflat și trei carduri-argilă sub el; pictograme „blob” plutesc ușor în jur.`,`A hero with a giant puffy button and three clay cards beneath; “blob” icons float gently around.`],
+type:[`Fredoka 600 la 36–64px, Nunito 500 la 17px; litere rotunjite, fără majuscule agresive.`,`Fredoka 600 at 36–64px, Nunito 500 at 17px; rounded letterforms, no aggressive uppercase.`],
+color:[`Piersică pastel, corai cald, albastru-liliac, verde mentă; text maro-prună închis pentru contrast.`,`Pastel peach, warm coral, lilac blue, mint green; dark plum-brown text for contrast.`],
+img:[`Obiecte 3D de argilă (sfere, inimi, nori) cu lumină interioară; fără fotografii dure.`,`3D clay objects (spheres, hearts, clouds) with inner lighting; no harsh photography.`],
+nav:[`Bară cu pastile umflate; elementul activ se „scufundă”; pe telefon, tab-bar jos cu pictograme blob.`,`A bar of puffy pills; the active item “sinks”; bottom tab bar with blob icons on phones.`],
+mot:[`Strivire elastică de 220ms; obiecte care plutesc 4–6s; ușor wobble la încărcare.`,`220ms elastic squash; objects floating over 4–6s; a gentle wobble on load.`],
+ix:[`Butoane care se strivesc; slider care umflă un obiect; comutator-pastilă; carduri care se răstoarnă la atingere.`,`Squishable buttons; a slider that inflates an object; a pill toggle; cards that flip on tap.`],
+avoid:[`Colțuri drepte, negru pur, umbre dure, text mic pe suprafețe umflate, mai mult de trei culori de fundal.`,`Sharp corners, pure black, hard shadows, small text on inflated surfaces, more than three ground colours.`]},
+resp:[`Desktop: trei carduri în rând. Tabletă: două coloane. Telefon: o coloană, umbre reduse (două straturi), butoane la 56px.`,`Desktop: three cards in a row. Tablet: two columns. Phone: one column, reduced shadows (two layers), 56px buttons.`]
+};

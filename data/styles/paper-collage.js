@@ -1,0 +1,21 @@
+export default {
+id:'paper-collage', name:['Colaj din Hârtie','Paper Collage'], al:'collage,paper cut,scrapbook,torn paper,cutout,tape,colaj,craft',
+desc:[`Bucăți de hârtie, bandă adezivă, fotografii rupte și notițe de mână. Pare făcut cu foarfeca și lipici.`,`Scraps of paper, tape, torn photographs and handwritten notes. It looks made with scissors and glue.`],
+cats:'craft,playful,editorial', tags:[`hârtie ruptă,bandă adezivă,fotografii rotite,scris de mână,straturi,textură`,`torn paper,tape,rotated photos,handwriting,layers,texture`],
+cx:3, mo:2, ix:4, th:'light', mood:'earth', proj:'portfolio,blog,education,shop',
+pros:[`Foarte uman și cald;Excelent pentru creativi;Textura dă profunzime`,`Very human and warm;Great for creatives;Texture adds depth`],
+cons:[`Dezordine dacă nu e controlat;Imagini mai grele`,`Messy if uncontrolled;Heavier images`],
+pal:['#E8DFCF','#FBF8F1','#231F1A','#E63946','#2A6F97','#5E5547'], x:['#F2C94C'],
+font:{d:'Permanent Marker',dw:400,b:'Special Elite',bw:400,df:'display',bf:'serif'},
+dna:{sc:[17,1.333],r:'2px',bd:'1px solid rgba(35,31,26,.25)',sh:'2px 4px 10px rgba(35,31,26,.28)',tex:[`Hârtie kraft cu fibre, margini rupte (clip-path), bandă semi-transparentă`,`Kraft paper with fibres, torn edges (clip-path), translucent tape`],sp:8,grid:[`Compoziție liberă cu un schelet de 6 coloane; fiecare piesă rotită între −6° și 6°`,`Free composition on a 6-column skeleton; every piece rotated between −6° and 6°`],dur:'260ms',ease:'cubic-bezier(.3,1.3,.5,1)',comps:'Taped photo,Torn note,Sticker,Paper tab,Marker underline',st:[`hover: piesa se îndreaptă și se ridică; drag: umbra crește; active: se așază`,`hover: piece straightens and lifts; drag: shadow grows; drop: it settles`]},
+lay:'scatter', shape:'organic', dens:4, expr:9, orig:7, sim:'memphis-pop,anti-design-chaos,risograph-duotone', cov:'4/3',
+bp:{comp:[`O masă de lucru: fotografii prinse cu bandă, titluri scrise cu marker pe fâșii de hârtie și un panou unde piesele pot fi mutate.`,`A workbench: photos fixed with tape, marker headlines on paper strips and a board where pieces can be moved.`],
+type:[`Permanent Marker pentru titluri la 40–72px, Special Elite (mașină de scris) 17px pentru text, notițe de mână ocazionale.`,`Permanent Marker for 40–72px headlines, Special Elite (typewriter) 17px for text, occasional handwritten notes.`],
+color:[`Kraft, crem, negru de cerneală, roșu și albastru de tipar; galben pentru notițe.`,`Kraft, cream, ink black, print red and blue; yellow for notes.`],
+img:[`Fotografii decupate cu margine albă sau ruptă, stickere, forme tăiate; texturi de hârtie.`,`Photos cut with white or torn borders, stickers, cut shapes; paper textures.`],
+nav:[`File de agendă cu etichete de hârtie în lateral; pe telefon, o bară de file pe orizontală.`,`Notebook tabs with paper labels on the side; a horizontal tab strip on phones.`],
+mot:[`Piese care se îndreaptă la hover, cad cu bounce la încărcare, se mută prin drag; fără animații continue.`,`Pieces straighten on hover, drop in with a bounce on load, move by dragging; no continuous animation.`],
+ix:[`Colaj interactiv: tragi stickere și fotografii pe panou, le rotești și le ștergi; notițe editabile; file de agendă.`,`An interactive collage: drag stickers and photos onto a board, rotate and delete them; editable notes; notebook tabs.`],
+avoid:[`Linii perfect drepte, umbre digitale uniforme, fonturi geometrice, culori fluorescente, piese fără textură.`,`Perfectly straight lines, uniform digital shadows, geometric fonts, fluorescent colour, textureless pieces.`]},
+resp:[`Desktop: panou liber cu 8–10 piese. Tabletă: 6 piese. Telefon: piesele se stivuiesc cu rotații mici; panoul se derulează orizontal.`,`Desktop: free board with 8–10 pieces. Tablet: six pieces. Phone: pieces stack with small rotations; the board scrolls horizontally.`]
+};

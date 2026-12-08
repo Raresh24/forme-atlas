@@ -1,0 +1,388 @@
+{
+ "ground": {
+  "neo-brutalism": "#FEF4E0",
+  "swiss-grid": "#F3F4EF",
+  "kinetic-typography": "#0E0E10",
+  "liquid-glass": "#352A4E",
+  "aurora-gradient": "#EEF1FA",
+  "dark-futuristic": "#071114",
+  "spatial-ui": "#E3E9F3",
+  "immersive-3d": "#15161A",
+  "pixel-art": "#1D1F2F",
+  "accessible-calm": "#F7F6F0",
+  "bento-grid": "#EFEDEC",
+  "editorial-magazine": "#FBF8F2",
+  "y2k-chrome": "#CDE1FD",
+  "memphis-pop": "#FEF4E4",
+  "synthwave-grid": "#240F4A",
+  "claymorphism": "#FCE6DF",
+  "soft-neumorphism": "#E3E9F1",
+  "organic-fluid": "#E9F6FA",
+  "paper-collage": "#E4DCCB",
+  "terminal-tui": "#0B0F0A",
+  "blueprint-technical": "#0D3D74",
+  "art-deco-luxe": "#10181E",
+  "wabi-sabi-minimal": "#EDEAE4",
+  "scrollytelling": "#0F1014",
+  "conversational-ui": "#F4F6FA",
+  "data-dense-dashboard": "#FFFFFF",
+  "command-palette-saas": "#F9F9F9",
+  "retro-desktop": "#2F6E72",
+  "comic-halftone": "#FCEEC3",
+  "risograph-duotone": "#F1ECE0",
+  "grainy-gradient": "#8A5EE2",
+  "noir-cinematic": "#1C1B1F",
+  "botanical-earth": "#F0EADA",
+  "isometric-world": "#EBF2FF",
+  "skeuo-hardware": "#2C2C2E",
+  "neon-maximalism": "#0E0E0D",
+  "dopamine-playful": "#FEF8E6",
+  "spotlight-cursor": "#070709",
+  "rpg-quest-ui": "#3C2D1C",
+  "anti-design-chaos": "#EFEFF0"
+ },
+ "deThreshold": 12,
+ "confusable": [
+  {
+   "a": "conversational-ui",
+   "b": "command-palette-saas",
+   "s": 0.971,
+   "de": 2.4
+  },
+  {
+   "a": "conversational-ui",
+   "b": "isometric-world",
+   "s": 0.969,
+   "de": 5.1
+  },
+  {
+   "a": "accessible-calm",
+   "b": "conversational-ui",
+   "s": 0.967,
+   "de": 5.2
+  },
+  {
+   "a": "conversational-ui",
+   "b": "data-dense-dashboard",
+   "s": 0.965,
+   "de": 3.8
+  },
+  {
+   "a": "accessible-calm",
+   "b": "data-dense-dashboard",
+   "s": 0.963,
+   "de": 4.4
+  },
+  {
+   "a": "accessible-calm",
+   "b": "command-palette-saas",
+   "s": 0.959,
+   "de": 3.3
+  },
+  {
+   "a": "claymorphism",
+   "b": "botanical-earth",
+   "s": 0.959,
+   "de": 7.4
+  },
+  {
+   "a": "spatial-ui",
+   "b": "soft-neumorphism",
+   "s": 0.956,
+   "de": 1
+  },
+  {
+   "a": "data-dense-dashboard",
+   "b": "command-palette-saas",
+   "s": 0.956,
+   "de": 2.1
+  },
+  {
+   "a": "command-palette-saas",
+   "b": "isometric-world",
+   "s": 0.954,
+   "de": 7.5
+  },
+  {
+   "a": "accessible-calm",
+   "b": "isometric-world",
+   "s": 0.951,
+   "de": 10.2
+  },
+  {
+   "a": "organic-fluid",
+   "b": "isometric-world",
+   "s": 0.949,
+   "de": 5.2
+  },
+  {
+   "a": "data-dense-dashboard",
+   "b": "isometric-world",
+   "s": 0.947,
+   "de": 8.5
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "conversational-ui",
+   "s": 0.944,
+   "de": 5.3
+  },
+  {
+   "a": "immersive-3d",
+   "b": "scrollytelling",
+   "s": 0.943,
+   "de": 2.6
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "data-dense-dashboard",
+   "s": 0.942,
+   "de": 9.1
+  },
+  {
+   "a": "organic-fluid",
+   "b": "conversational-ui",
+   "s": 0.941,
+   "de": 3.9
+  },
+  {
+   "a": "accessible-calm",
+   "b": "soft-neumorphism",
+   "s": 0.94,
+   "de": 8.9
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "isometric-world",
+   "s": 0.939,
+   "de": 4.1
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "organic-fluid",
+   "s": 0.938,
+   "de": 5.1
+  },
+  {
+   "a": "neo-brutalism",
+   "b": "memphis-pop",
+   "s": 0.934,
+   "de": 2
+  },
+  {
+   "a": "terminal-tui",
+   "b": "scrollytelling",
+   "s": 0.934,
+   "de": 4.9
+  },
+  {
+   "a": "botanical-earth",
+   "b": "dopamine-playful",
+   "s": 0.933,
+   "de": 4.9
+  },
+  {
+   "a": "claymorphism",
+   "b": "dopamine-playful",
+   "s": 0.932,
+   "de": 9.3
+  }
+ ],
+ "confusableCount": 24,
+ "sameGround": 221,
+ "iter": "first",
+ "threshold": 0.93,
+ "views": [
+  "cover",
+  "components",
+  "exercise"
+ ],
+ "count": 40,
+ "pairs": 780,
+ "mean": 0.65,
+ "max": {
+  "a": "conversational-ui",
+  "b": "command-palette-saas",
+  "s": 0.971,
+  "de": 2.4
+ },
+ "top": [
+  {
+   "a": "conversational-ui",
+   "b": "command-palette-saas",
+   "s": 0.971,
+   "de": 2.4
+  },
+  {
+   "a": "conversational-ui",
+   "b": "isometric-world",
+   "s": 0.969,
+   "de": 5.1
+  },
+  {
+   "a": "accessible-calm",
+   "b": "conversational-ui",
+   "s": 0.967,
+   "de": 5.2
+  },
+  {
+   "a": "conversational-ui",
+   "b": "data-dense-dashboard",
+   "s": 0.965,
+   "de": 3.8
+  },
+  {
+   "a": "accessible-calm",
+   "b": "data-dense-dashboard",
+   "s": 0.963,
+   "de": 4.4
+  },
+  {
+   "a": "accessible-calm",
+   "b": "command-palette-saas",
+   "s": 0.959,
+   "de": 3.3
+  },
+  {
+   "a": "claymorphism",
+   "b": "botanical-earth",
+   "s": 0.959,
+   "de": 7.4
+  },
+  {
+   "a": "spatial-ui",
+   "b": "soft-neumorphism",
+   "s": 0.956,
+   "de": 1
+  },
+  {
+   "a": "data-dense-dashboard",
+   "b": "command-palette-saas",
+   "s": 0.956,
+   "de": 2.1
+  },
+  {
+   "a": "command-palette-saas",
+   "b": "isometric-world",
+   "s": 0.954,
+   "de": 7.5
+  },
+  {
+   "a": "accessible-calm",
+   "b": "isometric-world",
+   "s": 0.951,
+   "de": 10.2
+  },
+  {
+   "a": "organic-fluid",
+   "b": "isometric-world",
+   "s": 0.949,
+   "de": 5.2
+  },
+  {
+   "a": "data-dense-dashboard",
+   "b": "isometric-world",
+   "s": 0.947,
+   "de": 8.5
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "conversational-ui",
+   "s": 0.944,
+   "de": 5.3
+  },
+  {
+   "a": "immersive-3d",
+   "b": "scrollytelling",
+   "s": 0.943,
+   "de": 2.6
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "data-dense-dashboard",
+   "s": 0.942,
+   "de": 9.1
+  },
+  {
+   "a": "organic-fluid",
+   "b": "conversational-ui",
+   "s": 0.941,
+   "de": 3.9
+  },
+  {
+   "a": "accessible-calm",
+   "b": "soft-neumorphism",
+   "s": 0.94,
+   "de": 8.9
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "isometric-world",
+   "s": 0.939,
+   "de": 4.1
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "organic-fluid",
+   "s": 0.938,
+   "de": 5.1
+  },
+  {
+   "a": "neo-brutalism",
+   "b": "memphis-pop",
+   "s": 0.934,
+   "de": 2
+  },
+  {
+   "a": "terminal-tui",
+   "b": "scrollytelling",
+   "s": 0.934,
+   "de": 4.9
+  },
+  {
+   "a": "botanical-earth",
+   "b": "dopamine-playful",
+   "s": 0.933,
+   "de": 4.9
+  },
+  {
+   "a": "claymorphism",
+   "b": "dopamine-playful",
+   "s": 0.932,
+   "de": 9.3
+  },
+  {
+   "a": "dark-futuristic",
+   "b": "art-deco-luxe",
+   "s": 0.929,
+   "de": 4.2
+  }
+ ],
+ "groups": [
+  [
+   "neo-brutalism",
+   "memphis-pop"
+  ],
+  [
+   "spatial-ui",
+   "accessible-calm",
+   "soft-neumorphism",
+   "organic-fluid",
+   "conversational-ui",
+   "data-dense-dashboard",
+   "command-palette-saas",
+   "isometric-world"
+  ],
+  [
+   "immersive-3d",
+   "terminal-tui",
+   "scrollytelling"
+  ],
+  [
+   "claymorphism",
+   "botanical-earth",
+   "dopamine-playful"
+  ]
+ ],
+ "above": 24
+}

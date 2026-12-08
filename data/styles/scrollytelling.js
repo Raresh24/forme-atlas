@@ -1,0 +1,21 @@
+export default {
+id:'scrollytelling', name:['Scrollytelling','Scrollytelling'], al:'scrollytelling,narrative scroll,scroll story,sticky scenes,scroll driven,poveste la derulare',
+desc:[`Derularea e regia: scene lipite pe ecran care se transformă pe măsură ce citești. O poveste cu începutul și finalul ei.`,`Scrolling is the direction: scenes pinned to the screen that transform as you read. A story with a beginning and an end.`],
+cats:'narrative,immersive,editorial', tags:[`scene fixate,progres la derulare,capitole,tranziții narative,sticky`,`pinned scenes,scroll progress,chapters,narrative transitions,sticky`],
+cx:4, mo:4, ix:3, th:'dark', mood:'dark', proj:'blog,education,portfolio,landing',
+pros:[`Reține atenția;Explică procese complexe;Memorabil`,`Holds attention;Explains complex processes;Memorable`],
+cons:[`Dificil pe tastatură și cititoare de ecran dacă nu e gândit;Cost de dezvoltare`,`Hard on keyboard and screen readers unless designed for;Development cost`],
+pal:['#0F1115','#1A1D24','#F1EEE6','#FFB347','#6FD3C5','#A6A39A'],
+font:{d:'Newsreader',dw:600,b:'Public Sans',bw:400,df:'serif',bf:'sans'},
+dna:{sc:[18,1.333],r:'4px',bd:'1px solid rgba(241,238,230,.12)',sh:'none',tex:[`Fundal care se schimbă pe capitole; grain fin; progres ca linie subțire`,`Background that shifts per chapter; fine grain; progress as a thin line`],sp:8,grid:[`Scenă sticky pe 100vh + coloană de text de 420px care se derulează`,`A sticky 100vh scene plus a scrolling 420px text column`],dur:'500ms',ease:'cubic-bezier(.4,0,.2,1)',comps:'Sticky scene,Chapter marker,Progress line,Step card,Scene transition',st:[`activ: pasul curent se aprinde și scena se actualizează; focus: capitolele se pot selecta`,`active: the current step lights up and the scene updates; focus: chapters are selectable`]},
+lay:'stack', shape:'sharp', dens:2, expr:7, orig:6, sim:'noir-cinematic,editorial-magazine,immersive-3d', cov:'16/10',
+bp:{comp:[`O scenă sticky pe jumătatea din dreapta (o diagramă care se transformă) și pași de text pe stânga; un marcaj de capitole pe margine.`,`A sticky scene on the right half (a diagram that transforms) and text steps on the left; a chapter marker on the edge.`],
+type:[`Newsreader 600 pentru titluri de capitol la 40–64px, Public Sans 18px pentru text; cifre mari pentru statistici.`,`Newsreader 600 for chapter headings at 40–64px, Public Sans 18px for text; large numerals for statistics.`],
+color:[`Fundal antracit, text crem, chihlimbar pentru focalizare și verde-apă pentru contraste secundare.`,`Charcoal ground, cream text, amber for focus and aqua for secondary contrast.`],
+img:[`Diagrame și hărți vectoriale care se transformă între pași; fotografii full-bleed în capitolele cheie.`,`Vector diagrams and maps that transform between steps; full-bleed photographs in key chapters.`],
+nav:[`Marcaj de capitole pe margine cu progres; salt direct la capitol; buton „sari povestea”; pe telefon, bară de progres sus.`,`A chapter marker on the edge with progress; direct jump to a chapter; a “skip the story” button; a top progress bar on phones.`],
+mot:[`Animații legate de progresul derulării, 500ms între pași; fără efect dacă prefers-reduced-motion.`,`Animation tied to scroll progress, 500ms between steps; no effect under prefers-reduced-motion.`],
+ix:[`Scenă care se schimbă pe pași; capitole salvabile; cursor de timp care poate fi tras; variantă „citește fără animații”.`,`A scene that changes per step; jumpable chapters; a draggable time cursor; a “read without animation” variant.`],
+avoid:[`Capcane de derulare, animații care blochează textul, pași fără alternativă statică, scene mai lungi de 200vh.`,`Scroll traps, animation that hides text, steps with no static alternative, scenes longer than 200vh.`]},
+resp:[`Desktop: scenă + text pe două jumătăți. Tabletă: scenă 50vh sticky sus. Telefon: scenă sticky mică sus, text dedesubt, pași la 70vh.`,`Desktop: scene and text in two halves. Tablet: 50vh sticky scene on top. Phone: small sticky scene on top, text below, steps at 70vh.`]
+};

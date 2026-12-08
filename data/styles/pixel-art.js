@@ -1,0 +1,21 @@
+export default {
+id:'pixel-art', name:['Pixel Art','Pixel Art'], al:'8-bit,16-bit,retro game,pixel ui,pixelat,arcade',
+desc:[`Pixeli vizibili, paletă limitată și interfață de joc retro. Fiecare element stă pe o grilă strictă de pixeli.`,`Visible pixels, a limited palette and a retro-game interface. Every element sits on a strict pixel grid.`],
+cats:'game,retro,playful', tags:[`pixeli mari,paletă limitată,HUD de joc,borduri în trepte,sprite-uri`,`chunky pixels,limited palette,game HUD,stepped borders,sprites`],
+cx:3, mo:3, ix:5, th:'dark', mood:'vivid', proj:'game,portfolio,education,landing',
+pros:[`Nostalgie și caracter;Ușor ca greutate;Perfect pentru jocuri`,`Nostalgia and character;Lightweight;Ideal for games`],
+cons:[`Text lung greu de citit;Nișat`,`Long text is hard to read;Niche`],
+pal:['#1A1C2C','#29366F','#F4F4F4','#FFCD75','#73EFF7','#94B0C2'], x:['#B13E53','#38B764'],
+font:{d:'Press Start 2P',dw:400,b:'Pixelify Sans',bw:400,df:'mono',bf:'sans'},
+dna:{sc:[16,1.25],r:'0',bd:'4px solid #F4F4F4',sh:'4px 4px 0 #000000',tex:[`image-rendering: pixelated; grilă de 4px; fără anti-aliasing pe imagini`,`image-rendering: pixelated; 4px grid; no anti-aliasing on images`],sp:4,grid:[`Grilă de 16×16px; scena de joc 20×12 celule`,`16×16px grid; the game stage is 20×12 cells`],dur:'120ms',ease:'steps(4, end)',comps:'Pixel button,HUD bar,Dialog box,Inventory slot,D-pad',st:[`hover: culoare inversată în trepte; active: bordura intră 4px; focus: cursor-săgeată pixelat`,`hover: stepped colour invert; active: border sinks 4px; focus: pixel arrow cursor`]},
+lay:'grid', shape:'sharp', dens:4, expr:8, orig:6, sim:'rpg-quest-ui,retro-desktop,synthwave-grid', cov:'4/3',
+bp:{comp:[`Un ecran de joc 20×12 în centru, HUD cu inimi și scor deasupra, o cutie de dialog jos și un D-pad pe mobil.`,`A 20×12 game stage at centre, a HUD with hearts and score above, a dialog box below and a D-pad on mobile.`],
+type:[`Press Start 2P la 12–16px în multipli de 4 pentru titluri și HUD; Pixelify Sans 18px pentru text lung.`,`Press Start 2P at 12–16px in multiples of 4 for headings and HUD; Pixelify Sans 18px for longer text.`],
+color:[`Paletă de 16 culori: noapte indigo, galben-auriu, cyan; fiecare element folosește maximum 4 culori.`,`A 16-colour palette: indigo night, golden yellow, cyan; each element uses at most 4 colours.`],
+img:[`Sprite-uri și tile-uri desenate pe grilă, scalate cu multipli întregi, fără filtrare.`,`Sprites and tiles drawn on a grid, scaled by integer multiples, never filtered.`],
+nav:[`Meniu în stil „selectează opțiunea” cu cursor-săgeată; pe telefon, butoane mari-bloc și D-pad.`,`A “select option” menu with an arrow cursor; large block buttons and a D-pad on phones.`],
+mot:[`Animații în trepte la 8 fps; sprite-uri cu 2–4 cadre; fără interpolare fluidă.`,`Stepped animation at 8 fps; 2–4 frame sprites; no smooth interpolation.`],
+ix:[`Joc pe grilă controlat de tastatură sau D-pad (colectezi monede); HUD care se actualizează; dialoguri cu text care apare literă cu literă.`,`A grid game controlled by keys or D-pad (collect coins); a live HUD; dialogs with typewriter text.`],
+avoid:[`Gradiente netede, umbre blur, fonturi moi, scalare fracționară, mai mult de 16 culori.`,`Smooth gradients, blur shadows, soft fonts, fractional scaling, more than 16 colours.`]},
+resp:[`Desktop: scenă 20×12 la 4×. Tabletă: scenă la 3×. Telefon: scenă la 2× cu D-pad virtual și HUD pe două rânduri.`,`Desktop: stage at 4×. Tablet: 3×. Phone: 2× with a virtual D-pad and a two-row HUD.`]
+};

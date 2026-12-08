@@ -1,0 +1,21 @@
+export default {
+id:'spotlight-cursor', name:['Spotlight Cursor','Spotlight Cursor'], al:'spotlight,flashlight,cursor reveal,mask reveal,pointer glow,dark reveal,cursor interactive',
+desc:[`Totul stă în întuneric până când cursorul îl luminează. Descoperirea devine mecanismul principal.`,`Everything sits in the dark until the pointer lights it. Discovery becomes the main mechanic.`],
+cats:'immersive,bold', tags:[`lanternă,mască,cursor,conținut ascuns,întuneric,descoperire`,`flashlight,mask,pointer,hidden content,darkness,discovery`],
+cx:3, mo:3, ix:5, th:'dark', mood:'dark', proj:'portfolio,landing,game',
+pros:[`Joc de descoperire;Memorabil;Ușor ca imagini`,`A game of discovery;Memorable;Light on assets`],
+cons:[`Dependent de cursor, necesită alternativă pe touch;Conținut greu de scanat`,`Pointer-dependent, needs touch alternative;Content hard to scan`],
+pal:['#07070A','#111116','#F2F2F5','#FFD166','#EF476F','#9A9AA8'],
+font:{d:'Familjen Grotesk',dw:600,b:'Inter',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[17,1.333],r:'6px',bd:'1px solid rgba(242,242,245,.12)',sh:'none',tex:[`Mască radial-gradient care urmărește cursorul; conținut la 8% opacitate în întuneric`,`radial-gradient mask following the pointer; content at 8% opacity in the dark`],sp:8,grid:[`Scenă pe toată lățimea cu 6–9 obiecte ascunse; text principal mereu vizibil`,`Full-width stage with six to nine hidden objects; main text always visible`],dur:'120ms',ease:'cubic-bezier(.2,.8,.2,1)',comps:'Spotlight,Hidden card,Radius slider,Reveal grid,Hint chip',st:[`hover: zona din jurul cursorului se luminează; focus (tastatură): elementul se luminează complet`,`hover: the zone around the pointer lights; keyboard focus: the element lights fully`]},
+lay:'centered', shape:'sharp', dens:2, expr:6, orig:7, sim:'noir-cinematic,kinetic-typography,dark-futuristic', cov:'16/10',
+bp:{comp:[`Un titlu vizibil sus, o grilă de nouă carduri cu conținut ascuns care apare în raza lanternei și un slider de rază jos.`,`A visible title on top, a grid of nine cards with hidden content that appears inside the flashlight radius and a radius slider below.`],
+type:[`Familjen Grotesk 600 la 44–96px, Inter 17px; textul esențial e mereu lizibil, nu doar în lanternă.`,`Familjen Grotesk 600 at 44–96px, Inter 17px; essential text is always legible, not only inside the beam.`],
+color:[`Negru-albăstrui, alb rece, galben cald pentru lumină și roz pentru ținte ascunse.`,`Blue-black, cool white, warm yellow for light and pink for hidden targets.`],
+img:[`Pictograme și forme vectoriale ascunse; fotografii care apar prin mască.`,`Hidden vector icons and shapes; photographs revealed through a mask.`],
+nav:[`Meniu vizibil mereu, discret; „arată tot” pentru a opri efectul; pe telefon, lanterna urmărește degetul.`,`An always-visible, discreet menu; a “show all” button to stop the effect; the beam follows the finger on phones.`],
+mot:[`Urmărirea cursorului la 120ms cu easing; fără mișcare când e dezactivată sau cu mișcare redusă.`,`Pointer following with 120ms easing; no motion when disabled or under reduced motion.`],
+ix:[`Lanternă care urmărește cursorul sau degetul; slider de rază; comutator „arată tot”; ținte ascunse de găsit.`,`A flashlight following pointer or finger; a radius slider; a “show all” toggle; hidden targets to find.`],
+avoid:[`Informații esențiale ascunse, imposibil de folosit fără mouse, lumină prea îngustă, text lung în întuneric.`,`Essential information hidden, unusable without a mouse, a beam that is too narrow, long text in the dark.`]},
+resp:[`Desktop: lanternă la cursor. Tabletă: la atingere. Telefon: lanternă cu rază de 120px care urmărește degetul + buton „arată tot”.`,`Desktop: pointer flashlight. Tablet: on touch. Phone: a 120px-radius beam following the finger plus a “show all” button.`]
+};

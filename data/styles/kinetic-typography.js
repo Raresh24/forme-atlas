@@ -1,0 +1,21 @@
+export default {
+id:'kinetic-typography', name:['Tipografie Cinetică','Kinetic Typography'], al:'kinetic type,type in motion,variable font,animated typography,tipografie animata',
+desc:[`Cuvintele sunt interfața: litere care se întind, ondulează și reacționează la cursor. Imaginile sunt secundare.`,`Words are the interface: letters stretch, ripple and react to the pointer. Imagery plays second fiddle.`],
+cats:'bold,immersive', tags:[`fonturi variabile,text uriaș,reacție la cursor,marquee,mișcare tipografică`,`variable fonts,giant text,pointer reaction,marquee,typographic motion`],
+cx:4, mo:5, ix:4, th:'dark', mood:'neon', proj:'portfolio,landing,blog',
+pros:[`Identitate puternică fără imagini;Foarte demonstrativ;Ușor ca greutate`,`Strong identity without imagery;Highly demonstrative;Light on assets`],
+cons:[`Lizibilitate riscantă;Necesită mișcare redusă bine gândită`,`Legibility risk;Needs a carefully designed reduced-motion mode`],
+pal:['#0E0E10','#17171A','#F5F2EA','#D7FF3A','#FF4D8D','#A3A3A8'],
+font:{d:'Bricolage Grotesque',dw:800,b:'DM Sans',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[18,1.5],r:'999px',bd:'1px solid #F5F2EA',sh:'none',tex:[`Fără texturi; mărimea și greutatea fontului sunt textura`,`No textures; font size and weight are the texture`],sp:8,grid:[`Grilă liberă, titlurile ocupă lățimea completă, 8 coloane pentru text`,`Free grid, headlines take full width, 8 columns for text`],dur:'420ms',ease:'cubic-bezier(.16,1,.3,1)',comps:'Hero word,Marquee,Weight slider,Text scrambler,Pill CTA',st:[`hover: greutatea fontului urcă la 800 și literele se despart; focus: contur lime`,`hover: font weight rises to 800 and letters part; focus: lime outline`]},
+lay:'stack', shape:'sharp', dens:2, expr:10, orig:8, sim:'spotlight-cursor,neon-maximalism,anti-design-chaos', cov:'16/10',
+bp:{comp:[`Un cuvânt de 20vw domină primul ecran; textul secundar stă pe o singură linie sub el, iar marquee-ul taie pagina în secțiuni.`,`A 20vw word dominates the first screen; secondary text sits on a single line beneath it and a marquee slices the page into sections.`],
+type:[`Font variabil cu axă de greutate (200–800); titluri la 12–20vw, corp 18px; spațiere ajustată dinamic la hover.`,`Variable font with a weight axis (200–800); headings at 12–20vw, body 18px; tracking adjusted dynamically on hover.`],
+color:[`Fundal aproape negru, text crem, un lime acid pentru cuvântul activ și un roz pentru erori sau accente rare.`,`Near-black ground, cream text, acid lime for the active word and a pink for errors or rare accents.`],
+img:[`Aproape fără imagini; dacă apar, sunt decupaje monocrome tăiate de litere (mask-image).`,`Almost no imagery; when present, monochrome cut-outs masked by letterforms.`],
+nav:[`Linkuri de text uriașe care își schimbă greutatea la hover; pe telefon, listă verticală plină de cuvinte.`,`Oversized text links that change weight on hover; on phones a vertical list of words.`],
+mot:[`Mișcare pe transform și font-variation-settings, 420ms cu ease-out lung; marquee de 30s per buclă.`,`Motion on transform and font-variation-settings, 420ms long ease-out; 30s marquee loop.`],
+ix:[`Cuvântul urmărește cursorul (greutate și înclinare); un câmp „scrie cuvântul tău” cu stiluri de mișcare; scramble la hover.`,`The word tracks the pointer (weight and slant); a “type your word” field with motion presets; scramble on hover.`],
+avoid:[`Animarea paragrafelor lungi, litere sub 14px în mișcare, contrast scăzut, mai mult de două efecte simultane.`,`Animating long paragraphs, moving letters under 14px, low contrast, more than two simultaneous effects.`]},
+resp:[`Desktop: cuvânt la 20vw. Tabletă: 16vw. Telefon: 18vw pe două rânduri, efectul de cursor înlocuit de atingere și înclinare prin slider.`,`Desktop: 20vw word. Tablet: 16vw. Phone: 18vw over two lines, pointer effect replaced by touch and a slider.`]
+};

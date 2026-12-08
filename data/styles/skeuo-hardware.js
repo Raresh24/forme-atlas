@@ -1,0 +1,21 @@
+export default {
+id:'skeuo-hardware', name:['Skeuomorfism Hardware','Skeuomorphic Hardware'], al:'skeuomorphism,hardware ui,knobs,synth,audio gear,faders,rack ui,led',
+desc:[`Butoane, potențiometre, LED-uri și faders ca pe un aparat real. Interfața invită la atingere și la experimentare.`,`Buttons, knobs, LEDs and faders like a real device. The interface invites touch and experimentation.`],
+cats:'craft,retro,immersive', tags:[`potențiometre,faders,LED-uri,metal periat,bevel,ecran VU`,`knobs,faders,LEDs,brushed metal,bevels,VU meter`],
+cx:4, mo:3, ix:5, th:'dark', mood:'dark', proj:'game,saas,portfolio,education',
+pros:[`Controalele se înțeleg instant;Foarte plăcut la atingere;Memorabil`,`Controls are understood instantly;Very satisfying to touch;Memorable`],
+cons:[`Cod complex pentru textură;Spațiu consumat de controale`,`Complex code for texture;Controls consume space`],
+pal:['#2B2B2E','#3A3A3F','#EDEDED','#FF5A1F','#3DDC84','#A8A8B0'],
+font:{d:'Big Shoulders Display',dw:700,b:'DM Mono',bw:400,df:'sans',bf:'mono'},
+dna:{sc:[15,1.25],r:'12px',bd:'1px solid #1A1A1D',sh:'inset 0 1px 0 rgba(255,255,255,.12), 0 6px 14px rgba(0,0,0,.5)',tex:[`Metal periat (repeating-linear-gradient), șuruburi, rainuri; LED-uri cu glow`,`Brushed metal (repeating-linear-gradient), screws, grooves; glowing LEDs`],sp:8,grid:[`Panou de aparat pe 12 coloane, module de 120–240px, rânduri de fader`,`Device panel on 12 columns, 120–240px modules, fader rows`],dur:'160ms',ease:'cubic-bezier(.3,0,.2,1)',comps:'Knob,Fader,LED,VU meter,Toggle switch',st:[`active: butonul intră 2px; LED-ul aferent se aprinde; focus: contur portocaliu`,`active: button sinks 2px; its LED lights; focus: orange outline`]},
+lay:'grid', shape:'round', dens:4, expr:7, orig:6, sim:'soft-neumorphism,dark-futuristic,immersive-3d', cov:'16/10',
+bp:{comp:[`Un panou de mixer: patru faders, două potențiometre mari, un ecran VU și un rând de butoane cu LED sub un titlu de aparat.`,`A mixer panel: four faders, two large knobs, a VU screen and a row of LED buttons beneath a device nameplate.`],
+type:[`Big Shoulders Display 700 în majuscule pentru etichete de panou, DM Mono 14px pentru valori; text gravat.`,`Uppercase Big Shoulders Display 700 for panel labels, DM Mono 14px for values; engraved-look text.`],
+color:[`Antracit metalic, portocaliu pentru accente active, verde pentru semnale; text gri-deschis.`,`Metallic charcoal, orange for active accents, green for signals; light-grey text.`],
+img:[`Controale desenate din CSS/SVG, texturi de metal; fără fotografii de produs.`,`Controls drawn in CSS/SVG, metal textures; no product photography.`],
+nav:[`Selector de canale cu butoane LED; pe telefon, un singur modul pe ecran cu săgeți.`,`A channel selector with LED buttons; one module per screen with arrows on phones.`],
+mot:[`Faders și potențiometre cu inerție de 160ms, VU cu balistică reală, LED-uri care pâlpâie scurt.`,`Faders and knobs with 160ms inertia, a VU with realistic ballistics, LEDs that flicker briefly.`],
+ix:[`Potențiometre rotite prin drag; faders trași; butoane cu LED; ecran VU live; sunet opțional prin Web Audio, oprit implicit.`,`Knobs rotated by drag; draggable faders; LED buttons; a live VU screen; optional Web Audio sound, off by default.`],
+avoid:[`Texturi foto de metal grele, controale fără acces din tastatură, sunete automate, text mic gravat fără contrast.`,`Heavy photographic metal textures, controls without keyboard access, autoplay sound, small engraved text without contrast.`]},
+resp:[`Desktop: panou de 12 coloane. Tabletă: două rânduri de module. Telefon: un modul pe ecran, controale la 56px, glisare între module.`,`Desktop: 12-column panel. Tablet: two rows of modules. Phone: one module per screen, 56px controls, swipe between modules.`]
+};

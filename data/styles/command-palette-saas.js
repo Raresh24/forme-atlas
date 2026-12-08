@@ -1,0 +1,21 @@
+export default {
+id:'command-palette-saas', name:['SaaS cu Paletă de Comenzi','Command-Palette SaaS'], al:'command palette,cmd k,keyboard first,saas ui,linear style,productivity ui,power user',
+desc:[`Totul se face cu tastatura: o paletă de comenzi ⌘K, linii subțiri și o interfață care se retrage din calea utilizatorului.`,`Everything works from the keyboard: a ⌘K command palette, thin lines and an interface that gets out of the user's way.`],
+cats:'minimal,technical', tags:[`paletă de comenzi,scurtături,linii subțiri,densitate medie,focus clar,temă dublă`,`command palette,shortcuts,hairlines,medium density,clear focus,dual theme`],
+cx:3, mo:2, ix:5, th:'both', mood:'mono', proj:'saas,dashboard,landing',
+pros:[`Foarte rapid pentru experți;Aspect curat;Ușor de extins`,`Very fast for experts;Clean look;Easy to extend`],
+cons:[`Descoperibilitate scăzută fără indicii;Poate părea generic`,`Low discoverability without hints;Can feel generic`],
+pal:['#FAFAFB','#FFFFFF','#14151A','#5B5BD6','#12A594','#60646C'], palDark:['#0C0C0F','#16161B','#EDEDEF','#8E8EF0','#3DD6C3','#9B9BA5'],
+font:{d:'Inter Tight',dw:600,b:'Inter',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[14,1.2],r:'10px',bd:'1px solid rgba(20,21,26,.10)',sh:'0 8px 30px rgba(20,21,26,.12)',tex:[`Fără texturi; lumină discretă de margine sus pe suprafețe ridicate`,`No textures; a faint top edge light on raised surfaces`],sp:4,grid:[`Rail 220px + listă 360px + panou de detalii; paleta centrată de 560px`,`220px rail, 360px list and a detail panel; centred 560px palette`],dur:'140ms',ease:'cubic-bezier(.2,0,0,1)',comps:'Command palette,Kbd chip,List row,Detail panel,Toast',st:[`focus: inel indigo de 2px; rând activ evidențiat; scurtături afișate în chip-uri kbd`,`focus: 2px indigo ring; active row highlighted; shortcuts shown in kbd chips`]},
+lay:'centered', shape:'round', dens:3, expr:3, orig:3, sim:'data-dense-dashboard,terminal-tui,accessible-calm', cov:'16/10',
+bp:{comp:[`Un tablou de sarcini în trei coloane (rail, listă, detalii) și, deasupra, paleta de comenzi centrată cu rezultate grupate.`,`A task board in three columns (rail, list, details) and, above it, a centred command palette with grouped results.`],
+type:[`Inter Tight 600 pentru titluri la 20–40px, Inter 14px pentru UI, JetBrains Mono pentru chip-uri kbd.`,`Inter Tight 600 for 20–40px headings, Inter 14px for UI, JetBrains Mono for kbd chips.`],
+color:[`Alb-rece sau negru-moale, un indigo pentru focus și acțiuni, un turcoaz pentru succes; gri pentru restul.`,`Cool white or soft black, one indigo for focus and actions, a teal for success; grey for everything else.`],
+img:[`Fără ilustrații mari; capturi de produs în cadre fine; pictograme liniare de 16px.`,`No large illustrations; product screenshots in thin frames; 16px line icons.`],
+nav:[`Navigare principală prin ⌘K și rail; scurtături G apoi I (inbox) ș.a.; pe telefon, buton de căutare care deschide paleta.`,`Primary navigation through ⌘K and the rail; G-then-I style shortcuts; a search button opening the palette on phones.`],
+mot:[`Doar 140ms pentru deschiderea paletei și evidențiere; fără mișcări decorative.`,`Only 140ms for palette open and highlight; no decorative motion.`],
+ix:[`Paletă reală: filtrează comenzile, navighează cu săgeți, Enter execută (schimbă tema, creează sarcină, mută sarcină); chip-uri de scurtături.`,`A working palette: filters commands, arrow navigation, Enter executes (switch theme, create task, move task); shortcut chips.`],
+avoid:[`Funcții doar cu mouse, scurtături fără indicii vizibile, mai mult de un accent, ilustrații de stoc, modale suprapuse.`,`Mouse-only features, shortcuts without visible hints, more than one accent, stock illustrations, stacked modals.`]},
+resp:[`Desktop: trei coloane + paletă. Tabletă: rail ascuns, două coloane. Telefon: o coloană, paleta pe tot ecranul, scurtături ascunse.`,`Desktop: three columns plus palette. Tablet: hidden rail, two columns. Phone: one column, full-screen palette, hidden shortcuts.`]
+};

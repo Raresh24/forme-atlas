@@ -1,0 +1,3522 @@
+{
+ "aurora-gradient": {
+  "cover": {
+   "id": "aurora-gradient:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/aurora-gradient/cover.webp",
+   "sm": "assets/img/aurora-gradient/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "67bc669d0332010c",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Gradient Aurora pe desktop",
+    "en": "Main screen of the Aurora Gradient demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "aurora-gradient:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/aurora-gradient/components.webp",
+    "sm": "assets/img/aurora-gradient/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "1ff61410a2ea557c",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Gradient Aurora",
+     "en": "Working components of the Aurora Gradient style"
+    }
+   },
+   {
+    "id": "aurora-gradient:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/aurora-gradient/exercise.webp",
+    "sm": "assets/img/aurora-gradient/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "13a65699a164c425",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Gradient Aurora",
+     "en": "Interactive exercise zone of the Aurora Gradient style"
+    }
+   },
+   {
+    "id": "aurora-gradient:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/aurora-gradient/active.webp",
+    "sm": "assets/img/aurora-gradient/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "4e220610e794cb1b",
+    "alt": {
+     "ro": "Stilul Gradient Aurora într-o stare interactivă (după o acțiune)",
+     "en": "The Aurora Gradient style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "aurora-gradient:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/aurora-gradient/m-top.webp",
+    "sm": "assets/img/aurora-gradient/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "29cf75f52542be85",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Gradient Aurora",
+     "en": "Real phone layout (375 px) for Aurora Gradient"
+    }
+   },
+   {
+    "id": "aurora-gradient:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/aurora-gradient/m-exercise.webp",
+    "sm": "assets/img/aurora-gradient/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "1b585a32907467e0",
+    "alt": {
+     "ro": "Exercițiul interactiv Gradient Aurora pe telefon",
+     "en": "The Aurora Gradient interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "liquid-glass": {
+  "cover": {
+   "id": "liquid-glass:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/liquid-glass/cover.webp",
+   "sm": "assets/img/liquid-glass/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "c73e9a4a79989ef4",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Liquid Glass pe desktop",
+    "en": "Main screen of the Liquid Glass demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "liquid-glass:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/liquid-glass/components.webp",
+    "sm": "assets/img/liquid-glass/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "1cb6be4aac913823",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Liquid Glass",
+     "en": "Working components of the Liquid Glass style"
+    }
+   },
+   {
+    "id": "liquid-glass:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/liquid-glass/exercise.webp",
+    "sm": "assets/img/liquid-glass/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "8d682dd4f9888057",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Liquid Glass",
+     "en": "Interactive exercise zone of the Liquid Glass style"
+    }
+   },
+   {
+    "id": "liquid-glass:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/liquid-glass/active.webp",
+    "sm": "assets/img/liquid-glass/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "60105d24709e86ac",
+    "alt": {
+     "ro": "Stilul Liquid Glass într-o stare interactivă (după o acțiune)",
+     "en": "The Liquid Glass style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "liquid-glass:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/liquid-glass/m-top.webp",
+    "sm": "assets/img/liquid-glass/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "c7f32abc316e8b0f",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Liquid Glass",
+     "en": "Real phone layout (375 px) for Liquid Glass"
+    }
+   },
+   {
+    "id": "liquid-glass:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/liquid-glass/m-exercise.webp",
+    "sm": "assets/img/liquid-glass/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "02960c457ed99030",
+    "alt": {
+     "ro": "Exercițiul interactiv Liquid Glass pe telefon",
+     "en": "The Liquid Glass interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "dark-futuristic": {
+  "cover": {
+   "id": "dark-futuristic:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/dark-futuristic/cover.webp",
+   "sm": "assets/img/dark-futuristic/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "3e5a35aa52feacb7",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Dark Futuristic pe desktop",
+    "en": "Main screen of the Dark Futuristic demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "dark-futuristic:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/dark-futuristic/components.webp",
+    "sm": "assets/img/dark-futuristic/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "cd5f718e0210ef79",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Dark Futuristic",
+     "en": "Working components of the Dark Futuristic style"
+    }
+   },
+   {
+    "id": "dark-futuristic:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/dark-futuristic/exercise.webp",
+    "sm": "assets/img/dark-futuristic/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "dd32bb4ceffca977",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Dark Futuristic",
+     "en": "Interactive exercise zone of the Dark Futuristic style"
+    }
+   },
+   {
+    "id": "dark-futuristic:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/dark-futuristic/active.webp",
+    "sm": "assets/img/dark-futuristic/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "e7cf5fbfdf9c41f4",
+    "alt": {
+     "ro": "Stilul Dark Futuristic într-o stare interactivă (după o acțiune)",
+     "en": "The Dark Futuristic style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "dark-futuristic:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/dark-futuristic/m-top.webp",
+    "sm": "assets/img/dark-futuristic/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "0f0bfa143467a734",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Dark Futuristic",
+     "en": "Real phone layout (375 px) for Dark Futuristic"
+    }
+   },
+   {
+    "id": "dark-futuristic:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/dark-futuristic/m-exercise.webp",
+    "sm": "assets/img/dark-futuristic/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "a151716b4d854cae",
+    "alt": {
+     "ro": "Exercițiul interactiv Dark Futuristic pe telefon",
+     "en": "The Dark Futuristic interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "spatial-ui": {
+  "cover": {
+   "id": "spatial-ui:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/spatial-ui/cover.webp",
+   "sm": "assets/img/spatial-ui/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "1a1c010138bae3e8",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Spatial UI pe desktop",
+    "en": "Main screen of the Spatial UI demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "spatial-ui:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/spatial-ui/components.webp",
+    "sm": "assets/img/spatial-ui/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "f3e72382a1dd141c",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Spatial UI",
+     "en": "Working components of the Spatial UI style"
+    }
+   },
+   {
+    "id": "spatial-ui:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/spatial-ui/exercise.webp",
+    "sm": "assets/img/spatial-ui/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "7287d68f5abffd8d",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Spatial UI",
+     "en": "Interactive exercise zone of the Spatial UI style"
+    }
+   },
+   {
+    "id": "spatial-ui:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/spatial-ui/active.webp",
+    "sm": "assets/img/spatial-ui/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "a8db06741d8bd39d",
+    "alt": {
+     "ro": "Stilul Spatial UI într-o stare interactivă (după o acțiune)",
+     "en": "The Spatial UI style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "spatial-ui:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/spatial-ui/m-top.webp",
+    "sm": "assets/img/spatial-ui/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "6b3d7d2a280c2930",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Spatial UI",
+     "en": "Real phone layout (375 px) for Spatial UI"
+    }
+   },
+   {
+    "id": "spatial-ui:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/spatial-ui/m-exercise.webp",
+    "sm": "assets/img/spatial-ui/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "77e39373221cb666",
+    "alt": {
+     "ro": "Exercițiul interactiv Spatial UI pe telefon",
+     "en": "The Spatial UI interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "immersive-3d": {
+  "cover": {
+   "id": "immersive-3d:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/immersive-3d/cover.webp",
+   "sm": "assets/img/immersive-3d/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "bd467305507af66c",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului 3D Imersiv pe desktop",
+    "en": "Main screen of the Immersive 3D demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "immersive-3d:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/immersive-3d/components.webp",
+    "sm": "assets/img/immersive-3d/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "593be61d89b85aef",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului 3D Imersiv",
+     "en": "Working components of the Immersive 3D style"
+    }
+   },
+   {
+    "id": "immersive-3d:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/immersive-3d/exercise.webp",
+    "sm": "assets/img/immersive-3d/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "3c99da92c0de877d",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului 3D Imersiv",
+     "en": "Interactive exercise zone of the Immersive 3D style"
+    }
+   },
+   {
+    "id": "immersive-3d:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/immersive-3d/active.webp",
+    "sm": "assets/img/immersive-3d/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "21c028bb32386c00",
+    "alt": {
+     "ro": "Stilul 3D Imersiv într-o stare interactivă (după o acțiune)",
+     "en": "The Immersive 3D style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "immersive-3d:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/immersive-3d/m-top.webp",
+    "sm": "assets/img/immersive-3d/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "309e0a745482f192",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru 3D Imersiv",
+     "en": "Real phone layout (375 px) for Immersive 3D"
+    }
+   },
+   {
+    "id": "immersive-3d:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/immersive-3d/m-exercise.webp",
+    "sm": "assets/img/immersive-3d/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "068d9b3a30384d27",
+    "alt": {
+     "ro": "Exercițiul interactiv 3D Imersiv pe telefon",
+     "en": "The Immersive 3D interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "swiss-grid": {
+  "cover": {
+   "id": "swiss-grid:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/swiss-grid/cover.webp",
+   "sm": "assets/img/swiss-grid/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "902e805b7fa46e17",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Swiss Grid pe desktop",
+    "en": "Main screen of the Swiss Grid demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "swiss-grid:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/swiss-grid/components.webp",
+    "sm": "assets/img/swiss-grid/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "0b1b99e4e7a00e49",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Swiss Grid",
+     "en": "Working components of the Swiss Grid style"
+    }
+   },
+   {
+    "id": "swiss-grid:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/swiss-grid/exercise.webp",
+    "sm": "assets/img/swiss-grid/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "6c13f3d5d59e718d",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Swiss Grid",
+     "en": "Interactive exercise zone of the Swiss Grid style"
+    }
+   },
+   {
+    "id": "swiss-grid:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/swiss-grid/active.webp",
+    "sm": "assets/img/swiss-grid/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "7e96ef2f09c48bdb",
+    "alt": {
+     "ro": "Stilul Swiss Grid într-o stare interactivă (după o acțiune)",
+     "en": "The Swiss Grid style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "swiss-grid:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/swiss-grid/m-top.webp",
+    "sm": "assets/img/swiss-grid/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "9a7e8d7a40c3c472",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Swiss Grid",
+     "en": "Real phone layout (375 px) for Swiss Grid"
+    }
+   },
+   {
+    "id": "swiss-grid:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/swiss-grid/m-exercise.webp",
+    "sm": "assets/img/swiss-grid/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "08b364d807f81016",
+    "alt": {
+     "ro": "Exercițiul interactiv Swiss Grid pe telefon",
+     "en": "The Swiss Grid interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "kinetic-typography": {
+  "cover": {
+   "id": "kinetic-typography:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/kinetic-typography/cover.webp",
+   "sm": "assets/img/kinetic-typography/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "80efe055b7d89509",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Tipografie Cinetică pe desktop",
+    "en": "Main screen of the Kinetic Typography demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "kinetic-typography:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/kinetic-typography/components.webp",
+    "sm": "assets/img/kinetic-typography/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "3b703ff824bb91f9",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Tipografie Cinetică",
+     "en": "Working components of the Kinetic Typography style"
+    }
+   },
+   {
+    "id": "kinetic-typography:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/kinetic-typography/exercise.webp",
+    "sm": "assets/img/kinetic-typography/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "a9b5aaa5b6dc22ab",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Tipografie Cinetică",
+     "en": "Interactive exercise zone of the Kinetic Typography style"
+    }
+   },
+   {
+    "id": "kinetic-typography:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/kinetic-typography/active.webp",
+    "sm": "assets/img/kinetic-typography/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "0cbf0b25f0fd1b9e",
+    "alt": {
+     "ro": "Stilul Tipografie Cinetică într-o stare interactivă (după o acțiune)",
+     "en": "The Kinetic Typography style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "kinetic-typography:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/kinetic-typography/m-top.webp",
+    "sm": "assets/img/kinetic-typography/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "6153fd554fefd72b",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Tipografie Cinetică",
+     "en": "Real phone layout (375 px) for Kinetic Typography"
+    }
+   },
+   {
+    "id": "kinetic-typography:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/kinetic-typography/m-exercise.webp",
+    "sm": "assets/img/kinetic-typography/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "b8c25c66737fa99f",
+    "alt": {
+     "ro": "Exercițiul interactiv Tipografie Cinetică pe telefon",
+     "en": "The Kinetic Typography interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "neo-brutalism": {
+  "cover": {
+   "id": "neo-brutalism:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/neo-brutalism/cover.webp",
+   "sm": "assets/img/neo-brutalism/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "6da6c4273cb7819e",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Neo-Brutalism pe desktop",
+    "en": "Main screen of the Neo-Brutalism demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "neo-brutalism:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/neo-brutalism/components.webp",
+    "sm": "assets/img/neo-brutalism/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "58d5c11ae75c4976",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Neo-Brutalism",
+     "en": "Working components of the Neo-Brutalism style"
+    }
+   },
+   {
+    "id": "neo-brutalism:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/neo-brutalism/exercise.webp",
+    "sm": "assets/img/neo-brutalism/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "8f1ece707e8c28f8",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Neo-Brutalism",
+     "en": "Interactive exercise zone of the Neo-Brutalism style"
+    }
+   },
+   {
+    "id": "neo-brutalism:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/neo-brutalism/active.webp",
+    "sm": "assets/img/neo-brutalism/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "f76217e80989f0cc",
+    "alt": {
+     "ro": "Stilul Neo-Brutalism într-o stare interactivă (după o acțiune)",
+     "en": "The Neo-Brutalism style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "neo-brutalism:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/neo-brutalism/m-top.webp",
+    "sm": "assets/img/neo-brutalism/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "2662624c7b7e3c5e",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Neo-Brutalism",
+     "en": "Real phone layout (375 px) for Neo-Brutalism"
+    }
+   },
+   {
+    "id": "neo-brutalism:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/neo-brutalism/m-exercise.webp",
+    "sm": "assets/img/neo-brutalism/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "6b13dc7fb9aadddc",
+    "alt": {
+     "ro": "Exercițiul interactiv Neo-Brutalism pe telefon",
+     "en": "The Neo-Brutalism interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "pixel-art": {
+  "cover": {
+   "id": "pixel-art:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/pixel-art/cover.webp",
+   "sm": "assets/img/pixel-art/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "0d8bef25be03d4f0",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Pixel Art pe desktop",
+    "en": "Main screen of the Pixel Art demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "pixel-art:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/pixel-art/components.webp",
+    "sm": "assets/img/pixel-art/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "b65d5571ae29a690",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Pixel Art",
+     "en": "Working components of the Pixel Art style"
+    }
+   },
+   {
+    "id": "pixel-art:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/pixel-art/exercise.webp",
+    "sm": "assets/img/pixel-art/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "b647f96461587fe0",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Pixel Art",
+     "en": "Interactive exercise zone of the Pixel Art style"
+    }
+   },
+   {
+    "id": "pixel-art:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/pixel-art/active.webp",
+    "sm": "assets/img/pixel-art/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "c9403f7ea4d50bf5",
+    "alt": {
+     "ro": "Stilul Pixel Art într-o stare interactivă (după o acțiune)",
+     "en": "The Pixel Art style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "pixel-art:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/pixel-art/m-top.webp",
+    "sm": "assets/img/pixel-art/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "02f7992d48306821",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Pixel Art",
+     "en": "Real phone layout (375 px) for Pixel Art"
+    }
+   },
+   {
+    "id": "pixel-art:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/pixel-art/m-exercise.webp",
+    "sm": "assets/img/pixel-art/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "5b36ece77dbb2cb2",
+    "alt": {
+     "ro": "Exercițiul interactiv Pixel Art pe telefon",
+     "en": "The Pixel Art interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "accessible-calm": {
+  "cover": {
+   "id": "accessible-calm:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/accessible-calm/cover.webp",
+   "sm": "assets/img/accessible-calm/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "a52aeaeb9571059f",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Calm Accesibil pe desktop",
+    "en": "Main screen of the Accessible Calm demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "accessible-calm:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/accessible-calm/components.webp",
+    "sm": "assets/img/accessible-calm/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "c237dd96b063a7d3",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Calm Accesibil",
+     "en": "Working components of the Accessible Calm style"
+    }
+   },
+   {
+    "id": "accessible-calm:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/accessible-calm/exercise.webp",
+    "sm": "assets/img/accessible-calm/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "9ddac8a91c2c7a8c",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Calm Accesibil",
+     "en": "Interactive exercise zone of the Accessible Calm style"
+    }
+   },
+   {
+    "id": "accessible-calm:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/accessible-calm/active.webp",
+    "sm": "assets/img/accessible-calm/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "62e9d1124503d00c",
+    "alt": {
+     "ro": "Stilul Calm Accesibil într-o stare interactivă (după o acțiune)",
+     "en": "The Accessible Calm style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "accessible-calm:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/accessible-calm/m-top.webp",
+    "sm": "assets/img/accessible-calm/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "dd0013319188f481",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Calm Accesibil",
+     "en": "Real phone layout (375 px) for Accessible Calm"
+    }
+   },
+   {
+    "id": "accessible-calm:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/accessible-calm/m-exercise.webp",
+    "sm": "assets/img/accessible-calm/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "63d0cbc869ff1985",
+    "alt": {
+     "ro": "Exercițiul interactiv Calm Accesibil pe telefon",
+     "en": "The Accessible Calm interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "bento-grid": {
+  "cover": {
+   "id": "bento-grid:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/bento-grid/cover.webp",
+   "sm": "assets/img/bento-grid/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "048b97cb8a515223",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Bento Grid pe desktop",
+    "en": "Main screen of the Bento Grid demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "bento-grid:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/bento-grid/components.webp",
+    "sm": "assets/img/bento-grid/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "ae8c6725bbde0078",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Bento Grid",
+     "en": "Working components of the Bento Grid style"
+    }
+   },
+   {
+    "id": "bento-grid:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/bento-grid/exercise.webp",
+    "sm": "assets/img/bento-grid/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "f29248607b0ad001",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Bento Grid",
+     "en": "Interactive exercise zone of the Bento Grid style"
+    }
+   },
+   {
+    "id": "bento-grid:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/bento-grid/active.webp",
+    "sm": "assets/img/bento-grid/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "7b32dd75798665eb",
+    "alt": {
+     "ro": "Stilul Bento Grid într-o stare interactivă (după o acțiune)",
+     "en": "The Bento Grid style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "bento-grid:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/bento-grid/m-top.webp",
+    "sm": "assets/img/bento-grid/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "71ce51c33f32e0fa",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Bento Grid",
+     "en": "Real phone layout (375 px) for Bento Grid"
+    }
+   },
+   {
+    "id": "bento-grid:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/bento-grid/m-exercise.webp",
+    "sm": "assets/img/bento-grid/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "0932059a80cf338e",
+    "alt": {
+     "ro": "Exercițiul interactiv Bento Grid pe telefon",
+     "en": "The Bento Grid interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "editorial-magazine": {
+  "cover": {
+   "id": "editorial-magazine:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/editorial-magazine/cover.webp",
+   "sm": "assets/img/editorial-magazine/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "54d5ec0e28622d8e",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Revistă Editorială pe desktop",
+    "en": "Main screen of the Editorial Magazine demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "editorial-magazine:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/editorial-magazine/components.webp",
+    "sm": "assets/img/editorial-magazine/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "d9bca8ce592121d2",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Revistă Editorială",
+     "en": "Working components of the Editorial Magazine style"
+    }
+   },
+   {
+    "id": "editorial-magazine:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/editorial-magazine/exercise.webp",
+    "sm": "assets/img/editorial-magazine/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "3e2cdde409d2835d",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Revistă Editorială",
+     "en": "Interactive exercise zone of the Editorial Magazine style"
+    }
+   },
+   {
+    "id": "editorial-magazine:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/editorial-magazine/active.webp",
+    "sm": "assets/img/editorial-magazine/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "8f77de4d99fa2f7e",
+    "alt": {
+     "ro": "Stilul Revistă Editorială într-o stare interactivă (după o acțiune)",
+     "en": "The Editorial Magazine style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "editorial-magazine:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/editorial-magazine/m-top.webp",
+    "sm": "assets/img/editorial-magazine/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "f1b21ca237fa6baa",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Revistă Editorială",
+     "en": "Real phone layout (375 px) for Editorial Magazine"
+    }
+   },
+   {
+    "id": "editorial-magazine:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/editorial-magazine/m-exercise.webp",
+    "sm": "assets/img/editorial-magazine/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "780a8fce78ef917e",
+    "alt": {
+     "ro": "Exercițiul interactiv Revistă Editorială pe telefon",
+     "en": "The Editorial Magazine interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "y2k-chrome": {
+  "cover": {
+   "id": "y2k-chrome:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/y2k-chrome/cover.webp",
+   "sm": "assets/img/y2k-chrome/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "e0eee88d0a9f5358",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Y2K Chrome pe desktop",
+    "en": "Main screen of the Y2K Chrome demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "y2k-chrome:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/y2k-chrome/components.webp",
+    "sm": "assets/img/y2k-chrome/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "40b8a04338151bfc",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Y2K Chrome",
+     "en": "Working components of the Y2K Chrome style"
+    }
+   },
+   {
+    "id": "y2k-chrome:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/y2k-chrome/exercise.webp",
+    "sm": "assets/img/y2k-chrome/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "a1ad871541c0a0d9",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Y2K Chrome",
+     "en": "Interactive exercise zone of the Y2K Chrome style"
+    }
+   },
+   {
+    "id": "y2k-chrome:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/y2k-chrome/active.webp",
+    "sm": "assets/img/y2k-chrome/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "16287b7dc03c1a47",
+    "alt": {
+     "ro": "Stilul Y2K Chrome într-o stare interactivă (după o acțiune)",
+     "en": "The Y2K Chrome style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "y2k-chrome:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/y2k-chrome/m-top.webp",
+    "sm": "assets/img/y2k-chrome/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "8d4751262a153f45",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Y2K Chrome",
+     "en": "Real phone layout (375 px) for Y2K Chrome"
+    }
+   },
+   {
+    "id": "y2k-chrome:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/y2k-chrome/m-exercise.webp",
+    "sm": "assets/img/y2k-chrome/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "30fa09e68457b1b9",
+    "alt": {
+     "ro": "Exercițiul interactiv Y2K Chrome pe telefon",
+     "en": "The Y2K Chrome interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "memphis-pop": {
+  "cover": {
+   "id": "memphis-pop:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/memphis-pop/cover.webp",
+   "sm": "assets/img/memphis-pop/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "bb161a88ea69b911",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Memphis Pop pe desktop",
+    "en": "Main screen of the Memphis Pop demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "memphis-pop:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/memphis-pop/components.webp",
+    "sm": "assets/img/memphis-pop/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "39da150be44b6ac1",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Memphis Pop",
+     "en": "Working components of the Memphis Pop style"
+    }
+   },
+   {
+    "id": "memphis-pop:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/memphis-pop/exercise.webp",
+    "sm": "assets/img/memphis-pop/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "263613b9ff6f39ac",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Memphis Pop",
+     "en": "Interactive exercise zone of the Memphis Pop style"
+    }
+   },
+   {
+    "id": "memphis-pop:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/memphis-pop/active.webp",
+    "sm": "assets/img/memphis-pop/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "ad74307d5d1051a6",
+    "alt": {
+     "ro": "Stilul Memphis Pop într-o stare interactivă (după o acțiune)",
+     "en": "The Memphis Pop style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "memphis-pop:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/memphis-pop/m-top.webp",
+    "sm": "assets/img/memphis-pop/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "0fd318e79f4b7ded",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Memphis Pop",
+     "en": "Real phone layout (375 px) for Memphis Pop"
+    }
+   },
+   {
+    "id": "memphis-pop:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/memphis-pop/m-exercise.webp",
+    "sm": "assets/img/memphis-pop/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "2d38f8f11739e1d7",
+    "alt": {
+     "ro": "Exercițiul interactiv Memphis Pop pe telefon",
+     "en": "The Memphis Pop interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "synthwave-grid": {
+  "cover": {
+   "id": "synthwave-grid:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/synthwave-grid/cover.webp",
+   "sm": "assets/img/synthwave-grid/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "990b39daa0409b6f",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Synthwave Grid pe desktop",
+    "en": "Main screen of the Synthwave Grid demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "synthwave-grid:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/synthwave-grid/components.webp",
+    "sm": "assets/img/synthwave-grid/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "e927d914ed27771d",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Synthwave Grid",
+     "en": "Working components of the Synthwave Grid style"
+    }
+   },
+   {
+    "id": "synthwave-grid:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/synthwave-grid/exercise.webp",
+    "sm": "assets/img/synthwave-grid/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "dad2a503bf521ad7",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Synthwave Grid",
+     "en": "Interactive exercise zone of the Synthwave Grid style"
+    }
+   },
+   {
+    "id": "synthwave-grid:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/synthwave-grid/active.webp",
+    "sm": "assets/img/synthwave-grid/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "e86c8a7e6ef1766e",
+    "alt": {
+     "ro": "Stilul Synthwave Grid într-o stare interactivă (după o acțiune)",
+     "en": "The Synthwave Grid style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "synthwave-grid:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/synthwave-grid/m-top.webp",
+    "sm": "assets/img/synthwave-grid/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "65ed8cbcd808d3ff",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Synthwave Grid",
+     "en": "Real phone layout (375 px) for Synthwave Grid"
+    }
+   },
+   {
+    "id": "synthwave-grid:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/synthwave-grid/m-exercise.webp",
+    "sm": "assets/img/synthwave-grid/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "da91cd12a44d910c",
+    "alt": {
+     "ro": "Exercițiul interactiv Synthwave Grid pe telefon",
+     "en": "The Synthwave Grid interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "soft-neumorphism": {
+  "cover": {
+   "id": "soft-neumorphism:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/soft-neumorphism/cover.webp",
+   "sm": "assets/img/soft-neumorphism/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "98f4d1a20a44ac6b",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Neumorfism Soft pe desktop",
+    "en": "Main screen of the Soft Neumorphism demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "soft-neumorphism:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/soft-neumorphism/components.webp",
+    "sm": "assets/img/soft-neumorphism/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "9072fc1372292915",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Neumorfism Soft",
+     "en": "Working components of the Soft Neumorphism style"
+    }
+   },
+   {
+    "id": "soft-neumorphism:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/soft-neumorphism/exercise.webp",
+    "sm": "assets/img/soft-neumorphism/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "be3db7b4b7643110",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Neumorfism Soft",
+     "en": "Interactive exercise zone of the Soft Neumorphism style"
+    }
+   },
+   {
+    "id": "soft-neumorphism:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/soft-neumorphism/active.webp",
+    "sm": "assets/img/soft-neumorphism/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "e56fe2fe15a35b5c",
+    "alt": {
+     "ro": "Stilul Neumorfism Soft într-o stare interactivă (după o acțiune)",
+     "en": "The Soft Neumorphism style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "soft-neumorphism:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/soft-neumorphism/m-top.webp",
+    "sm": "assets/img/soft-neumorphism/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "bde51243fb5a1fad",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Neumorfism Soft",
+     "en": "Real phone layout (375 px) for Soft Neumorphism"
+    }
+   },
+   {
+    "id": "soft-neumorphism:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/soft-neumorphism/m-exercise.webp",
+    "sm": "assets/img/soft-neumorphism/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "f82ab6ff146b04ef",
+    "alt": {
+     "ro": "Exercițiul interactiv Neumorfism Soft pe telefon",
+     "en": "The Soft Neumorphism interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "claymorphism": {
+  "cover": {
+   "id": "claymorphism:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/claymorphism/cover.webp",
+   "sm": "assets/img/claymorphism/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "27a97b45baa77898",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Claymorphism pe desktop",
+    "en": "Main screen of the Claymorphism demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "claymorphism:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/claymorphism/components.webp",
+    "sm": "assets/img/claymorphism/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "868dd5a6f4b7a67e",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Claymorphism",
+     "en": "Working components of the Claymorphism style"
+    }
+   },
+   {
+    "id": "claymorphism:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/claymorphism/exercise.webp",
+    "sm": "assets/img/claymorphism/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "5ad92d6c975bb4aa",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Claymorphism",
+     "en": "Interactive exercise zone of the Claymorphism style"
+    }
+   },
+   {
+    "id": "claymorphism:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/claymorphism/active.webp",
+    "sm": "assets/img/claymorphism/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "48d38b00c43bcebf",
+    "alt": {
+     "ro": "Stilul Claymorphism într-o stare interactivă (după o acțiune)",
+     "en": "The Claymorphism style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "claymorphism:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/claymorphism/m-top.webp",
+    "sm": "assets/img/claymorphism/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "1b00c0335860af40",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Claymorphism",
+     "en": "Real phone layout (375 px) for Claymorphism"
+    }
+   },
+   {
+    "id": "claymorphism:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/claymorphism/m-exercise.webp",
+    "sm": "assets/img/claymorphism/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "bd4ddbebed6a5fd4",
+    "alt": {
+     "ro": "Exercițiul interactiv Claymorphism pe telefon",
+     "en": "The Claymorphism interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "organic-fluid": {
+  "cover": {
+   "id": "organic-fluid:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/organic-fluid/cover.webp",
+   "sm": "assets/img/organic-fluid/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "b9cfda7694920b0d",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Organic Fluid pe desktop",
+    "en": "Main screen of the Organic Fluid demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "organic-fluid:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/organic-fluid/components.webp",
+    "sm": "assets/img/organic-fluid/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "4b5b769ba95339e4",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Organic Fluid",
+     "en": "Working components of the Organic Fluid style"
+    }
+   },
+   {
+    "id": "organic-fluid:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/organic-fluid/exercise.webp",
+    "sm": "assets/img/organic-fluid/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "b182126645b2845b",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Organic Fluid",
+     "en": "Interactive exercise zone of the Organic Fluid style"
+    }
+   },
+   {
+    "id": "organic-fluid:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/organic-fluid/active.webp",
+    "sm": "assets/img/organic-fluid/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "52902e3b9e374db7",
+    "alt": {
+     "ro": "Stilul Organic Fluid într-o stare interactivă (după o acțiune)",
+     "en": "The Organic Fluid style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "organic-fluid:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/organic-fluid/m-top.webp",
+    "sm": "assets/img/organic-fluid/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "fcd66aa5b94890a7",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Organic Fluid",
+     "en": "Real phone layout (375 px) for Organic Fluid"
+    }
+   },
+   {
+    "id": "organic-fluid:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/organic-fluid/m-exercise.webp",
+    "sm": "assets/img/organic-fluid/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "f257fc0e4c205989",
+    "alt": {
+     "ro": "Exercițiul interactiv Organic Fluid pe telefon",
+     "en": "The Organic Fluid interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "paper-collage": {
+  "cover": {
+   "id": "paper-collage:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/paper-collage/cover.webp",
+   "sm": "assets/img/paper-collage/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "b8473e563057bb03",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Colaj din Hârtie pe desktop",
+    "en": "Main screen of the Paper Collage demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "paper-collage:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/paper-collage/components.webp",
+    "sm": "assets/img/paper-collage/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "8d72685853b9ca21",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Colaj din Hârtie",
+     "en": "Working components of the Paper Collage style"
+    }
+   },
+   {
+    "id": "paper-collage:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/paper-collage/exercise.webp",
+    "sm": "assets/img/paper-collage/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "ed3f1dff883b1774",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Colaj din Hârtie",
+     "en": "Interactive exercise zone of the Paper Collage style"
+    }
+   },
+   {
+    "id": "paper-collage:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/paper-collage/active.webp",
+    "sm": "assets/img/paper-collage/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "36f047e597be55eb",
+    "alt": {
+     "ro": "Stilul Colaj din Hârtie într-o stare interactivă (după o acțiune)",
+     "en": "The Paper Collage style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "paper-collage:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/paper-collage/m-top.webp",
+    "sm": "assets/img/paper-collage/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "c7e7316185b0d04b",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Colaj din Hârtie",
+     "en": "Real phone layout (375 px) for Paper Collage"
+    }
+   },
+   {
+    "id": "paper-collage:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/paper-collage/m-exercise.webp",
+    "sm": "assets/img/paper-collage/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "234513443f604731",
+    "alt": {
+     "ro": "Exercițiul interactiv Colaj din Hârtie pe telefon",
+     "en": "The Paper Collage interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "blueprint-technical": {
+  "cover": {
+   "id": "blueprint-technical:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/blueprint-technical/cover.webp",
+   "sm": "assets/img/blueprint-technical/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "6257584c173fd966",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Plan Tehnic (Blueprint) pe desktop",
+    "en": "Main screen of the Technical Blueprint demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "blueprint-technical:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/blueprint-technical/components.webp",
+    "sm": "assets/img/blueprint-technical/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "88bcc4516c56d62f",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Plan Tehnic (Blueprint)",
+     "en": "Working components of the Technical Blueprint style"
+    }
+   },
+   {
+    "id": "blueprint-technical:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/blueprint-technical/exercise.webp",
+    "sm": "assets/img/blueprint-technical/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "570f99ed3a9163cd",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Plan Tehnic (Blueprint)",
+     "en": "Interactive exercise zone of the Technical Blueprint style"
+    }
+   },
+   {
+    "id": "blueprint-technical:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/blueprint-technical/active.webp",
+    "sm": "assets/img/blueprint-technical/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "c12da93b4134c340",
+    "alt": {
+     "ro": "Stilul Plan Tehnic (Blueprint) într-o stare interactivă (după o acțiune)",
+     "en": "The Technical Blueprint style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "blueprint-technical:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/blueprint-technical/m-top.webp",
+    "sm": "assets/img/blueprint-technical/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "58021561ed3f3ba6",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Plan Tehnic (Blueprint)",
+     "en": "Real phone layout (375 px) for Technical Blueprint"
+    }
+   },
+   {
+    "id": "blueprint-technical:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/blueprint-technical/m-exercise.webp",
+    "sm": "assets/img/blueprint-technical/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "dcfe265ff2577144",
+    "alt": {
+     "ro": "Exercițiul interactiv Plan Tehnic (Blueprint) pe telefon",
+     "en": "The Technical Blueprint interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "terminal-tui": {
+  "cover": {
+   "id": "terminal-tui:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/terminal-tui/cover.webp",
+   "sm": "assets/img/terminal-tui/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "61b2f00d4513f44a",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Terminal / TUI pe desktop",
+    "en": "Main screen of the Terminal / TUI demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "terminal-tui:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/terminal-tui/components.webp",
+    "sm": "assets/img/terminal-tui/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "bc128706b4e05df9",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Terminal / TUI",
+     "en": "Working components of the Terminal / TUI style"
+    }
+   },
+   {
+    "id": "terminal-tui:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/terminal-tui/exercise.webp",
+    "sm": "assets/img/terminal-tui/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "882adf6d21891b19",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Terminal / TUI",
+     "en": "Interactive exercise zone of the Terminal / TUI style"
+    }
+   },
+   {
+    "id": "terminal-tui:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/terminal-tui/active.webp",
+    "sm": "assets/img/terminal-tui/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "06e50a61b90d4a4e",
+    "alt": {
+     "ro": "Stilul Terminal / TUI într-o stare interactivă (după o acțiune)",
+     "en": "The Terminal / TUI style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "terminal-tui:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/terminal-tui/m-top.webp",
+    "sm": "assets/img/terminal-tui/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "cc82c8fe0386afa6",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Terminal / TUI",
+     "en": "Real phone layout (375 px) for Terminal / TUI"
+    }
+   },
+   {
+    "id": "terminal-tui:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/terminal-tui/m-exercise.webp",
+    "sm": "assets/img/terminal-tui/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "b7d5bb1e0dc279f9",
+    "alt": {
+     "ro": "Exercițiul interactiv Terminal / TUI pe telefon",
+     "en": "The Terminal / TUI interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "art-deco-luxe": {
+  "cover": {
+   "id": "art-deco-luxe:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/art-deco-luxe/cover.webp",
+   "sm": "assets/img/art-deco-luxe/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "8506f1f3306926a6",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Art Deco Luxe pe desktop",
+    "en": "Main screen of the Art Deco Luxe demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "art-deco-luxe:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/art-deco-luxe/components.webp",
+    "sm": "assets/img/art-deco-luxe/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "a4c8f7821e0a3df5",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Art Deco Luxe",
+     "en": "Working components of the Art Deco Luxe style"
+    }
+   },
+   {
+    "id": "art-deco-luxe:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/art-deco-luxe/exercise.webp",
+    "sm": "assets/img/art-deco-luxe/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "5a8c1037b52b5991",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Art Deco Luxe",
+     "en": "Interactive exercise zone of the Art Deco Luxe style"
+    }
+   },
+   {
+    "id": "art-deco-luxe:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/art-deco-luxe/active.webp",
+    "sm": "assets/img/art-deco-luxe/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "06422767c8fa5bc2",
+    "alt": {
+     "ro": "Stilul Art Deco Luxe într-o stare interactivă (după o acțiune)",
+     "en": "The Art Deco Luxe style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "art-deco-luxe:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/art-deco-luxe/m-top.webp",
+    "sm": "assets/img/art-deco-luxe/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "8790a0d55db2d312",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Art Deco Luxe",
+     "en": "Real phone layout (375 px) for Art Deco Luxe"
+    }
+   },
+   {
+    "id": "art-deco-luxe:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/art-deco-luxe/m-exercise.webp",
+    "sm": "assets/img/art-deco-luxe/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "7ad6d76f8a0a7471",
+    "alt": {
+     "ro": "Exercițiul interactiv Art Deco Luxe pe telefon",
+     "en": "The Art Deco Luxe interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "wabi-sabi-minimal": {
+  "cover": {
+   "id": "wabi-sabi-minimal:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/wabi-sabi-minimal/cover.webp",
+   "sm": "assets/img/wabi-sabi-minimal/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "6252ec46595c5b59",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Wabi-Sabi Minimal pe desktop",
+    "en": "Main screen of the Wabi-Sabi Minimal demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "wabi-sabi-minimal:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/wabi-sabi-minimal/components.webp",
+    "sm": "assets/img/wabi-sabi-minimal/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "3cdffb4deceada43",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Wabi-Sabi Minimal",
+     "en": "Working components of the Wabi-Sabi Minimal style"
+    }
+   },
+   {
+    "id": "wabi-sabi-minimal:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/wabi-sabi-minimal/exercise.webp",
+    "sm": "assets/img/wabi-sabi-minimal/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "9e30eaf983e54256",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Wabi-Sabi Minimal",
+     "en": "Interactive exercise zone of the Wabi-Sabi Minimal style"
+    }
+   },
+   {
+    "id": "wabi-sabi-minimal:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/wabi-sabi-minimal/active.webp",
+    "sm": "assets/img/wabi-sabi-minimal/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "368eb28a54e8dbe6",
+    "alt": {
+     "ro": "Stilul Wabi-Sabi Minimal într-o stare interactivă (după o acțiune)",
+     "en": "The Wabi-Sabi Minimal style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "wabi-sabi-minimal:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/wabi-sabi-minimal/m-top.webp",
+    "sm": "assets/img/wabi-sabi-minimal/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "14d499ec79913a2b",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Wabi-Sabi Minimal",
+     "en": "Real phone layout (375 px) for Wabi-Sabi Minimal"
+    }
+   },
+   {
+    "id": "wabi-sabi-minimal:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/wabi-sabi-minimal/m-exercise.webp",
+    "sm": "assets/img/wabi-sabi-minimal/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "6c146fa906c0ee7f",
+    "alt": {
+     "ro": "Exercițiul interactiv Wabi-Sabi Minimal pe telefon",
+     "en": "The Wabi-Sabi Minimal interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "scrollytelling": {
+  "cover": {
+   "id": "scrollytelling:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/scrollytelling/cover.webp",
+   "sm": "assets/img/scrollytelling/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "1689602ecd1ea95e",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Scrollytelling pe desktop",
+    "en": "Main screen of the Scrollytelling demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "scrollytelling:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/scrollytelling/components.webp",
+    "sm": "assets/img/scrollytelling/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "cb397b9339280586",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Scrollytelling",
+     "en": "Working components of the Scrollytelling style"
+    }
+   },
+   {
+    "id": "scrollytelling:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/scrollytelling/exercise.webp",
+    "sm": "assets/img/scrollytelling/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "65bc7af8d17355e2",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Scrollytelling",
+     "en": "Interactive exercise zone of the Scrollytelling style"
+    }
+   },
+   {
+    "id": "scrollytelling:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/scrollytelling/active.webp",
+    "sm": "assets/img/scrollytelling/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "cbfd7684ea1d2124",
+    "alt": {
+     "ro": "Stilul Scrollytelling într-o stare interactivă (după o acțiune)",
+     "en": "The Scrollytelling style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "scrollytelling:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/scrollytelling/m-top.webp",
+    "sm": "assets/img/scrollytelling/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "1b8b034cba52b6ce",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Scrollytelling",
+     "en": "Real phone layout (375 px) for Scrollytelling"
+    }
+   },
+   {
+    "id": "scrollytelling:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/scrollytelling/m-exercise.webp",
+    "sm": "assets/img/scrollytelling/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "b5278a0dca331c31",
+    "alt": {
+     "ro": "Exercițiul interactiv Scrollytelling pe telefon",
+     "en": "The Scrollytelling interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "conversational-ui": {
+  "cover": {
+   "id": "conversational-ui:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/conversational-ui/cover.webp",
+   "sm": "assets/img/conversational-ui/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "639e835fdcc217ea",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Interfață Conversațională pe desktop",
+    "en": "Main screen of the Conversational UI demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "conversational-ui:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/conversational-ui/components.webp",
+    "sm": "assets/img/conversational-ui/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "4465a92e136e9fcd",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Interfață Conversațională",
+     "en": "Working components of the Conversational UI style"
+    }
+   },
+   {
+    "id": "conversational-ui:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/conversational-ui/exercise.webp",
+    "sm": "assets/img/conversational-ui/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "a7fe72dbd92fac15",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Interfață Conversațională",
+     "en": "Interactive exercise zone of the Conversational UI style"
+    }
+   },
+   {
+    "id": "conversational-ui:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/conversational-ui/active.webp",
+    "sm": "assets/img/conversational-ui/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "b4af1402ec8ed560",
+    "alt": {
+     "ro": "Stilul Interfață Conversațională într-o stare interactivă (după o acțiune)",
+     "en": "The Conversational UI style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "conversational-ui:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/conversational-ui/m-top.webp",
+    "sm": "assets/img/conversational-ui/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "722a9a017d61c360",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Interfață Conversațională",
+     "en": "Real phone layout (375 px) for Conversational UI"
+    }
+   },
+   {
+    "id": "conversational-ui:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/conversational-ui/m-exercise.webp",
+    "sm": "assets/img/conversational-ui/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "61e0c6799bc3a86c",
+    "alt": {
+     "ro": "Exercițiul interactiv Interfață Conversațională pe telefon",
+     "en": "The Conversational UI interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "data-dense-dashboard": {
+  "cover": {
+   "id": "data-dense-dashboard:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/data-dense-dashboard/cover.webp",
+   "sm": "assets/img/data-dense-dashboard/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "8b930b1b3661bfad",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Dashboard Dens de Date pe desktop",
+    "en": "Main screen of the Data-Dense Dashboard demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "data-dense-dashboard:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/data-dense-dashboard/components.webp",
+    "sm": "assets/img/data-dense-dashboard/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "1c47b5cd3bb7a6d8",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Dashboard Dens de Date",
+     "en": "Working components of the Data-Dense Dashboard style"
+    }
+   },
+   {
+    "id": "data-dense-dashboard:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/data-dense-dashboard/exercise.webp",
+    "sm": "assets/img/data-dense-dashboard/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "bd0c7d07108dee1b",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Dashboard Dens de Date",
+     "en": "Interactive exercise zone of the Data-Dense Dashboard style"
+    }
+   },
+   {
+    "id": "data-dense-dashboard:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/data-dense-dashboard/active.webp",
+    "sm": "assets/img/data-dense-dashboard/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "0a62067fe9de45cb",
+    "alt": {
+     "ro": "Stilul Dashboard Dens de Date într-o stare interactivă (după o acțiune)",
+     "en": "The Data-Dense Dashboard style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "data-dense-dashboard:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/data-dense-dashboard/m-top.webp",
+    "sm": "assets/img/data-dense-dashboard/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "5ed00b33ec65f57f",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Dashboard Dens de Date",
+     "en": "Real phone layout (375 px) for Data-Dense Dashboard"
+    }
+   },
+   {
+    "id": "data-dense-dashboard:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/data-dense-dashboard/m-exercise.webp",
+    "sm": "assets/img/data-dense-dashboard/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "a283659d4e883548",
+    "alt": {
+     "ro": "Exercițiul interactiv Dashboard Dens de Date pe telefon",
+     "en": "The Data-Dense Dashboard interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "command-palette-saas": {
+  "cover": {
+   "id": "command-palette-saas:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/command-palette-saas/cover.webp",
+   "sm": "assets/img/command-palette-saas/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "28a4d21ea1405597",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului SaaS cu Paletă de Comenzi pe desktop",
+    "en": "Main screen of the Command-Palette SaaS demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "command-palette-saas:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/command-palette-saas/components.webp",
+    "sm": "assets/img/command-palette-saas/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "9b4bfc4aaafa4a04",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului SaaS cu Paletă de Comenzi",
+     "en": "Working components of the Command-Palette SaaS style"
+    }
+   },
+   {
+    "id": "command-palette-saas:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/command-palette-saas/exercise.webp",
+    "sm": "assets/img/command-palette-saas/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "4577e36c1f018276",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului SaaS cu Paletă de Comenzi",
+     "en": "Interactive exercise zone of the Command-Palette SaaS style"
+    }
+   },
+   {
+    "id": "command-palette-saas:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/command-palette-saas/active.webp",
+    "sm": "assets/img/command-palette-saas/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "fb87d2cf320827fd",
+    "alt": {
+     "ro": "Stilul SaaS cu Paletă de Comenzi într-o stare interactivă (după o acțiune)",
+     "en": "The Command-Palette SaaS style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "command-palette-saas:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/command-palette-saas/m-top.webp",
+    "sm": "assets/img/command-palette-saas/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "66907dc3a68c9433",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru SaaS cu Paletă de Comenzi",
+     "en": "Real phone layout (375 px) for Command-Palette SaaS"
+    }
+   },
+   {
+    "id": "command-palette-saas:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/command-palette-saas/m-exercise.webp",
+    "sm": "assets/img/command-palette-saas/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "c7d169006fa09e1a",
+    "alt": {
+     "ro": "Exercițiul interactiv SaaS cu Paletă de Comenzi pe telefon",
+     "en": "The Command-Palette SaaS interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "retro-desktop": {
+  "cover": {
+   "id": "retro-desktop:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/retro-desktop/cover.webp",
+   "sm": "assets/img/retro-desktop/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "806487f51b246ffc",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Desktop Retro pe desktop",
+    "en": "Main screen of the Retro Desktop demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "retro-desktop:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/retro-desktop/components.webp",
+    "sm": "assets/img/retro-desktop/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "43ae3a126833a05d",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Desktop Retro",
+     "en": "Working components of the Retro Desktop style"
+    }
+   },
+   {
+    "id": "retro-desktop:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/retro-desktop/exercise.webp",
+    "sm": "assets/img/retro-desktop/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "ea56d0d87476912a",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Desktop Retro",
+     "en": "Interactive exercise zone of the Retro Desktop style"
+    }
+   },
+   {
+    "id": "retro-desktop:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/retro-desktop/active.webp",
+    "sm": "assets/img/retro-desktop/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "2c976de0e3013a9c",
+    "alt": {
+     "ro": "Stilul Desktop Retro într-o stare interactivă (după o acțiune)",
+     "en": "The Retro Desktop style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "retro-desktop:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/retro-desktop/m-top.webp",
+    "sm": "assets/img/retro-desktop/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "4e6a20ad296ad6a1",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Desktop Retro",
+     "en": "Real phone layout (375 px) for Retro Desktop"
+    }
+   },
+   {
+    "id": "retro-desktop:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/retro-desktop/m-exercise.webp",
+    "sm": "assets/img/retro-desktop/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "180d08b5794a648e",
+    "alt": {
+     "ro": "Exercițiul interactiv Desktop Retro pe telefon",
+     "en": "The Retro Desktop interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "comic-halftone": {
+  "cover": {
+   "id": "comic-halftone:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/comic-halftone/cover.webp",
+   "sm": "assets/img/comic-halftone/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "ca2b28a3aee11602",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Comic Halftone pe desktop",
+    "en": "Main screen of the Comic Halftone demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "comic-halftone:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/comic-halftone/components.webp",
+    "sm": "assets/img/comic-halftone/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "dee91f38fd471c05",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Comic Halftone",
+     "en": "Working components of the Comic Halftone style"
+    }
+   },
+   {
+    "id": "comic-halftone:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/comic-halftone/exercise.webp",
+    "sm": "assets/img/comic-halftone/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "6942778fb4bdd684",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Comic Halftone",
+     "en": "Interactive exercise zone of the Comic Halftone style"
+    }
+   },
+   {
+    "id": "comic-halftone:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/comic-halftone/active.webp",
+    "sm": "assets/img/comic-halftone/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "9692382661774d5f",
+    "alt": {
+     "ro": "Stilul Comic Halftone într-o stare interactivă (după o acțiune)",
+     "en": "The Comic Halftone style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "comic-halftone:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/comic-halftone/m-top.webp",
+    "sm": "assets/img/comic-halftone/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "bb07f12f42b0d1a5",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Comic Halftone",
+     "en": "Real phone layout (375 px) for Comic Halftone"
+    }
+   },
+   {
+    "id": "comic-halftone:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/comic-halftone/m-exercise.webp",
+    "sm": "assets/img/comic-halftone/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "5b29cf4809bea8d3",
+    "alt": {
+     "ro": "Exercițiul interactiv Comic Halftone pe telefon",
+     "en": "The Comic Halftone interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "risograph-duotone": {
+  "cover": {
+   "id": "risograph-duotone:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/risograph-duotone/cover.webp",
+   "sm": "assets/img/risograph-duotone/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "fb9ac31d8161ebd8",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Risograph Duotone pe desktop",
+    "en": "Main screen of the Risograph Duotone demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "risograph-duotone:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/risograph-duotone/components.webp",
+    "sm": "assets/img/risograph-duotone/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "22c6f49050c5fc39",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Risograph Duotone",
+     "en": "Working components of the Risograph Duotone style"
+    }
+   },
+   {
+    "id": "risograph-duotone:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/risograph-duotone/exercise.webp",
+    "sm": "assets/img/risograph-duotone/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "ed8a4435aaa1c652",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Risograph Duotone",
+     "en": "Interactive exercise zone of the Risograph Duotone style"
+    }
+   },
+   {
+    "id": "risograph-duotone:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/risograph-duotone/active.webp",
+    "sm": "assets/img/risograph-duotone/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "7acfac0814966300",
+    "alt": {
+     "ro": "Stilul Risograph Duotone într-o stare interactivă (după o acțiune)",
+     "en": "The Risograph Duotone style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "risograph-duotone:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/risograph-duotone/m-top.webp",
+    "sm": "assets/img/risograph-duotone/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "2b99bd5c671df04c",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Risograph Duotone",
+     "en": "Real phone layout (375 px) for Risograph Duotone"
+    }
+   },
+   {
+    "id": "risograph-duotone:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/risograph-duotone/m-exercise.webp",
+    "sm": "assets/img/risograph-duotone/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "d353cfca14f364d2",
+    "alt": {
+     "ro": "Exercițiul interactiv Risograph Duotone pe telefon",
+     "en": "The Risograph Duotone interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "grainy-gradient": {
+  "cover": {
+   "id": "grainy-gradient:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/grainy-gradient/cover.webp",
+   "sm": "assets/img/grainy-gradient/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "7feca4ae3450176a",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Gradient cu Grăunte pe desktop",
+    "en": "Main screen of the Grainy Gradient demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "grainy-gradient:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/grainy-gradient/components.webp",
+    "sm": "assets/img/grainy-gradient/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "cbf3b6153af21e60",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Gradient cu Grăunte",
+     "en": "Working components of the Grainy Gradient style"
+    }
+   },
+   {
+    "id": "grainy-gradient:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/grainy-gradient/exercise.webp",
+    "sm": "assets/img/grainy-gradient/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "ac8cd4b1da29942d",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Gradient cu Grăunte",
+     "en": "Interactive exercise zone of the Grainy Gradient style"
+    }
+   },
+   {
+    "id": "grainy-gradient:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/grainy-gradient/active.webp",
+    "sm": "assets/img/grainy-gradient/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "675eee316c5b08d5",
+    "alt": {
+     "ro": "Stilul Gradient cu Grăunte într-o stare interactivă (după o acțiune)",
+     "en": "The Grainy Gradient style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "grainy-gradient:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/grainy-gradient/m-top.webp",
+    "sm": "assets/img/grainy-gradient/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "af112051756a7f1a",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Gradient cu Grăunte",
+     "en": "Real phone layout (375 px) for Grainy Gradient"
+    }
+   },
+   {
+    "id": "grainy-gradient:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/grainy-gradient/m-exercise.webp",
+    "sm": "assets/img/grainy-gradient/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "0af885010581840e",
+    "alt": {
+     "ro": "Exercițiul interactiv Gradient cu Grăunte pe telefon",
+     "en": "The Grainy Gradient interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "noir-cinematic": {
+  "cover": {
+   "id": "noir-cinematic:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/noir-cinematic/cover.webp",
+   "sm": "assets/img/noir-cinematic/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "98e9cd2bc8109cbf",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Noir Cinematic pe desktop",
+    "en": "Main screen of the Noir Cinematic demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "noir-cinematic:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/noir-cinematic/components.webp",
+    "sm": "assets/img/noir-cinematic/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "5c14512e1884158e",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Noir Cinematic",
+     "en": "Working components of the Noir Cinematic style"
+    }
+   },
+   {
+    "id": "noir-cinematic:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/noir-cinematic/exercise.webp",
+    "sm": "assets/img/noir-cinematic/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "0e09ea62b1de62c1",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Noir Cinematic",
+     "en": "Interactive exercise zone of the Noir Cinematic style"
+    }
+   },
+   {
+    "id": "noir-cinematic:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/noir-cinematic/active.webp",
+    "sm": "assets/img/noir-cinematic/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "cedf84b8aa824169",
+    "alt": {
+     "ro": "Stilul Noir Cinematic într-o stare interactivă (după o acțiune)",
+     "en": "The Noir Cinematic style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "noir-cinematic:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/noir-cinematic/m-top.webp",
+    "sm": "assets/img/noir-cinematic/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "235a5edfba93d43b",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Noir Cinematic",
+     "en": "Real phone layout (375 px) for Noir Cinematic"
+    }
+   },
+   {
+    "id": "noir-cinematic:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/noir-cinematic/m-exercise.webp",
+    "sm": "assets/img/noir-cinematic/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "676d5d40a1fe8e7c",
+    "alt": {
+     "ro": "Exercițiul interactiv Noir Cinematic pe telefon",
+     "en": "The Noir Cinematic interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "botanical-earth": {
+  "cover": {
+   "id": "botanical-earth:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/botanical-earth/cover.webp",
+   "sm": "assets/img/botanical-earth/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "c78a4ef0a04a649b",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Botanic & Teracotă pe desktop",
+    "en": "Main screen of the Botanical Earth demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "botanical-earth:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/botanical-earth/components.webp",
+    "sm": "assets/img/botanical-earth/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "ceb6247b299da43c",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Botanic & Teracotă",
+     "en": "Working components of the Botanical Earth style"
+    }
+   },
+   {
+    "id": "botanical-earth:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/botanical-earth/exercise.webp",
+    "sm": "assets/img/botanical-earth/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "8b21e011b90a1638",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Botanic & Teracotă",
+     "en": "Interactive exercise zone of the Botanical Earth style"
+    }
+   },
+   {
+    "id": "botanical-earth:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/botanical-earth/active.webp",
+    "sm": "assets/img/botanical-earth/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "90f12a929cf4b841",
+    "alt": {
+     "ro": "Stilul Botanic & Teracotă într-o stare interactivă (după o acțiune)",
+     "en": "The Botanical Earth style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "botanical-earth:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/botanical-earth/m-top.webp",
+    "sm": "assets/img/botanical-earth/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "b2a4ecfbe6e65aa8",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Botanic & Teracotă",
+     "en": "Real phone layout (375 px) for Botanical Earth"
+    }
+   },
+   {
+    "id": "botanical-earth:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/botanical-earth/m-exercise.webp",
+    "sm": "assets/img/botanical-earth/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "74e1d2cad16d9bcb",
+    "alt": {
+     "ro": "Exercițiul interactiv Botanic & Teracotă pe telefon",
+     "en": "The Botanical Earth interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "isometric-world": {
+  "cover": {
+   "id": "isometric-world:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/isometric-world/cover.webp",
+   "sm": "assets/img/isometric-world/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "218353f2914d1ef7",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Lume Izometrică pe desktop",
+    "en": "Main screen of the Isometric World demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "isometric-world:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/isometric-world/components.webp",
+    "sm": "assets/img/isometric-world/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "3191efca79dc4524",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Lume Izometrică",
+     "en": "Working components of the Isometric World style"
+    }
+   },
+   {
+    "id": "isometric-world:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/isometric-world/exercise.webp",
+    "sm": "assets/img/isometric-world/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "9d55cd3043ce26c7",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Lume Izometrică",
+     "en": "Interactive exercise zone of the Isometric World style"
+    }
+   },
+   {
+    "id": "isometric-world:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/isometric-world/active.webp",
+    "sm": "assets/img/isometric-world/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "f1625263720cdd23",
+    "alt": {
+     "ro": "Stilul Lume Izometrică într-o stare interactivă (după o acțiune)",
+     "en": "The Isometric World style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "isometric-world:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/isometric-world/m-top.webp",
+    "sm": "assets/img/isometric-world/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "5abad44e6a993b47",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Lume Izometrică",
+     "en": "Real phone layout (375 px) for Isometric World"
+    }
+   },
+   {
+    "id": "isometric-world:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/isometric-world/m-exercise.webp",
+    "sm": "assets/img/isometric-world/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "5e73a9279786a718",
+    "alt": {
+     "ro": "Exercițiul interactiv Lume Izometrică pe telefon",
+     "en": "The Isometric World interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "skeuo-hardware": {
+  "cover": {
+   "id": "skeuo-hardware:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/skeuo-hardware/cover.webp",
+   "sm": "assets/img/skeuo-hardware/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "c37fd404715fc876",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Skeuomorfism Hardware pe desktop",
+    "en": "Main screen of the Skeuomorphic Hardware demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "skeuo-hardware:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/skeuo-hardware/components.webp",
+    "sm": "assets/img/skeuo-hardware/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "5ee9b80f14a43078",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Skeuomorfism Hardware",
+     "en": "Working components of the Skeuomorphic Hardware style"
+    }
+   },
+   {
+    "id": "skeuo-hardware:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/skeuo-hardware/exercise.webp",
+    "sm": "assets/img/skeuo-hardware/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "fe1464ac199b1aeb",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Skeuomorfism Hardware",
+     "en": "Interactive exercise zone of the Skeuomorphic Hardware style"
+    }
+   },
+   {
+    "id": "skeuo-hardware:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/skeuo-hardware/active.webp",
+    "sm": "assets/img/skeuo-hardware/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "a7b8f338234d4706",
+    "alt": {
+     "ro": "Stilul Skeuomorfism Hardware într-o stare interactivă (după o acțiune)",
+     "en": "The Skeuomorphic Hardware style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "skeuo-hardware:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/skeuo-hardware/m-top.webp",
+    "sm": "assets/img/skeuo-hardware/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "2455399a0b8f9c8d",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Skeuomorfism Hardware",
+     "en": "Real phone layout (375 px) for Skeuomorphic Hardware"
+    }
+   },
+   {
+    "id": "skeuo-hardware:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/skeuo-hardware/m-exercise.webp",
+    "sm": "assets/img/skeuo-hardware/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "a5bd332f5347e50e",
+    "alt": {
+     "ro": "Exercițiul interactiv Skeuomorfism Hardware pe telefon",
+     "en": "The Skeuomorphic Hardware interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "neon-maximalism": {
+  "cover": {
+   "id": "neon-maximalism:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/neon-maximalism/cover.webp",
+   "sm": "assets/img/neon-maximalism/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "b137b900dc7f11c0",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Neon Maximalism pe desktop",
+    "en": "Main screen of the Neon Maximalism demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "neon-maximalism:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/neon-maximalism/components.webp",
+    "sm": "assets/img/neon-maximalism/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "11d547ecc4e247b8",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Neon Maximalism",
+     "en": "Working components of the Neon Maximalism style"
+    }
+   },
+   {
+    "id": "neon-maximalism:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/neon-maximalism/exercise.webp",
+    "sm": "assets/img/neon-maximalism/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "229868ebf38b1b21",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Neon Maximalism",
+     "en": "Interactive exercise zone of the Neon Maximalism style"
+    }
+   },
+   {
+    "id": "neon-maximalism:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/neon-maximalism/active.webp",
+    "sm": "assets/img/neon-maximalism/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "9f1acebaec091f13",
+    "alt": {
+     "ro": "Stilul Neon Maximalism într-o stare interactivă (după o acțiune)",
+     "en": "The Neon Maximalism style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "neon-maximalism:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/neon-maximalism/m-top.webp",
+    "sm": "assets/img/neon-maximalism/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "4040642555b6e4fb",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Neon Maximalism",
+     "en": "Real phone layout (375 px) for Neon Maximalism"
+    }
+   },
+   {
+    "id": "neon-maximalism:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/neon-maximalism/m-exercise.webp",
+    "sm": "assets/img/neon-maximalism/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "e87cec7a5f32034b",
+    "alt": {
+     "ro": "Exercițiul interactiv Neon Maximalism pe telefon",
+     "en": "The Neon Maximalism interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "dopamine-playful": {
+  "cover": {
+   "id": "dopamine-playful:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/dopamine-playful/cover.webp",
+   "sm": "assets/img/dopamine-playful/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "88e05b7547dea905",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Dopamine Playful pe desktop",
+    "en": "Main screen of the Dopamine Playful demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "dopamine-playful:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/dopamine-playful/components.webp",
+    "sm": "assets/img/dopamine-playful/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "70a3c407aa96f4f0",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Dopamine Playful",
+     "en": "Working components of the Dopamine Playful style"
+    }
+   },
+   {
+    "id": "dopamine-playful:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/dopamine-playful/exercise.webp",
+    "sm": "assets/img/dopamine-playful/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "145bec158f855330",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Dopamine Playful",
+     "en": "Interactive exercise zone of the Dopamine Playful style"
+    }
+   },
+   {
+    "id": "dopamine-playful:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/dopamine-playful/active.webp",
+    "sm": "assets/img/dopamine-playful/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "31fa40be13007500",
+    "alt": {
+     "ro": "Stilul Dopamine Playful într-o stare interactivă (după o acțiune)",
+     "en": "The Dopamine Playful style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "dopamine-playful:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/dopamine-playful/m-top.webp",
+    "sm": "assets/img/dopamine-playful/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "bd50d85a0fe91eab",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Dopamine Playful",
+     "en": "Real phone layout (375 px) for Dopamine Playful"
+    }
+   },
+   {
+    "id": "dopamine-playful:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/dopamine-playful/m-exercise.webp",
+    "sm": "assets/img/dopamine-playful/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "46b31705786ca3f0",
+    "alt": {
+     "ro": "Exercițiul interactiv Dopamine Playful pe telefon",
+     "en": "The Dopamine Playful interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "rpg-quest-ui": {
+  "cover": {
+   "id": "rpg-quest-ui:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/rpg-quest-ui/cover.webp",
+   "sm": "assets/img/rpg-quest-ui/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "750dbbc6b2620638",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Quest UI (RPG) pe desktop",
+    "en": "Main screen of the RPG Quest UI demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "rpg-quest-ui:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/rpg-quest-ui/components.webp",
+    "sm": "assets/img/rpg-quest-ui/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "e641553db744643c",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Quest UI (RPG)",
+     "en": "Working components of the RPG Quest UI style"
+    }
+   },
+   {
+    "id": "rpg-quest-ui:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/rpg-quest-ui/exercise.webp",
+    "sm": "assets/img/rpg-quest-ui/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "ad7e466012114def",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Quest UI (RPG)",
+     "en": "Interactive exercise zone of the RPG Quest UI style"
+    }
+   },
+   {
+    "id": "rpg-quest-ui:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/rpg-quest-ui/active.webp",
+    "sm": "assets/img/rpg-quest-ui/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "8c24aee64982b577",
+    "alt": {
+     "ro": "Stilul Quest UI (RPG) într-o stare interactivă (după o acțiune)",
+     "en": "The RPG Quest UI style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "rpg-quest-ui:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/rpg-quest-ui/m-top.webp",
+    "sm": "assets/img/rpg-quest-ui/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "5f2f73dcbada6c77",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Quest UI (RPG)",
+     "en": "Real phone layout (375 px) for RPG Quest UI"
+    }
+   },
+   {
+    "id": "rpg-quest-ui:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/rpg-quest-ui/m-exercise.webp",
+    "sm": "assets/img/rpg-quest-ui/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "3894a74b3e947f45",
+    "alt": {
+     "ro": "Exercițiul interactiv Quest UI (RPG) pe telefon",
+     "en": "The RPG Quest UI interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "spotlight-cursor": {
+  "cover": {
+   "id": "spotlight-cursor:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/spotlight-cursor/cover.webp",
+   "sm": "assets/img/spotlight-cursor/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "1e190896c8affa41",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Spotlight Cursor pe desktop",
+    "en": "Main screen of the Spotlight Cursor demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "spotlight-cursor:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/spotlight-cursor/components.webp",
+    "sm": "assets/img/spotlight-cursor/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "08ac8566e59fd5c2",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Spotlight Cursor",
+     "en": "Working components of the Spotlight Cursor style"
+    }
+   },
+   {
+    "id": "spotlight-cursor:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/spotlight-cursor/exercise.webp",
+    "sm": "assets/img/spotlight-cursor/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "5126bc6230caf17e",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Spotlight Cursor",
+     "en": "Interactive exercise zone of the Spotlight Cursor style"
+    }
+   },
+   {
+    "id": "spotlight-cursor:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/spotlight-cursor/active.webp",
+    "sm": "assets/img/spotlight-cursor/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "7c2cbe21d162a414",
+    "alt": {
+     "ro": "Stilul Spotlight Cursor într-o stare interactivă (după o acțiune)",
+     "en": "The Spotlight Cursor style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "spotlight-cursor:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/spotlight-cursor/m-top.webp",
+    "sm": "assets/img/spotlight-cursor/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "42e86627f56442de",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Spotlight Cursor",
+     "en": "Real phone layout (375 px) for Spotlight Cursor"
+    }
+   },
+   {
+    "id": "spotlight-cursor:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/spotlight-cursor/m-exercise.webp",
+    "sm": "assets/img/spotlight-cursor/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "60f43b0a1cdca53d",
+    "alt": {
+     "ro": "Exercițiul interactiv Spotlight Cursor pe telefon",
+     "en": "The Spotlight Cursor interactive exercise on a phone"
+    }
+   }
+  ]
+ },
+ "anti-design-chaos": {
+  "cover": {
+   "id": "anti-design-chaos:cover",
+   "key": "cover",
+   "view": "cover",
+   "src": "assets/img/anti-design-chaos/cover.webp",
+   "sm": "assets/img/anti-design-chaos/cover-sm.webp",
+   "w": 1280,
+   "h": 800,
+   "hash": "52d7f3443a351965",
+   "alt": {
+    "ro": "Ecranul principal al demo-ului Anti-Design Haotic pe desktop",
+    "en": "Main screen of the Anti-Design Chaos demo on desktop"
+   }
+  },
+  "gallery": [
+   {
+    "id": "anti-design-chaos:components",
+    "key": "components",
+    "view": "components",
+    "src": "assets/img/anti-design-chaos/components.webp",
+    "sm": "assets/img/anti-design-chaos/components-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "7f520f5a3925833d",
+    "alt": {
+     "ro": "Componentele funcționale ale stilului Anti-Design Haotic",
+     "en": "Working components of the Anti-Design Chaos style"
+    }
+   },
+   {
+    "id": "anti-design-chaos:exercise",
+    "key": "exercise",
+    "view": "exercise",
+    "src": "assets/img/anti-design-chaos/exercise.webp",
+    "sm": "assets/img/anti-design-chaos/exercise-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "6afd660b8de137bc",
+    "alt": {
+     "ro": "Zona de exercițiu interactiv a stilului Anti-Design Haotic",
+     "en": "Interactive exercise zone of the Anti-Design Chaos style"
+    }
+   },
+   {
+    "id": "anti-design-chaos:active",
+    "key": "active",
+    "view": "active",
+    "src": "assets/img/anti-design-chaos/active.webp",
+    "sm": "assets/img/anti-design-chaos/active-sm.webp",
+    "w": 1280,
+    "h": 800,
+    "hash": "072dba1b75c1f11f",
+    "alt": {
+     "ro": "Stilul Anti-Design Haotic într-o stare interactivă (după o acțiune)",
+     "en": "The Anti-Design Chaos style in an interactive state (after an action)"
+    }
+   },
+   {
+    "id": "anti-design-chaos:m-top",
+    "key": "m-top",
+    "view": "m-top",
+    "src": "assets/img/anti-design-chaos/m-top.webp",
+    "sm": "assets/img/anti-design-chaos/m-top-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "8fbb6abbf7dee009",
+    "alt": {
+     "ro": "Layout real de telefon (375 px) pentru Anti-Design Haotic",
+     "en": "Real phone layout (375 px) for Anti-Design Chaos"
+    }
+   },
+   {
+    "id": "anti-design-chaos:m-exercise",
+    "key": "m-exercise",
+    "view": "m-exercise",
+    "src": "assets/img/anti-design-chaos/m-exercise.webp",
+    "sm": "assets/img/anti-design-chaos/m-exercise-sm.webp",
+    "w": 750,
+    "h": 1624,
+    "hash": "ca10c03ab17ed8ca",
+    "alt": {
+     "ro": "Exercițiul interactiv Anti-Design Haotic pe telefon",
+     "en": "The Anti-Design Chaos interactive exercise on a phone"
+    }
+   }
+  ]
+ }
+}

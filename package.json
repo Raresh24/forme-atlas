@@ -1,0 +1,17 @@
+{
+  "name": "forme-web-design-atlas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Forme \u2014 Web Design Atlas (RO/EN). Static app, no build step needed to run.",
+  "scripts": {
+    "start": "node serve.mjs",
+    "validate": "node tools/validate.mjs",
+    "build": "node tools/validate.mjs --export",
+    "fonts": "node tools/fonts.mjs",
+    "shots": "node tools/shots.mjs",
+    "test": "node tools/e2e.mjs",
+    "web": "node tools/build-web.mjs"
+  },
+  "devDependencies": {}
+}

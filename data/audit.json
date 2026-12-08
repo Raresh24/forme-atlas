@@ -1,0 +1,687 @@
+{
+ "v": 1,
+ "generated": "2026-11-26",
+ "method": {
+  "views": [
+   "cover",
+   "components",
+   "exercise"
+  ],
+  "similarity": "mean of src/lib/features.js similarity (palette .4, lightness .15, contrast .1, saturation .1, warmth .1, edge density .15) over the cover/components/exercise screenshots",
+  "ground": "heaviest k-means colour cluster of the cover; ΔE76 in CIE Lab",
+  "confusable": "similarity ≥ 0.93 AND ground ΔE < 12",
+  "limits": "Measures colour/tone/busyness only; layout, type and interaction are judged by eye in the audit gallery."
+ },
+ "baseline": {
+  "label": [
+   "Prima iterație",
+   "First iteration"
+  ],
+  "mean": 0.65,
+  "max": 0.971,
+  "confusable": 24,
+  "sameGround": 221,
+  "groups": [
+   [
+    "neo-brutalism",
+    "memphis-pop"
+   ],
+   [
+    "spatial-ui",
+    "accessible-calm",
+    "soft-neumorphism",
+    "organic-fluid",
+    "conversational-ui",
+    "data-dense-dashboard",
+    "command-palette-saas",
+    "isometric-world"
+   ],
+   [
+    "immersive-3d",
+    "terminal-tui",
+    "scrollytelling"
+   ],
+   [
+    "claymorphism",
+    "botanical-earth",
+    "dopamine-playful"
+   ]
+  ]
+ },
+ "final": {
+  "label": [
+   "După rafinare",
+   "After refinement"
+  ],
+  "mean": 0.649,
+  "max": 0.955,
+  "confusable": 12,
+  "sameGround": 157,
+  "groups": [
+   [
+    "immersive-3d",
+    "terminal-tui",
+    "scrollytelling"
+   ],
+   [
+    "accessible-calm",
+    "claymorphism",
+    "botanical-earth"
+   ],
+   [
+    "soft-neumorphism",
+    "organic-fluid",
+    "conversational-ui",
+    "data-dense-dashboard",
+    "command-palette-saas",
+    "isometric-world"
+   ]
+  ]
+ },
+ "revised": [
+  {
+   "id": "conversational-ui",
+   "why": [
+    "Fundal alb-albăstrui → verde-mentă, accent verde-pădure (era identic cu command-palette-saas și isometric-world).",
+    "Ground white-blue → mint, forest-green accent (was near-identical to command-palette-saas and isometric-world)."
+   ],
+   "ground": [
+    "#F4F6FA",
+    "#E3F2E8"
+   ],
+   "before": {
+    "cover": "assets/audit/conversational-ui-before-cover.webp",
+    "exercise": "assets/audit/conversational-ui-before-exercise.webp"
+   },
+   "after": {
+    "cover": "assets/img/conversational-ui/cover.webp",
+    "exercise": "assets/img/conversational-ui/exercise.webp"
+   }
+  },
+  {
+   "id": "isometric-world",
+   "why": [
+    "Fundal albastru pal → lavandă; muted violet (se confunda cu conversational-ui și organic-fluid).",
+    "Ground pale blue → lavender; violet muted tone (was confused with conversational-ui and organic-fluid)."
+   ],
+   "ground": [
+    "#EBF2FF",
+    "#EDE6FF"
+   ],
+   "before": {
+    "cover": "assets/audit/isometric-world-before-cover.webp",
+    "exercise": "assets/audit/isometric-world-before-exercise.webp"
+   },
+   "after": {
+    "cover": "assets/img/isometric-world/cover.webp",
+    "exercise": "assets/img/isometric-world/exercise.webp"
+   }
+  },
+  {
+   "id": "botanical-earth",
+   "why": [
+    "Hârtie bej → verde-salvie pal; verde-măslin mai închis (era aproape de claymorphism).",
+    "Beige paper → pale sage; darker olive (was close to claymorphism)."
+   ],
+   "ground": [
+    "#F0EADA",
+    "#DEE6CF"
+   ],
+   "before": {
+    "cover": "assets/audit/botanical-earth-before-cover.webp",
+    "exercise": "assets/audit/botanical-earth-before-exercise.webp"
+   },
+   "after": {
+    "cover": "assets/img/botanical-earth/cover.webp",
+    "exercise": "assets/img/botanical-earth/exercise.webp"
+   }
+  },
+  {
+   "id": "memphis-pop",
+   "why": [
+    "Crem → roz pal; coral mai saturat (era aproape de neo-brutalism).",
+    "Cream → pale pink; stronger coral (was close to neo-brutalism)."
+   ],
+   "ground": [
+    "#FEF4E4",
+    "#FCD7E4"
+   ],
+   "before": {
+    "cover": "assets/audit/memphis-pop-before-cover.webp",
+    "exercise": "assets/audit/memphis-pop-before-exercise.webp"
+   },
+   "after": {
+    "cover": "assets/img/memphis-pop/cover.webp",
+    "exercise": "assets/img/memphis-pop/exercise.webp"
+   }
+  },
+  {
+   "id": "dopamine-playful",
+   "why": [
+    "Crem → galben-unt; roz mai aprins (era în grupul cald cu clay și botanical).",
+    "Cream → butter yellow; hotter pink (was in the warm cluster with clay and botanical)."
+   ],
+   "ground": [
+    "#FEF8E6",
+    "#FFED9F"
+   ],
+   "before": {
+    "cover": "assets/audit/dopamine-playful-before-cover.webp",
+    "exercise": "assets/audit/dopamine-playful-before-exercise.webp"
+   },
+   "after": {
+    "cover": "assets/img/dopamine-playful/cover.webp",
+    "exercise": "assets/img/dopamine-playful/exercise.webp"
+   }
+  },
+  {
+   "id": "spatial-ui",
+   "why": [
+    "Gri-albăstrui → scenă de apus albastru–liliac–roz în spatele sticlei (era aproape identic cu soft-neumorphism).",
+    "Blue-grey → blue–lilac–pink dusk scene behind the glass (was near-identical to soft-neumorphism)."
+   ],
+   "ground": [
+    "#E3E9F3",
+    "#CAA1CA"
+   ],
+   "before": {
+    "cover": "assets/audit/spatial-ui-before-cover.webp",
+    "exercise": "assets/audit/spatial-ui-before-exercise.webp"
+   },
+   "after": {
+    "cover": "assets/img/spatial-ui/cover.webp",
+    "exercise": "assets/img/spatial-ui/exercise.webp"
+   }
+  },
+  {
+   "id": "accessible-calm",
+   "why": [
+    "Fundal crem → ovăz cald, suprafețe crem-deschis (se apropia de command-palette-saas și data-dense-dashboard).",
+    "Cream ground → warm oatmeal, light-cream surfaces (was drifting toward command-palette-saas and data-dense-dashboard)."
+   ],
+   "ground": [
+    "#F7F6F0",
+    "#F2E8D5"
+   ],
+   "before": {
+    "cover": "assets/audit/accessible-calm-before-cover.webp",
+    "exercise": "assets/audit/accessible-calm-before-exercise.webp"
+   },
+   "after": {
+    "cover": "assets/img/accessible-calm/cover.webp",
+    "exercise": "assets/img/accessible-calm/exercise.webp"
+   }
+  },
+  {
+   "id": "data-dense-dashboard",
+   "why": [
+    "Fundal gri-deschis → gri-ardezie, panouri gri-alb, linii mai marcate; pagină mai înaltă (3 panouri noi).",
+    "Light grey → slate ground, off-white panels, stronger rules; taller page (3 new panels)."
+   ],
+   "ground": [
+    "#FFFFFF",
+    "#F4F6FA"
+   ],
+   "before": {
+    "cover": "assets/audit/data-dense-dashboard-before-cover.webp",
+    "exercise": "assets/audit/data-dense-dashboard-before-exercise.webp"
+   },
+   "after": {
+    "cover": "assets/img/data-dense-dashboard/cover.webp",
+    "exercise": "assets/img/data-dense-dashboard/exercise.webp"
+   }
+  }
+ ],
+ "pairs": [
+  {
+   "a": "conversational-ui",
+   "b": "command-palette-saas",
+   "before": {
+    "s": 0.971,
+    "de": 2.4
+   },
+   "after": {
+    "s": 0.932,
+    "de": 8.3
+   },
+   "resolved": false,
+   "revised": true
+  },
+  {
+   "a": "conversational-ui",
+   "b": "data-dense-dashboard",
+   "before": {
+    "s": 0.965,
+    "de": 3.8
+   },
+   "after": {
+    "s": 0.95,
+    "de": 9
+   },
+   "resolved": false,
+   "revised": true
+  },
+  {
+   "a": "data-dense-dashboard",
+   "b": "command-palette-saas",
+   "before": {
+    "s": 0.956,
+    "de": 2.1
+   },
+   "after": {
+    "s": 0.94,
+    "de": 2.4
+   },
+   "resolved": false,
+   "revised": true
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "conversational-ui",
+   "before": {
+    "s": 0.944,
+    "de": 5.3
+   },
+   "after": {
+    "s": 0.947,
+    "de": 10.1
+   },
+   "resolved": false,
+   "revised": true
+  },
+  {
+   "a": "immersive-3d",
+   "b": "scrollytelling",
+   "before": {
+    "s": 0.943,
+    "de": 2.6
+   },
+   "after": {
+    "s": 0.945,
+    "de": 2.9
+   },
+   "resolved": false,
+   "revised": false
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "data-dense-dashboard",
+   "before": {
+    "s": 0.942,
+    "de": 9.1
+   },
+   "after": {
+    "s": 0.955,
+    "de": 5.3
+   },
+   "resolved": false,
+   "revised": true
+  },
+  {
+   "a": "organic-fluid",
+   "b": "conversational-ui",
+   "before": {
+    "s": 0.941,
+    "de": 3.9
+   },
+   "after": {
+    "s": 0.936,
+    "de": 7.5
+   },
+   "resolved": false,
+   "revised": true
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "isometric-world",
+   "before": {
+    "s": 0.939,
+    "de": 4.1
+   },
+   "after": {
+    "s": 0.935,
+    "de": 10
+   },
+   "resolved": false,
+   "revised": true
+  },
+  {
+   "a": "soft-neumorphism",
+   "b": "organic-fluid",
+   "before": {
+    "s": 0.938,
+    "de": 5.1
+   },
+   "after": {
+    "s": 0.938,
+    "de": 5.1
+   },
+   "resolved": false,
+   "revised": false
+  },
+  {
+   "a": "terminal-tui",
+   "b": "scrollytelling",
+   "before": {
+    "s": 0.934,
+    "de": 4.9
+   },
+   "after": {
+    "s": 0.934,
+    "de": 4.5
+   },
+   "resolved": false,
+   "revised": false
+  },
+  {
+   "a": "accessible-calm",
+   "b": "claymorphism",
+   "before": {
+    "s": 0.928,
+    "de": 8.7
+   },
+   "after": {
+    "s": 0.945,
+    "de": 7.5
+   },
+   "resolved": false,
+   "revised": true
+  },
+  {
+   "a": "accessible-calm",
+   "b": "botanical-earth",
+   "before": {
+    "s": 0.926,
+    "de": 6.8
+   },
+   "after": {
+    "s": 0.932,
+    "de": 7.3
+   },
+   "resolved": false,
+   "revised": true
+  },
+  {
+   "a": "conversational-ui",
+   "b": "isometric-world",
+   "before": {
+    "s": 0.969,
+    "de": 5.1
+   },
+   "after": {
+    "s": 0.947,
+    "de": 19.9
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "accessible-calm",
+   "b": "conversational-ui",
+   "before": {
+    "s": 0.967,
+    "de": 5.2
+   },
+   "after": {
+    "s": 0.923,
+    "de": 10.3
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "accessible-calm",
+   "b": "data-dense-dashboard",
+   "before": {
+    "s": 0.963,
+    "de": 4.4
+   },
+   "after": {
+    "s": 0.924,
+    "de": 13.4
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "accessible-calm",
+   "b": "command-palette-saas",
+   "before": {
+    "s": 0.959,
+    "de": 3.3
+   },
+   "after": {
+    "s": 0.906,
+    "de": 11.9
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "claymorphism",
+   "b": "botanical-earth",
+   "before": {
+    "s": 0.959,
+    "de": 7.4
+   },
+   "after": {
+    "s": 0.931,
+    "de": 14
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "spatial-ui",
+   "b": "soft-neumorphism",
+   "before": {
+    "s": 0.956,
+    "de": 1
+   },
+   "after": {
+    "s": 0.833,
+    "de": 32.7
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "command-palette-saas",
+   "b": "isometric-world",
+   "before": {
+    "s": 0.954,
+    "de": 7.5
+   },
+   "after": {
+    "s": 0.928,
+    "de": 14.3
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "accessible-calm",
+   "b": "isometric-world",
+   "before": {
+    "s": 0.951,
+    "de": 10.2
+   },
+   "after": {
+    "s": 0.91,
+    "de": 22.7
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "organic-fluid",
+   "b": "isometric-world",
+   "before": {
+    "s": 0.949,
+    "de": 5.2
+   },
+   "after": {
+    "s": 0.939,
+    "de": 13.5
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "data-dense-dashboard",
+   "b": "isometric-world",
+   "before": {
+    "s": 0.947,
+    "de": 8.5
+   },
+   "after": {
+    "s": 0.945,
+    "de": 12.2
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "accessible-calm",
+   "b": "soft-neumorphism",
+   "before": {
+    "s": 0.94,
+    "de": 8.9
+   },
+   "after": {
+    "s": 0.91,
+    "de": 15
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "neo-brutalism",
+   "b": "memphis-pop",
+   "before": {
+    "s": 0.934,
+    "de": 2
+   },
+   "after": {
+    "s": 0.9,
+    "de": 20.6
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "botanical-earth",
+   "b": "dopamine-playful",
+   "before": {
+    "s": 0.933,
+    "de": 4.9
+   },
+   "after": {
+    "s": 0.856,
+    "de": 30
+   },
+   "resolved": true,
+   "revised": true
+  },
+  {
+   "a": "claymorphism",
+   "b": "dopamine-playful",
+   "before": {
+    "s": 0.932,
+    "de": 9.3
+   },
+   "after": {
+    "s": 0.865,
+    "de": 35.7
+   },
+   "resolved": true,
+   "revised": true
+  }
+ ],
+ "ground": {
+  "before": {
+   "neo-brutalism": "#FEF4E0",
+   "swiss-grid": "#F3F4EF",
+   "kinetic-typography": "#0E0E10",
+   "liquid-glass": "#352A4E",
+   "aurora-gradient": "#EEF1FA",
+   "dark-futuristic": "#071114",
+   "spatial-ui": "#E3E9F3",
+   "immersive-3d": "#15161A",
+   "pixel-art": "#1D1F2F",
+   "accessible-calm": "#F7F6F0",
+   "bento-grid": "#EFEDEC",
+   "editorial-magazine": "#FBF8F2",
+   "y2k-chrome": "#CDE1FD",
+   "memphis-pop": "#FEF4E4",
+   "synthwave-grid": "#240F4A",
+   "claymorphism": "#FCE6DF",
+   "soft-neumorphism": "#E3E9F1",
+   "organic-fluid": "#E9F6FA",
+   "paper-collage": "#E4DCCB",
+   "terminal-tui": "#0B0F0A",
+   "blueprint-technical": "#0D3D74",
+   "art-deco-luxe": "#10181E",
+   "wabi-sabi-minimal": "#EDEAE4",
+   "scrollytelling": "#0F1014",
+   "conversational-ui": "#F4F6FA",
+   "data-dense-dashboard": "#FFFFFF",
+   "command-palette-saas": "#F9F9F9",
+   "retro-desktop": "#2F6E72",
+   "comic-halftone": "#FCEEC3",
+   "risograph-duotone": "#F1ECE0",
+   "grainy-gradient": "#8A5EE2",
+   "noir-cinematic": "#1C1B1F",
+   "botanical-earth": "#F0EADA",
+   "isometric-world": "#EBF2FF",
+   "skeuo-hardware": "#2C2C2E",
+   "neon-maximalism": "#0E0E0D",
+   "dopamine-playful": "#FEF8E6",
+   "spotlight-cursor": "#070709",
+   "rpg-quest-ui": "#3C2D1C",
+   "anti-design-chaos": "#EFEFF0"
+  },
+  "after": {
+   "neo-brutalism": "#FEF4E0",
+   "swiss-grid": "#F3F4EF",
+   "kinetic-typography": "#0E0E10",
+   "liquid-glass": "#2E2D5A",
+   "aurora-gradient": "#EEEFF9",
+   "dark-futuristic": "#071114",
+   "spatial-ui": "#CAA1CA",
+   "immersive-3d": "#15161B",
+   "pixel-art": "#1D1F2F",
+   "accessible-calm": "#F2E8D5",
+   "bento-grid": "#EFEDEC",
+   "editorial-magazine": "#FBF8F2",
+   "y2k-chrome": "#CDE0FD",
+   "memphis-pop": "#FCD7E4",
+   "synthwave-grid": "#250F4B",
+   "claymorphism": "#FCE6DF",
+   "soft-neumorphism": "#E3E9F1",
+   "organic-fluid": "#E9F6FA",
+   "paper-collage": "#E4DCCB",
+   "terminal-tui": "#0B0F0B",
+   "blueprint-technical": "#0D3E74",
+   "art-deco-luxe": "#10181E",
+   "wabi-sabi-minimal": "#EDEAE3",
+   "scrollytelling": "#0F1014",
+   "conversational-ui": "#E3F2E8",
+   "data-dense-dashboard": "#F4F6FA",
+   "command-palette-saas": "#F9F9F9",
+   "retro-desktop": "#2F6E72",
+   "comic-halftone": "#FBEEC3",
+   "risograph-duotone": "#F1ECE1",
+   "grainy-gradient": "#8C5EE0",
+   "noir-cinematic": "#1C1B1F",
+   "botanical-earth": "#DEE6CF",
+   "isometric-world": "#EDE6FF",
+   "skeuo-hardware": "#2C2C2E",
+   "neon-maximalism": "#0F100F",
+   "dopamine-playful": "#FFED9F",
+   "spotlight-cursor": "#070709",
+   "rpg-quest-ui": "#3D2D1C",
+   "anti-design-chaos": "#EFEFF0"
+  }
+ }
+}

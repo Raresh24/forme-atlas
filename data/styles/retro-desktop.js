@@ -1,0 +1,21 @@
+export default {
+id:'retro-desktop', name:['Desktop Retro','Retro Desktop'], al:'retro os,desktop ui,90s desktop,windows ui,old computer,os simulation,webos',
+desc:[`Un desktop miniatură în browser: ferestre trase cu mouse-ul, pictograme, bară de sarcini. Navigarea e o joacă de organizare.`,`A miniature desktop in the browser: draggable windows, icons, a taskbar. Navigation becomes a game of arranging things.`],
+cats:'retro,playful,game', tags:[`ferestre trase,pictograme desktop,bară de sarcini,borduri bevel,nostalgie`,`draggable windows,desktop icons,taskbar,bevel borders,nostalgia`],
+cx:3, mo:2, ix:5, th:'light', mood:'mono', proj:'portfolio,game,education,blog',
+pros:[`Portofoliu memorabil;Interactiv prin natură;Ușor ca imagini`,`Memorable portfolio;Interactive by nature;Light on imagery`],
+cons:[`Mobil dificil;Navigare neconvențională`,`Hard on mobile;Unconventional navigation`],
+pal:['#C9C9C9','#FFFFFF','#111111','#000080','#B22222','#4A4A4A'], x:['#2F6F73','#808080','#FFFF99'],
+font:{d:'Silkscreen',dw:400,b:'Courier Prime',bw:400,df:'mono',bf:'mono'},
+dna:{sc:[15,1.2],r:'0',bd:'2px outset #FFFFFF',sh:'2px 2px 0 #000000',tex:[`Borduri bevel (alb sus-stânga, gri închis jos-dreapta), fundal desktop plat cu un model discret`,`Bevel borders (white top-left, dark grey bottom-right), flat desktop ground with a faint pattern`],sp:4,grid:[`Desktop liber: pictograme pe o grilă de 80px, ferestre 320–520px`,`Free desktop: icons on an 80px grid, 320–520px windows`],dur:'0ms',ease:'steps(1, end)',comps:'Window,Title bar,Taskbar,Desktop icon,Dialog',st:[`active: bordura trece în inset; focus: fereastră activă cu bară de titlu albastră; fereastră inactivă gri`,`active: border turns inset; focus: active window with a blue title bar; inactive window grey`]},
+lay:'layered', shape:'sharp', dens:4, expr:6, orig:5, sim:'terminal-tui,pixel-art,y2k-chrome', cov:'16/10',
+bp:{comp:[`Un desktop turcoaz cu patru pictograme în stânga, două ferestre deschise suprapuse și o bară de sarcini jos cu ceas.`,`A teal desktop with four icons on the left, two overlapping open windows and a taskbar with a clock at the bottom.`],
+type:[`Silkscreen pentru bare de titlu și meniuri la 12–14px, Courier Prime 15px pentru conținut; majuscule scurte.`,`Silkscreen for title bars and menus at 12–14px, Courier Prime 15px for content; short uppercase.`],
+color:[`Turcoaz de desktop (culoare extra #2F6F73), gri de fereastră, bară de titlu bleumarin, roșu pentru închidere; negru pe gri.`,`Desktop teal (extra colour #2F6F73), window grey, navy title bar, red for close; black on grey.`],
+img:[`Pictograme pixelate 32×32 originale, ilustrații mici în ferestre; fără fotografii mari.`,`Original pixelated 32×32 icons, small illustrations in windows; no large photography.`],
+nav:[`Dublu-click (sau Enter) pe pictograme deschide ferestre; bara de sarcini comută între ele; pe telefon, o listă de aplicații cu o fereastră pe ecran.`,`Double-click (or Enter) on icons opens windows; the taskbar switches between them; an app list with one window at a time on phones.`],
+mot:[`Fără animații; fereastra apare instant, minimizarea e instantanee; contur punctat la mutare.`,`No animation; windows appear instantly, minimise is instant; a dotted outline while moving.`],
+ix:[`Ferestre trase cu mouse-ul, aduse în față, minimizate și închise; pictograme deschise cu dublu-click sau Enter; ceas live.`,`Windows dragged by mouse, brought to front, minimised and closed; icons opened with double-click or Enter; live clock.`],
+avoid:[`Gradiente, rotunjiri, umbre blur, ferestre mai mici de 240px, copierea unui sistem de operare real sau a siglelor lui.`,`Gradients, rounding, blur shadows, windows under 240px, copying any real operating system or its logos.`]},
+resp:[`Desktop: ferestre libere. Tabletă: ferestre maxim 70% lățime. Telefon: o fereastră maximizată pe ecran, bara de sarcini jos ca selector.`,`Desktop: free windows. Tablet: windows up to 70% width. Phone: one maximised window, the taskbar becomes a switcher.`]
+};

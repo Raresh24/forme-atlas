@@ -1,0 +1,21 @@
+export default {
+id:'bento-grid', name:['Bento Grid','Bento Grid'], al:'bento,bento box,modular cards,tile layout,cards grid,grila bento',
+desc:[`Conținutul stă în casete de dimensiuni diferite, ca într-o cutie bento. Fiecare casetă spune o poveste mică și are propria micro-interacțiune.`,`Content lives in boxes of different sizes, like a bento box. Each tile tells a small story and carries its own micro-interaction.`],
+cats:'minimal,technical', tags:[`casete modulare,carduri rotunjite,micro-interacțiuni,densitate medie,hierarhie prin mărime`,`modular tiles,rounded cards,micro-interactions,medium density,hierarchy by size`],
+cx:3, mo:3, ix:4, th:'both', mood:'pastel', proj:'landing,saas,portfolio,dashboard',
+pros:[`Comunică multe lucruri compact;Responsive natural;Foarte actual`,`Communicates a lot compactly;Naturally responsive;Very current`],
+cons:[`Se aglomerează ușor;Ordinea de citire nu e evidentă`,`Gets crowded quickly;Reading order is unclear`],
+pal:['#F2F1ED','#FFFFFF','#16161A','#6C47FF','#FF8A3D','#6A6A72'], palDark:['#0E0E11','#19191E','#F2F1ED','#8F73FF','#FF9F5E','#A0A0AA'],
+font:{d:'Plus Jakarta Sans',dw:700,b:'Plus Jakarta Sans',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[16,1.25],r:'24px',bd:'1px solid rgba(22,22,26,.08)',sh:'0 1px 2px rgba(22,22,26,.06), 0 12px 24px rgba(22,22,26,.06)',tex:[`Suprafețe plate, un gradient discret doar pe caseta-erou`,`Flat surfaces, a subtle gradient only on the hero tile`],sp:8,grid:[`Grilă de 6 coloane × rânduri de 140px, goluri de 14px, casete 1×1, 2×1, 2×2, 3×2`,`6-column grid × 140px rows, 14px gaps, tiles 1×1, 2×1, 2×2, 3×2`],dur:'260ms',ease:'cubic-bezier(.3,.7,.2,1)',comps:'Hero tile,Stat tile,Toggle tile,Mini chart tile,Quote tile',st:[`hover: caseta se ridică 3px; active: se micșorează 1%; focus: contur de 3px`,`hover: tile lifts 3px; active: scales 1%; focus: 3px outline`]},
+lay:'grid', shape:'round', dens:4, expr:6, orig:5, sim:'spatial-ui,claymorphism,data-dense-dashboard', cov:'4/3',
+bp:{comp:[`O grilă asimetrică de casete: una 3×2 pentru mesajul principal, două 1×1 pentru cifre, una 2×1 pentru grafic și una pentru un comutator.`,`An asymmetric tile grid: one 3×2 for the main message, two 1×1 for figures, a 2×1 for a chart and one for a toggle.`],
+type:[`Jakarta Sans 700 pentru cifre și titluri (28–56px), 400 pentru corp 15px; cifrele sunt mari, etichetele mici și gri.`,`Jakarta Sans 700 for figures and headings (28–56px), 400 at 15px for body; figures large, labels small and grey.`],
+color:[`Fundal gri-cald, casete albe, un violet și un portocaliu folosite pe una–două casete pline fiecare.`,`Warm grey ground, white tiles, one violet and one orange each used for one or two filled tiles.`],
+img:[`Mockup-uri decupate în casete, pictograme mari, grafice mici; imaginile respectă rotunjirea casetei.`,`Cropped mockups inside tiles, large icons, small charts; images follow the tile radius.`],
+nav:[`Bară subțire sus; o casetă „meniu” în grilă poate funcționa ca navigare secundară; pe telefon, casetele se stivuiesc.`,`A slim top bar; a “menu” tile in the grid can act as secondary navigation; tiles stack on phones.`],
+mot:[`Ridicare de 3px și umbre care cresc la hover (260ms); numere care numără până la valoare la intrare.`,`3px lift and growing shadows on hover (260ms); numbers count up on enter.`],
+ix:[`Fiecare casetă are acțiunea ei: comutator, contor, mini-grafic cu hover, rotator de citate; un buton rearanjează dimensiunile.`,`Each tile has its own action: toggle, counter, hover mini-chart, quote rotator; a button rearranges the tile sizes.`],
+avoid:[`Casete de aceeași mărime, mai mult de 9 casete pe ecran, text lung într-o casetă mică, accente pe fiecare casetă.`,`Same-size tiles, more than nine tiles per screen, long text in a small tile, accents on every tile.`]},
+resp:[`Desktop: 6 coloane. Tabletă: 4 coloane, casetele 3×2 devin 4×2. Telefon: 2 coloane, caseta-erou pe toată lățimea, restul 1×1 sau 2×1.`,`Desktop: 6 columns. Tablet: 4 columns, 3×2 tiles become 4×2. Phone: 2 columns, hero tile full width, the rest 1×1 or 2×1.`]
+};

@@ -1,0 +1,21 @@
+export default {
+id:'dopamine-playful', name:['Dopamine Playful','Dopamine Playful'], al:'dopamine design,gamified,playful ui,kids ui,rewards,streak,mascot,bright rounded',
+desc:[`Culori vii, forme rotunde, recompense și mascote. Fiecare acțiune mică produce un mic zâmbet.`,`Bright colour, round shapes, rewards and mascots. Every small action produces a small smile.`],
+cats:'playful,game,soft', tags:[`culori vii,rotunjire,recompense,serii (streak),mascotă,confetti`,`bright colour,roundness,rewards,streaks,mascot,confetti`],
+cx:2, mo:4, ix:5, th:'light', mood:'vivid', proj:'education,game,shop,landing',
+pros:[`Motivant;Excelent pentru educație;Ușor de apropiat`,`Motivating;Great for education;Approachable`],
+cons:[`Prea jucăuș pentru contexte serioase;Recompensele pot deveni manipulatoare`,`Too playful for serious contexts;Rewards can turn manipulative`],
+pal:['#FFEE9E','#FFFFFF','#2B1B4D','#FF3D8B','#2D9CFF','#5B4C80'], x:['#FFC400','#7ED957'],
+font:{d:'Lilita One',dw:400,b:'Baloo 2',bw:500,df:'display',bf:'sans'},
+dna:{sc:[18,1.25],r:'24px',bd:'3px solid #2B1B4D',sh:'0 6px 0 #2B1B4D',tex:[`Fundal crem cu puncte colorate; forme de mascotă simple`,`Cream ground with coloured dots; simple mascot shapes`],sp:8,grid:[`Carduri-lecție pe 2–3 coloane, bară de progres lată, mascotă lipită de colț`,`Lesson cards on 2–3 columns, a wide progress bar, a mascot pinned to a corner`],dur:'260ms',ease:'cubic-bezier(.3,1.7,.5,1)',comps:'Chunky button,Lesson card,Streak flame,Progress bar,Confetti',st:[`hover: butonul sare 3px; active: umbra dispare (apăsat); răspuns corect: confetti`,`hover: button hops 3px; active: shadow vanishes (pressed); correct answer: confetti`]},
+lay:'grid', shape:'round', dens:3, expr:9, orig:5, sim:'claymorphism,memphis-pop,neo-brutalism', cov:'4/3',
+bp:{comp:[`O lecție: mascotă în colț, o întrebare mare, patru răspunsuri-buton, bară de progres sus și contor de serie.`,`A lesson: a mascot in the corner, a big question, four answer buttons, a progress bar above and a streak counter.`],
+type:[`Lilita One pentru titluri și butoane la 28–64px, Baloo 2 500 pentru text la 18px; litere rotunde, fără subțiri.`,`Lilita One for headings and buttons at 28–64px, Baloo 2 500 for text at 18px; round letterforms, no hairlines.`],
+color:[`Galben-unt ca fundal, roz-aprins, albastru-cer, galben și verde; text indigo-închis pentru contrast.`,`Butter-yellow ground, hot pink, sky blue, yellow and green; deep indigo text for contrast.`],
+img:[`Mascotă originală din forme simple, pictograme groase, fundaluri cu puncte; fără fotografii realiste.`,`An original mascot from simple shapes, chunky icons, dotted backgrounds; no realistic photography.`],
+nav:[`Tab-bar jos cu pictograme mari și etichete; pe desktop, rail lateral; progresul e mereu vizibil.`,`A bottom tab bar with large icons and labels; a side rail on desktop; progress always visible.`],
+mot:[`Sărituri elastice de 260ms, confetti la succes, flacără animată pentru serie; toate opribile.`,`260ms elastic hops, confetti on success, an animated streak flame; all can be switched off.`],
+ix:[`Chestionar zilnic cu feedback imediat, confetti și serie; mascota reacționează; progres care urcă.`,`A daily quiz with instant feedback, confetti and a streak; the mascot reacts; progress climbing.`],
+avoid:[`Recompense care presează sau manipulează, culori fără contrast, text subțire, mascote copiate, culpabilizare la eroare.`,`Rewards that pressure or manipulate, colour without contrast, thin text, copied mascots, guilt-tripping on error.`]},
+resp:[`Desktop: rail + lecție de 720px. Tabletă: lecție centrată. Telefon: lecție pe ecran complet, tab-bar jos, butoane la 64px.`,`Desktop: rail plus a 720px lesson. Tablet: centred lesson. Phone: full-screen lesson, bottom tab bar, 64px buttons.`]
+};

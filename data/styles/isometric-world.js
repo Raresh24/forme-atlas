@@ -1,0 +1,21 @@
+export default {
+id:'isometric-world', name:['Lume Izometrică','Isometric World'], al:'isometric,iso illustration,isometric ui,3d blocks,city builder,izometric',
+desc:[`Blocuri și scene la 30°, ca într-un oraș-machetă. Informația devine o lume care poate fi construită.`,`Blocks and scenes at 30°, like a model city. Information becomes a world you can build.`],
+cats:'immersive,playful,technical', tags:[`proiecție izometrică,blocuri,culori plate,umbre lungi,scene miniatură`,`isometric projection,blocks,flat colour,long shadows,miniature scenes`],
+cx:4, mo:3, ix:4, th:'light', mood:'vivid', proj:'landing,education,game,saas',
+pros:[`Explică sisteme complexe;Aspect prietenos;Se desenează cu CSS/SVG`,`Explains complex systems;Friendly look;Drawable in CSS/SVG`],
+cons:[`Cer multă ilustrație;Text dificil de integrat în scenă`,`Needs a lot of illustration;Text is hard to integrate into the scene`],
+pal:['#ECE6FF','#FFFFFF','#14213D','#FF6B6B','#4D96FF','#5E5A85'], x:['#FFD93D','#6BCB77'],
+font:{d:'Rubik',dw:700,b:'Rubik',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[16,1.25],r:'4px',bd:'none',sh:'12px 14px 0 rgba(20,33,61,.12)',tex:[`Fețe cu trei nuanțe (sus, stânga, dreapta) pe culoare; umbre lungi la 30°`,`Three-tone faces (top, left, right) per colour; long shadows at 30°`],sp:8,grid:[`Scenă izometrică (rotateX 60°, rotateZ 45°) cu celule de 64px; text în afara scenei`,`Isometric scene (rotateX 60°, rotateZ 45°) with 64px cells; text outside the scene`],dur:'280ms',ease:'cubic-bezier(.3,1.4,.5,1)',comps:'Iso tile,Building block,Tool palette,Label pin,Stat tower',st:[`hover: blocul se ridică 8px; active: se așază cu bounce; focus: contur galben`,`hover: block rises 8px; active: settles with bounce; focus: yellow outline`]},
+lay:'layered', shape:'sharp', dens:3, expr:7, orig:7, sim:'immersive-3d,skeuo-hardware,bento-grid', cov:'1/1',
+bp:{comp:[`O scenă izometrică de oraș 6×6 în centru, o paletă de construcții în stânga și statistici (turnuri) în dreapta.`,`A 6×6 isometric city scene at centre, a building palette on the left and stats (towers) on the right.`],
+type:[`Rubik 700 la 32–56px, Rubik 400 la 16px; etichete mici atașate de clădiri cu un pin.`,`Rubik 700 at 32–56px, Rubik 400 at 16px; small labels attached to buildings with a pin.`],
+color:[`Fundal lavandă foarte deschis, clădiri în coral, albastru, galben și verde; trei nuanțe pe fiecare culoare.`,`Very light lavender ground, buildings in coral, blue, yellow and green; three shades per colour.`],
+img:[`Scene construite din CSS/SVG; fără fotografii; ilustrații cu proiecție consecventă.`,`Scenes built from CSS/SVG; no photography; illustrations with consistent projection.`],
+nav:[`Navigare prin „clădiri” din scenă și un meniu clasic redundant pentru accesibilitate; pe telefon, scena e mai mică.`,`Navigation through “buildings” in the scene plus a redundant classic menu for accessibility; a smaller scene on phones.`],
+mot:[`Blocuri care se ridică (280ms, bounce), oraș care „respiră” 5s; fără rotații bruște.`,`Blocks rising (280ms, bounce), a city that “breathes” over 5s; no abrupt rotations.`],
+ix:[`Construiești orașul: alegi o clădire din paletă și o plasezi pe grilă; statisticile se actualizează; ștergere și resetare.`,`Build the city: pick a building from the palette and place it on the grid; stats update; delete and reset.`],
+avoid:[`Proiecție mixtă (perspectivă + izometric), text în scenă rotit, umbre blur, mai mult de patru culori de bază.`,`Mixed projection (perspective plus isometric), rotated text in the scene, blur shadows, more than four base colours.`]},
+resp:[`Desktop: scenă 6×6 + panouri laterale. Tabletă: panouri sub scenă. Telefon: scenă 5×5 la 100% lățime, paletă ca bară orizontală.`,`Desktop: 6×6 scene plus side panels. Tablet: panels under the scene. Phone: 5×5 full-width scene, palette as a horizontal bar.`]
+};

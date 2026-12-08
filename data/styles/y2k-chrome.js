@@ -1,0 +1,21 @@
+export default {
+id:'y2k-chrome', name:['Y2K Chrome','Y2K Chrome'], al:'y2k,chrome,retro futurism,frutiger aero,2000s web,bubble ui,futurism retro',
+desc:[`Optimismul începutului de mileniu: crom lucios, bule, stele și butoane de sticlă. Viitorul așa cum era imaginat în 2001.`,`Early-millennium optimism: glossy chrome, bubbles, sparkles and glass buttons. The future as imagined in 2001.`],
+cats:'retro,futuristic,playful', tags:[`crom,gradient lucios,bule,stele,butoane glossy,culori electrice`,`chrome,glossy gradients,bubbles,sparkles,glossy buttons,electric colour`],
+cx:4, mo:3, ix:4, th:'light', mood:'vivid', proj:'landing,portfolio,shop,game',
+pros:[`Caracter puternic;Nostalgie contemporană;Se potrivește cu moda și muzica`,`Strong character;Contemporary nostalgia;Fits fashion and music`],
+cons:[`Se învechește repede;Efectele lucioase pot obosi`,`Dates quickly;Glossy effects can tire`],
+pal:['#E9F0FF','#F8FBFF','#101B3D','#2F5BFF','#FF4FD8','#55608A'], x:['#9EF0FF','#C0C8E0'],
+font:{d:'Michroma',dw:400,b:'Exo 2',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[16,1.333],r:'999px',bd:'1px solid rgba(16,27,61,.35)',sh:'inset 0 2px 0 rgba(255,255,255,.9), 0 8px 18px rgba(47,91,255,.35)',tex:[`Gradiente metalice (180°), reflexie albă în jumătatea de sus a butoanelor, stele SVG`,`Metallic 180° gradients, white gloss on the top half of buttons, SVG sparkles`],sp:8,grid:[`Compoziție liberă pe fundal cu bule, ferestre rotunjite plutitoare`,`Free composition over a bubble ground, floating rounded windows`],dur:'260ms',ease:'cubic-bezier(.3,1.6,.5,1)',comps:'Gel button,Chrome title bar,Bubble,Orb,Sparkle cursor',st:[`hover: reflexia coboară și butonul luminează; active: gel apăsat (inset)`,`hover: gloss slides down and the button brightens; active: pressed gel (inset)`]},
+lay:'layered', shape:'round', dens:3, expr:8, orig:7, sim:'liquid-glass,synthwave-grid,claymorphism', cov:'4/3',
+bp:{comp:[`Titlu cromat în centru, un orb lucios în spate, ferestre rotunjite cu bară de titlu albastră și un rând de butoane-gel jos.`,`A chrome headline at centre, a glossy orb behind, rounded windows with blue title bars and a row of gel buttons below.`],
+type:[`Michroma pentru titluri late la 28–56px, Exo 2 pentru text; efecte de crom doar pe titlurile mari.`,`Wide Michroma headings at 28–56px, Exo 2 for text; chrome effect only on large headings.`],
+color:[`Albastru-alb de cer, albastru electric și roz magenta, argintiu pentru metal; text bleumarin închis.`,`Sky blue-white, electric blue and magenta pink, silver for metal; deep navy text.`],
+img:[`Orbi, bule și stele randate din gradient; texturi de metal; fotografii în ferestre rotunjite.`,`Orbs, bubbles and sparkles from gradients; metal textures; photos inside rounded windows.`],
+nav:[`Bară de „start” plutitoare cu butoane-gel; meniu cu sub-ferestre; pe telefon, rând de butoane-orb jos.`,`A floating “start” bar with gel buttons; a menu with sub-windows; a row of orb buttons at the bottom on phones.`],
+mot:[`Bounce elastic de 260ms, bule care urcă lent, stele care se aprind la trecerea cursorului.`,`260ms elastic bounce, slowly rising bubbles, sparkles that light up under the pointer.`],
+ix:[`Butoane-gel care se apasă; urmă de stele după cursor; ferestre care se pot închide; generator de „temă”.`,`Pressable gel buttons; a sparkle trail after the pointer; windows that can be closed; a “theme” generator.`],
+avoid:[`Culori mate și plate, text mic pe gradient lucios, mai mult de două ferestre mari, fonturi neutre pentru titluri.`,`Matte flat colour, small text on glossy gradient, more than two large windows, neutral fonts for headings.`]},
+resp:[`Desktop: ferestre plutitoare. Tabletă: două ferestre. Telefon: o fereastră pe ecran, butoane-orb jos, bule reduse.`,`Desktop: floating windows. Tablet: two windows. Phone: one window per screen, orb buttons at the bottom, fewer bubbles.`]
+};

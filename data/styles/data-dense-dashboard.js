@@ -1,0 +1,21 @@
+export default {
+id:'data-dense-dashboard', name:['Dashboard Dens de Date','Data-Dense Dashboard'], al:'dashboard,analytics,admin ui,bloomberg style,data table,kpi,control panel,panou de date',
+desc:[`Cât mai multă informație utilă pe ecran: tabele, sparklines, filtre și cifre mici. Eficiența bate decorul.`,`As much useful information on screen as possible: tables, sparklines, filters and small figures. Efficiency beats decoration.`],
+cats:'technical', tags:[`tabele,sparklines,filtre,cifre tabulare,densitate mare,tastatură`,`tables,sparklines,filters,tabular figures,high density,keyboard`],
+cx:4, mo:1, ix:5, th:'both', mood:'mono', proj:'dashboard,saas',
+pros:[`Eficient pentru experți;Compară rapid;Predictibil`,`Efficient for experts;Quick comparison;Predictable`],
+cons:[`Intimidant pentru începători;Cere design atent al ierarhiei`,`Intimidating for novices;Needs careful hierarchy design`],
+pal:['#D5DDE7','#F4F6F9','#1C2430','#0B7285','#C2410C','#4A5668'], palDark:['#0D1117','#151B23','#E6EDF3','#39C5CF','#FF9F43','#9BA7B4'],
+font:{d:'IBM Plex Sans',dw:600,b:'IBM Plex Sans',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[13,1.2],r:'4px',bd:'1px solid #CBD3DD',sh:'none',tex:[`Fără texturi; linii fine, zebra discretă pe rânduri`,`No textures; hairlines, subtle zebra rows`],sp:4,grid:[`Rail lateral 56px, antet 44px, zonă de conținut pe 12 coloane cu goluri de 8px`,`56px side rail, 44px header, 12-column content area with 8px gaps`],dur:'120ms',ease:'ease-out',comps:'Data table,Sparkline,Filter bar,KPI strip,Status badge',st:[`hover: rând evidențiat; selectat: bordură stânga accent; focus: contur de 2px`,`hover: row highlight; selected: accent left border; focus: 2px outline`]},
+lay:'grid', shape:'sharp', dens:5, expr:2, orig:2, sim:'dark-futuristic,swiss-grid,command-palette-saas', cov:'16/10',
+bp:{comp:[`Antet cu filtre, o bandă de cinci KPI-uri, un grafic principal și un tabel sortabil cu rânduri de 32px; panou lateral de detalii.`,`A header with filters, a strip of five KPIs, a main chart and a sortable table with 32px rows; a side detail panel.`],
+type:[`IBM Plex Sans 13px pentru tabele, 600 pentru etichete, cifre tabulare; valorile KPI la 28px.`,`IBM Plex Sans 13px for tables, 600 for labels, tabular figures; KPI values at 28px.`],
+color:[`Gri-albăstrui neutru, turcoaz pentru selecție și date principale, portocaliu pentru alerte; semantica prin text și iconițe.`,`Neutral blue-grey, teal for selection and main data, orange for alerts; semantics via text and icons.`],
+img:[`Doar grafice și iconițe; sparklines în celule; fără fotografii.`,`Only charts and icons; in-cell sparklines; no photography.`],
+nav:[`Rail lateral cu iconițe și tooltip, breadcrumb sus; scurtături de tastatură; pe telefon, meniu jos și tabele cu derulare orizontală.`,`A side rail with icons and tooltips, breadcrumb on top; keyboard shortcuts; bottom menu and horizontally scrolling tables on phones.`],
+mot:[`Doar 120ms pe hover și selecție; grafice care se actualizează instant, fără animații lungi.`,`Only 120ms on hover and selection; charts update instantly, no long animation.`],
+ix:[`Filtre reale, sortare pe coloane, selecție de rânduri care actualizează graficul și panoul de detalii; temă luminoasă/întunecată.`,`Working filters, column sorting, row selection updating the chart and detail panel; light/dark theme.`],
+avoid:[`Carduri mari cu mult spațiu gol, animații decorative, culori fără semnificație, cifre proporționale, grafice 3D.`,`Large padded cards, decorative animation, meaningless colour, proportional figures, 3D charts.`]},
+resp:[`Desktop: rail + 12 coloane. Tabletă: panou de detalii sub tabel. Telefon: KPI-uri în carusel, tabel cu coloane fixate, filtre în foaie jos.`,`Desktop: rail plus 12 columns. Tablet: detail panel under the table. Phone: KPI carousel, pinned-column table, filters in a bottom sheet.`]
+};

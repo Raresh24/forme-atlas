@@ -1,0 +1,21 @@
+export default {
+id:'blueprint-technical', name:['Plan Tehnic (Blueprint)','Technical Blueprint'], al:'blueprint,schematic,engineering drawing,technical drawing,cad,plan tehnic',
+desc:[`Albastru de copie heliografică, linii fine, cote și adnotări. Interfața arată ca desenul unei mașini în curs de proiectare.`,`Cyanotype blue, hairlines, dimensions and annotations. The interface looks like the drawing of a machine being designed.`],
+cats:'technical,retro', tags:[`linii fine,cote,adnotări,albastru blueprint,grilă milimetrică,scheme`,`hairlines,dimension marks,annotations,blueprint blue,graph-paper grid,schematics`],
+cx:3, mo:2, ix:3, th:'dark', mood:'mono', proj:'portfolio,saas,education,dashboard,landing',
+pros:[`Credibilitate tehnică;Ușor de implementat cu SVG;Foarte distinct`,`Technical credibility;Easy in SVG;Very distinct`],
+cons:[`Contrast subțire dacă liniile sunt prea fine;Nișat`,`Thin contrast if lines are too fine;Niche`],
+pal:['#0A3A73','#0E4A8F','#E8F1FF','#FFD84D','#7FD6FF','#A9C4E8'],
+font:{d:'Barlow Condensed',dw:600,b:'Share Tech Mono',bw:400,df:'sans',bf:'mono'},
+dna:{sc:[16,1.25],r:'0',bd:'1px solid rgba(232,241,255,.6)',sh:'none',tex:[`Grilă milimetrică de 8px și 64px (linii la 8% și 16%); linii punctate pentru cote`,`8px and 64px graph grid (lines at 8% and 16%); dashed lines for dimensions`],sp:8,grid:[`Planșă cu cartuș: zonă de desen + coloană de adnotări`,`A drawing sheet with a title block: drawing area plus an annotation column`],dur:'240ms',ease:'linear',comps:'Title block,Dimension line,Callout,Layer toggle,Measure tool',st:[`hover: apar cote și linii de ghidaj; active: obiectul se evidențiază în galben`,`hover: dimensions and guides appear; active: the object highlights in yellow`]},
+lay:'grid', shape:'sharp', dens:5, expr:5, orig:6, sim:'dark-futuristic,terminal-tui,data-dense-dashboard', cov:'16/10',
+bp:{comp:[`O planșă cu un obiect desenat în vedere de sus, linii de cotă în jurul lui, coloană de note în dreapta și un cartuș cu titlu jos.`,`A drawing sheet with an object in top view, dimension lines around it, a notes column on the right and a title block below.`],
+type:[`Barlow Condensed 600 în majuscule pentru titluri, Share Tech Mono 14px pentru adnotări și valori.`,`Uppercase Barlow Condensed 600 for headings, Share Tech Mono 14px for annotations and values.`],
+color:[`Albastru de blueprint, linii albe-albăstrui și accent galben pentru elementul selectat.`,`Blueprint blue, blue-white lines and a yellow accent for the selected element.`],
+img:[`Desene vectoriale: planuri, secțiuni, vederi explodate; nicio fotografie.`,`Vector drawings: plans, sections, exploded views; no photography.`],
+nav:[`Index de planșe în margine (A1, A2…), cartuș cu numele paginii; pe telefon, listă de planșe în meniu.`,`A sheet index in the margin (A1, A2…), a title block with the page name; a sheet list in the menu on phones.`],
+mot:[`Linii care se „desenează” (stroke-dashoffset) în 600ms; cote care apar la hover.`,`Lines that “draw” (stroke-dashoffset) over 600ms; dimensions appearing on hover.`],
+ix:[`Instrument de măsurare care arată cote la hover; straturi activabile (structură, cote, note); zoom pe planșă.`,`A measuring tool showing dimensions on hover; toggleable layers (structure, dimensions, notes); sheet zoom.`],
+avoid:[`Gradiente, umbre, culori calde, linii sub 1px pe ecrane obișnuite, fotografii color.`,`Gradients, shadows, warm colour, sub-1px lines on regular screens, colour photography.`]},
+resp:[`Desktop: planșă + coloană de note. Tabletă: note sub desen. Telefon: desenul la scară redusă cu zoom prin ciupire, note în acordeon.`,`Desktop: sheet plus notes column. Tablet: notes beneath. Phone: scaled-down drawing with pinch zoom, notes in an accordion.`]
+};

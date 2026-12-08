@@ -1,0 +1,13 @@
+import { esc, t, L } from '../core.js';
+export function openLightbox(list, start = 0, title = '') {
+  let i = start, zoom = false, sx = null; const opener = document.activeElement; const d = document.createElement('dialog'); d.className = 'lb'; d.setAttribute('aria-label', title || t('Image viewer', 'Vizualizator imagini'));
+  const draw = () => { const e = list[i]; d.innerHTML = `<div class="lb-in"><div class="lb-top"><span class="mono" aria-live="polite">${esc(title)} · ${i + 1}/${list.length}</span><div class="row"><button class="btn sm" data-z>${zoom ? t('Fit', 'Încadrează') : t('Zoom', 'Mărește')}</button><button class="btn sm" data-fs>${t('Fullscreen', 'Ecran complet')}</button><button class="btn sm" data-x autofocus>${t('Close', 'Închide')} ✕</button></div></div>
+    <div class="lb-st"><img src="${e.src}" alt="${esc(L(e.alt))}" style="${zoom ? 'max-width:none;max-height:none;width:auto;height:auto;cursor:zoom-out' : 'cursor:zoom-in'}"></div><div class="lb-bot"><span>${esc(L(e.alt))}</span><span class="mono" style="opacity:.6">${e.id}</span></div>
+    <button class="lb-nav p" data-p aria-label="${t('Previous image', 'Imaginea anterioară')}" ${list.length < 2 ? 'hidden' : ''}>‹</button><button class="lb-nav n" data-n aria-label="${t('Next image', 'Imaginea următoare')}" ${list.length < 2 ? 'hidden' : ''}>›</button></div>`; if (zoom) d.querySelector('.lb-st').style.overflow = 'auto'; d.querySelector('[data-x]').focus(); };
+  const go = n => { i = (n + list.length) % list.length; zoom = false; draw(); };
+  d.addEventListener('click', e => { const b = e.target.closest('button'); if (e.target.tagName === 'IMG') { zoom = !zoom; draw(); return; } if (!b) return; if (b.hasAttribute('data-x')) d.close(); else if (b.hasAttribute('data-p')) go(i - 1); else if (b.hasAttribute('data-n')) go(i + 1); else if (b.hasAttribute('data-z')) { zoom = !zoom; draw(); } else if (b.hasAttribute('data-fs')) { document.fullscreenElement ? document.exitFullscreen() : (d.requestFullscreen ? d.requestFullscreen().catch(() => {}) : d.webkitRequestFullscreen?.()); } });
+  d.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') go(i - 1); else if (e.key === 'ArrowRight') go(i + 1); else if (e.key === 'f' || e.key === 'F') d.querySelector('[data-fs]').click(); });
+  d.addEventListener('pointerdown', e => { sx = e.clientX; }); d.addEventListener('pointerup', e => { if (sx == null || zoom) return; const dx = e.clientX - sx; sx = null; if (Math.abs(dx) > 50 && list.length > 1) go(i + (dx < 0 ? 1 : -1)); });
+  d.addEventListener('close', () => { if (document.fullscreenElement) document.exitFullscreen(); d.remove(); opener?.focus?.(); });
+  document.body.append(d); draw(); d.showModal();
+}

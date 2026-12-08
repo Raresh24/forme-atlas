@@ -1,0 +1,21 @@
+export default {
+id:'soft-neumorphism', name:['Neumorfism Soft','Soft Neumorphism'], al:'neumorphism,soft ui,embossed,debossed,skeumorphism soft,relief ui',
+desc:[`Elemente ca modelate în aceeași suprafață: ieșite sau apăsate în ea. Dispozitive inteligente și controale rotunde sunt terenul lui natural.`,`Elements that look moulded from the same surface: raised or pressed into it. Smart-home dials and round controls are its natural ground.`],
+cats:'soft,minimal', tags:[`relief,umbre duble,monocrom,butoane apăsate,control rotativ`,`relief,double shadows,monochrome,pressed buttons,rotary control`],
+cx:3, mo:2, ix:4, th:'light', mood:'mono', proj:'dashboard,saas,landing',
+pros:[`Aspect liniștit și tactil;Excelent pentru controale;Coerență cromatică`,`Quiet, tactile look;Excellent for controls;Colour coherence`],
+cons:[`Contrast scăzut între elemente;Probleme de accesibilitate dacă nu e compensat`,`Low contrast between elements;Accessibility issues unless compensated`],
+pal:['#E4E9F1','#E4E9F1','#2D3748','#3B5BDB','#C2410C','#4C5B70'],
+font:{d:'Urbanist',dw:700,b:'Urbanist',bw:500,df:'sans',bf:'sans'},
+dna:{sc:[16,1.25],r:'20px',bd:'1px solid transparent',sh:'8px 8px 16px #C2C9D6, -8px -8px 16px #FFFFFF',tex:[`Aceeași culoare pe fundal și elemente; relief doar prin umbră dublă; etichete cu text închis`,`Same colour on ground and elements; relief only through double shadow; labels in dark text`],sp:8,grid:[`Panou de control pe 2–3 coloane; cadran central de 220px`,`A control panel on 2–3 columns; a 220px central dial`],dur:'200ms',ease:'ease-in-out',comps:'Raised button,Pressed toggle,Dial,Soft slider,Status ring',st:[`active: umbra devine interioară (apăsat); focus: contur albastru de 2px, obligatoriu pentru accesibilitate`,`active: shadow turns inner (pressed); focus: mandatory 2px blue outline for accessibility`]},
+lay:'grid', shape:'round', dens:2, expr:4, orig:5, sim:'claymorphism,skeuo-hardware,accessible-calm', cov:'1/1',
+bp:{comp:[`Un panou de casă inteligentă: un cadran mare central, comutatoare apăsate dedesubt și două indicatoare circulare în lateral.`,`A smart-home panel: a large central dial, pressed toggles beneath and two circular indicators at the sides.`],
+type:[`Urbanist 700 pentru valori mari (40–72px), 500 pentru etichete; text închis pentru a compensa contrastul scăzut al suprafețelor.`,`Urbanist 700 for large values (40–72px), 500 for labels; dark text to compensate for low surface contrast.`],
+color:[`Gri-albastru deschis monocrom, un albastru pentru starea activă; umbre: una închisă, una albă.`,`Monochrome light blue-grey, one blue for active state; shadows: one dark, one white.`],
+img:[`Pictograme geometrice simple; fără fotografii; indicatoare circulare și inele de progres.`,`Simple geometric icons; no photography; circular indicators and progress rings.`],
+nav:[`Taburi-pastilă apăsate/ridicate; navigare sub formă de panou; pe telefon, tab-bar jos cu butoane rotunde.`,`Raised/pressed pill tabs; panel-style navigation; bottom tab bar with round buttons on phones.`],
+mot:[`Tranziții de 200ms ale umbrelor (de la ridicat la apăsat); cadran cu inerție mică.`,`200ms shadow transitions (raised to pressed); dial with light inertia.`],
+ix:[`Cadran rotativ tras cu mouse-ul sau degetul; comutatoare care se apasă; indicator de temperatură live; verificare de contrast.`,`A rotary dial dragged by mouse or finger; pressable toggles; live temperature readout; a contrast check.`],
+avoid:[`Elemente care nu se disting de fundal fără etichetă, accent doar prin umbră, text gri deschis, mai mult de un accent.`,`Elements indistinguishable from ground without a label, state shown only through shadow, light grey text, more than one accent.`]},
+resp:[`Desktop: panou 3 coloane. Tabletă: 2 coloane. Telefon: cadranul trece sus pe toată lățimea, comutatoare în grilă 2×2 cu ținte de 56px.`,`Desktop: 3-column panel. Tablet: 2 columns. Phone: dial on top at full width, toggles in a 2×2 grid with 56px targets.`]
+};

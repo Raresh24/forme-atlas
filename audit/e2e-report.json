@@ -1,0 +1,151 @@
+{
+ "at": "2026-11-27T10:12:23.525Z",
+ "pass": 24,
+ "fail": 0,
+ "results": [
+  {
+   "test": "inventory: 40 styles, 41 demo files, all with images",
+   "ok": true,
+   "msg": "",
+   "ms": 0
+  },
+  {
+   "test": "routes @375: no horizontal overflow, no errors",
+   "ok": true,
+   "msg": "",
+   "ms": 11055
+  },
+  {
+   "test": "routes @1280: no horizontal overflow, no errors",
+   "ok": true,
+   "msg": "",
+   "ms": 10346
+  },
+  {
+   "test": "catalog: 40 cards, search (diacritics, RO/EN, zero results)",
+   "ok": true,
+   "msg": "",
+   "ms": 3310
+  },
+  {
+   "test": "catalog: combinable filters + sort",
+   "ok": true,
+   "msg": "",
+   "ms": 3208
+  },
+  {
+   "test": "catalog: touch alt image + card opens detail",
+   "ok": true,
+   "msg": "",
+   "ms": 1911
+  },
+  {
+   "test": "detail: gallery, lightbox (arrows, Esc), goal + copy confirmation, language persistence",
+   "ok": true,
+   "msg": "",
+   "ms": 4230
+  },
+  {
+   "test": "detail: invalid id and unknown route do not crash",
+   "ok": true,
+   "msg": "",
+   "ms": 1713
+  },
+  {
+   "test": "compare: valid pair shows Before/After; invalid pair explains; 1 style asks for more",
+   "ok": true,
+   "msg": "",
+   "ms": 3043
+  },
+  {
+   "test": "compare: slider present for a valid pair, explanation for a pair with no shared project",
+   "ok": true,
+   "msg": "",
+   "ms": 3840
+  },
+  {
+   "test": "builder: opens and produces a prompt",
+   "ok": true,
+   "msg": "",
+   "ms": 1219
+  },
+  {
+   "test": "mixer: weight slider changes the result",
+   "ok": true,
+   "msg": "",
+   "ms": 1470
+  },
+  {
+   "test": "finder: answers 5–8 questions and shows top 5 with reasons",
+   "ok": true,
+   "msg": "",
+   "ms": 3561
+  },
+  {
+   "test": "workshop: edit, save version, persists across reload",
+   "ok": true,
+   "msg": "",
+   "ms": 3381
+  },
+  {
+   "test": "imgsearch: upload analysis returns ranked styles (real local analysis)",
+   "ok": true,
+   "msg": "",
+   "ms": 3721
+  },
+  {
+   "test": "favorites + collections: add, export JSON, reject invalid import, accept valid",
+   "ok": true,
+   "msg": "",
+   "ms": 7366
+  },
+  {
+   "test": "persistence: corrupted storage is set aside, app still loads",
+   "ok": true,
+   "msg": "",
+   "ms": 1804
+  },
+  {
+   "test": "lab: presets, manual width validation, rotate, one demo mounted, inspector does not trigger action",
+   "ok": true,
+   "msg": "",
+   "ms": 6221
+  },
+  {
+   "test": "lab: reduced motion respected",
+   "ok": true,
+   "msg": "",
+   "ms": 2299
+  },
+  {
+   "test": "a11y: skip link, named buttons, labelled inputs, alt, focus visible",
+   "ok": true,
+   "msg": "",
+   "ms": 9935
+  },
+  {
+   "test": "demos @1280: all 40 have sections, metadata, no errors, no overflow",
+   "ok": true,
+   "msg": "",
+   "ms": 22050
+  },
+  {
+   "test": "demos: interactive elements change state on click (desktop)",
+   "ok": true,
+   "msg": "",
+   "ms": 44519
+  },
+  {
+   "test": "demos: kit rejects foreign postMessage; accepts valid config",
+   "ok": true,
+   "msg": "",
+   "ms": 1192
+  },
+  {
+   "test": "validate: node tools/validate.mjs passes",
+   "ok": true,
+   "msg": "",
+   "ms": 420
+  }
+ ]
+}

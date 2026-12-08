@@ -1,0 +1,21 @@
+export default {
+id:'dark-futuristic', name:['Dark Futuristic','Dark Futuristic'], al:'cyber hud,sci-fi ui,futuristic dark,hud,cyberpunk,tech noir',
+desc:[`Interfață de comandă: panouri unghiulare, telemetrie și semnale neon pe negru adânc. Se simte ca un centru de control.`,`A command-centre interface: angular panels, telemetry and neon signals on deep black. It feels like mission control.`],
+cats:'futuristic,technical', tags:[`HUD,colțuri tăiate,telemetrie,monospațiat,neon,scanare`,`HUD,clipped corners,telemetry,monospace,neon,scanning`],
+cx:4, mo:4, ix:5, th:'dark', mood:'neon', proj:'dashboard,game,saas,landing',
+pros:[`Se potrivește perfect cu date și tehnologie;Atmosferă puternică;Interacțiuni bogate`,`Perfect for data and tech;Strong atmosphere;Rich interactions`],
+cons:[`Poate fi obositor;Densitate mare pe mobil`,`Can be tiring;High density on mobile`],
+pal:['#04070A','#0B1318','#D6FFF5','#00F0B5','#FF3B6B','#7FA6A0'], x:['#00B4FF'],
+font:{d:'Chakra Petch',dw:600,b:'JetBrains Mono',bw:400,df:'sans',bf:'mono'},
+dna:{sc:[15,1.25],r:'0',bd:'1px solid rgba(0,240,181,.45)',sh:'0 0 24px rgba(0,240,181,.18)',tex:[`Linii de scanare 3% și grilă punctată; colțuri tăiate cu clip-path`,`3% scanlines and dotted grid; corners clipped with clip-path`],sp:6,grid:[`Panouri modulare pe 12 coloane, goluri de 12px, rame cu colțuri`,`Modular panels on 12 columns, 12px gutters, corner-bracketed frames`],dur:'180ms',ease:'steps(6, end)',comps:'HUD panel,Radar,Readout,Console input,Status LED',st:[`hover: cadrul se aprinde și apare un reticul; active: flash scurt de 80ms`,`hover: frame lights up and a reticle appears; active: 80ms flash`]},
+lay:'grid', shape:'sharp', dens:5, expr:7, orig:5, sim:'terminal-tui,synthwave-grid,data-dense-dashboard,neon-maximalism', cov:'16/10',
+bp:{comp:[`Un radar mare în centru încadrat de patru panouri de telemetrie și o consolă de comenzi jos; fiecare panou are colțuri-paranteze.`,`A large radar at the centre framed by four telemetry panels and a command console below; every panel has bracketed corners.`],
+type:[`Chakra Petch pentru titluri tehnice în majuscule, JetBrains Mono 13–15px pentru valori; cifre tabulare peste tot.`,`Chakra Petch in uppercase for technical headings, 13–15px JetBrains Mono for values; tabular figures everywhere.`],
+color:[`Negru adânc, verde-menta neon pentru starea normală, roșu-roz pentru alerte; text verde-alb luminos.`,`Deep black, neon mint for normal state, red-pink for alerts; luminous green-white text.`],
+img:[`Grafice vectoriale: radare, grile, hărți de căldură; nicio fotografie, doar scheme și semnale.`,`Vector graphics: radars, grids, heat maps; no photography, only diagrams and signals.`],
+nav:[`Bară de stare sus cu ceas și coduri; navigarea principală e un rail vertical de iconițe + etichete scurte; pe telefon devine tab-bar jos.`,`A status bar on top with clock and codes; primary navigation is a vertical icon rail with short labels; becomes a bottom tab bar on phones.`],
+mot:[`Mișcare în trepte (steps) și pulsații de 1.2s; scanarea radarului în 4s; fără ease fluid, pentru senzația de ecran tehnic.`,`Stepped motion and 1.2s pulses; radar sweep in 4s; no fluid easing, for a technical-screen feel.`],
+ix:[`Radar cu ținte care se pot selecta; consolă cu comenzi reale (scan, ping, lock); comutatoare de strat; cifre care se actualizează live.`,`A radar with selectable targets; a console with real commands (scan, ping, lock); layer toggles; live-updating readouts.`],
+avoid:[`Colțuri rotunjite, pastel, fotografii calde, glow excesiv pe text lung, animații continue pe text.`,`Rounded corners, pastels, warm photography, heavy glow on long text, continuous text animation.`]},
+resp:[`Desktop: radar + patru panouri. Tabletă: radar sus, panouri în grilă 2×2. Telefon: panouri colapsabile, radar la 100% lățime, tab-bar jos.`,`Desktop: radar plus four panels. Tablet: radar on top, 2×2 panel grid. Phone: collapsible panels, full-width radar, bottom tab bar.`]
+};

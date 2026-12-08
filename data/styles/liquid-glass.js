@@ -1,0 +1,21 @@
+export default {
+id:'liquid-glass', name:['Liquid Glass','Liquid Glass'], al:'glass,glassmorphism,frosted glass,translucent,sticla lichida,blur ui',
+desc:[`Panouri translucide, refracție și lumină care curge peste un fundal colorat. Interfața pare un obiect de sticlă care se mișcă.`,`Translucent panels, refraction and light flowing over a colourful ground. The interface feels like a moving glass object.`],
+cats:'soft,futuristic', tags:[`sticlă mată,refracție,blur,margini luminoase,fundal colorat,adâncime`,`frosted glass,refraction,backdrop blur,specular edges,colourful backdrop,depth`],
+cx:4, mo:3, ix:4, th:'dark', mood:'vivid', proj:'landing,saas,portfolio,shop',
+pros:[`Aspect premium;Fundalul contează;Bun pe mobil`,`Premium look;Backdrop does the work;Good on mobile`],
+cons:[`Contrast fragil pe fundaluri complexe;Cost de performanță la blur`,`Fragile contrast on busy backdrops;Blur costs performance`],
+pal:['#12142B','#262B55','#F7F8FF','#FF8A5B','#5BC8FF','#B6BBDD'], x:['#FF4FA3','#7B5CFF'],
+font:{d:'Sora',dw:600,b:'DM Sans',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[16,1.25],r:'28px',bd:'1px solid rgba(255,255,255,.28)',sh:'0 18px 50px rgba(5,8,30,.45), inset 0 1px 0 rgba(255,255,255,.35)',tex:[`Sticlă: fundal rgba(255,255,255,.10) + backdrop-filter blur(24px) saturate(160%)`,`Glass: rgba(255,255,255,.10) fill + backdrop-filter blur(24px) saturate(160%)`],sp:8,grid:[`Panouri plutitoare pe 2–3 straturi, fără grilă rigidă`,`Floating panels on 2–3 layers, no rigid grid`],dur:'360ms',ease:'cubic-bezier(.22,1,.36,1)',comps:'Glass card,Glass dock,Lens,Segmented control,Toast',st:[`hover: marginea luminoasă crește și panoul se ridică 4px; active: blur crește`,`hover: specular edge brightens and the panel lifts 4px; active: blur increases`]},
+lay:'layered', shape:'round', dens:2, expr:7, orig:6, sim:'spatial-ui,aurora-gradient,dark-futuristic,claymorphism', cov:'16/10',
+bp:{comp:[`Un panou mare de sticlă central peste trei sfere colorate; un dock plutitor jos și un panou-lentilă care poate fi tras deasupra fundalului.`,`One large central glass panel over three coloured orbs; a floating dock below and a lens panel that can be dragged across the backdrop.`],
+type:[`Sora semi-bold pentru titluri la 40–64px, DM Sans pentru corp; litere albe cu umbră fină pentru contrast pe sticlă.`,`Semi-bold Sora for 40–64px headings, DM Sans for body; white type with a faint shadow for contrast over glass.`],
+color:[`Fundal indigo profund cu sfere portocalii, roz și cyan; sticla e albă la 10–18% opacitate, cu margine albă la 28%.`,`Deep indigo ground with orange, pink and cyan orbs; glass is white at 10–18% opacity with a 28% white edge.`],
+img:[`Sfere și forme moi generate din gradient, fără fotografii detaliate care ar crea zgomot sub blur.`,`Gradient-made orbs and soft shapes; no detailed photography that would add noise under blur.`],
+nav:[`Dock de sticlă plutitor jos, cu pictograme care se mărește la hover; pe telefon rămâne jos, la 56px înălțime.`,`A floating glass dock at the bottom with icons that magnify on hover; stays bottom-anchored at 56px on phones.`],
+mot:[`Mișcare lentă, fluidă (360ms), sferele plutesc pe 20–30s; sticla reacționează la poziția cursorului.`,`Slow, fluid motion (360ms), orbs drifting over 20–30s; glass responds to pointer position.`],
+ix:[`Lentilă de sticlă trasă peste fundal; slider de refracție/blur; dock cu magnificare; panou care se întoarce la atingere.`,`A glass lens dragged over the backdrop; refraction/blur slider; dock magnification; panels that flip on tap.`],
+avoid:[`Sticlă pe fundal alb, text sub 14px peste sticlă, mai mult de trei straturi de blur, borduri solide.`,`Glass on white, text under 14px over glass, more than three blur layers, solid borders.`]},
+resp:[`Desktop: panou central + lentilă. Tabletă: panouri stivuite cu suprapunere. Telefon: o singură coloană, blur redus la 14px pentru performanță, dock jos.`,`Desktop: central panel plus lens. Tablet: stacked overlapping panels. Phone: single column, blur lowered to 14px for performance, bottom dock.`]
+};

@@ -1,0 +1,21 @@
+export default {
+id:'anti-design-chaos', name:['Anti-Design Haotic','Anti-Design Chaos'], al:'anti design,chaos,raw web,deconstructed,overlapping,experimental,punk web,haos',
+desc:[`Reguli încălcate cu intenție: suprapuneri, rotiri, clash de culori și ierarhii răsturnate. Haos controlat, nu accident.`,`Rules broken on purpose: overlaps, rotations, colour clashes and inverted hierarchies. Controlled chaos, not an accident.`],
+cats:'bold,playful,craft', tags:[`suprapuneri,rotiri,clash cromatic,tipografie brută,ierarhie inversată`,`overlaps,rotations,colour clash,raw type,inverted hierarchy`],
+cx:3, mo:3, ix:3, th:'light', mood:'vivid', proj:'portfolio,blog,landing',
+pros:[`Diferențiere maximă;Atrage atenția presei și a creativilor;Rapid de schițat`,`Maximum differentiation;Attracts press and creatives;Fast to sketch`],
+cons:[`Riscant pentru utilizabilitate;Dificil de menținut`,`Risky for usability;Hard to maintain`],
+pal:['#F0F0F0','#FFFFFF','#000000','#0000FF','#FF00FF','#555555'], x:['#FFFF00','#00FF66'],
+font:{d:'Anton',dw:400,b:'Courier Prime',bw:400,df:'sans',bf:'mono'},
+dna:{sc:[18,1.618],r:'0',bd:'2px solid #000000',sh:'none',tex:[`Fără regulă: suprapuneri cu mix-blend-mode, texte tăiate, linii groase negre`,`No rule: overlaps with mix-blend-mode, cropped text, thick black lines`],sp:4,grid:[`Grilă ruptă intenționat; ordinea din DOM rămâne logică pentru tastatură și cititoare de ecran`,`Deliberately broken grid; DOM order stays logical for keyboard and screen readers`],dur:'100ms',ease:'steps(2, end)',comps:'Overlap block,Rotated label,Raw button,Cropped heading,Chaos slider',st:[`hover: schimbare bruscă de culoare și de rotație; focus: contur negru gros, mereu vizibil`,`hover: abrupt colour and rotation change; focus: thick black outline, always visible`]},
+lay:'chaos', shape:'sharp', dens:3, expr:10, orig:10, sim:'neo-brutalism,memphis-pop,neon-maximalism,paper-collage', cov:'1/1',
+bp:{comp:[`Titlul tăiat de marginea ecranului, un bloc rotit −7° peste el, un buton gigant într-un colț și text în diagonală; ordinea din DOM rămâne liniară.`,`A title cropped by the screen edge, a block rotated −7° over it, a giant button in a corner and diagonal text; DOM order stays linear.`],
+type:[`Anton la 80–220px, Courier Prime 18px; dimensiuni extreme alăturate, text tăiat intenționat doar la titluri.`,`Anton at 80–220px, Courier Prime 18px; extreme sizes side by side, deliberate cropping on headings only.`],
+color:[`Gri deschis, negru pur, albastru de link și magenta, cu pete de galben; contrastul rămâne mare.`,`Light grey, pure black, link blue and magenta with yellow flecks; contrast stays high.`],
+img:[`Fotografii brute, capturi de ecran, scanări; suprapuse cu mix-blend-mode; fără retușuri.`,`Raw photographs, screenshots, scans; overlaid with mix-blend-mode; no retouching.`],
+nav:[`Navigare brută în text subliniat, plasată neașteptat dar mereu găsibilă; pe telefon, o listă simplă de linkuri.`,`Raw underlined-text navigation, placed unexpectedly but always findable; a plain list of links on phones.`],
+mot:[`Schimbări în trepte, 100ms, fără easing; elementele se mută bruscă la hover.`,`Stepped changes at 100ms, no easing; elements jump abruptly on hover.`],
+ix:[`Slider „nivel de haos” care amestecă rotirile și suprapunerile; elemente trase; buton de „ordine” care aduce layoutul la normal.`,`A “chaos level” slider that mixes rotations and overlaps; draggable elements; an “order” button that restores a normal layout.`],
+avoid:[`Ascunderea conținutului esențial, ordinea de tab imprevizibilă, text lung rotit, lipsa unui buton de revenire la ordine.`,`Hiding essential content, unpredictable tab order, long rotated text, no button to restore order.`]},
+resp:[`Desktop: suprapuneri complete. Tabletă: rotiri la jumătate. Telefon: layout aproape liniar cu un singur element rotit pe ecran.`,`Desktop: full overlaps. Tablet: half the rotations. Phone: near-linear layout with a single rotated element per screen.`]
+};

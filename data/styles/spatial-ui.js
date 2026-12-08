@@ -1,0 +1,21 @@
+export default {
+id:'spatial-ui', name:['Spatial UI','Spatial UI'], al:'visionos,spatial computing,depth ui,layered windows,floating windows,ar ui',
+desc:[`Ferestre translucide pe planuri de adâncime diferite, cu umbre și paralaxă. Spațiul devine logica de navigare.`,`Translucent windows on different depth planes, with shadows and parallax. Space becomes the navigation logic.`],
+cats:'futuristic,immersive,soft', tags:[`planuri de adâncime,ferestre plutitoare,paralaxă,ornament,hover luminos`,`depth planes,floating windows,parallax,ornaments,glow hover`],
+cx:4, mo:3, ix:4, th:'light', mood:'pastel', proj:'saas,landing,dashboard,portfolio',
+pros:[`Ierarhie naturală prin adâncime;Foarte intuitiv;Aspect actual`,`Natural hierarchy through depth;Very intuitive;Contemporary look`],
+cons:[`Cere atenție la performanță;Poate fi confuz fără umbre clare`,`Needs performance care;Can confuse without clear shadows`],
+pal:['#B7B9EE','#F5F7FA','#12151C','#0A6FE0','#30B455','#3F4660'], x:['#FF9F0A'],
+font:{d:'Lexend',dw:500,b:'Inter',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[16,1.25],r:'32px',bd:'1px solid rgba(255,255,255,.7)',sh:'0 30px 60px rgba(30,40,70,.22), 0 2px 6px rgba(30,40,70,.12)',tex:[`Material translucid alb 70% cu blur; lumină de margine sus`,`70% white translucent material with blur; top edge light`],sp:8,grid:[`Trei planuri (z: 0, 60, 120px); ferestre de 360–560px, ornament lateral`,`Three planes (z: 0, 60, 120px); 360–560px windows, side ornaments`],dur:'420ms',ease:'cubic-bezier(.2,.8,.2,1)',comps:'Window,Ornament,Tab rail,Depth stack,Pointer glow',st:[`hover: fereastra se ridică în z și apare strălucire sub cursor; active: se micșorează 2%`,`hover: window rises in z and a glow follows the pointer; active: scales 2%`]},
+lay:'layered', shape:'round', dens:2, expr:6, orig:6, sim:'liquid-glass,immersive-3d,bento-grid', cov:'16/10',
+bp:{comp:[`Trei ferestre suprapuse pe planuri diferite într-o scenă luminoasă; cea activă e în față, cele din spate se estompează și se deplasează la mișcarea cursorului.`,`Three overlapping windows on separate planes in a bright scene; the active one is in front, the back ones dim and shift with pointer movement.`],
+type:[`Lexend 500 pentru titluri la 28–44px, Inter 15–16px pentru corp; text închis pe material alb translucid.`,`Lexend 500 for 28–44px headings, Inter 15–16px body; dark text on white translucent material.`],
+color:[`Fundal de apus în degrade albastru–liliac–roz, ferestre din sticlă albă, albastru sistem și verde pentru acțiuni; umbre reci.`,`Dusk scene in a blue–lilac–pink gradient, frosted white windows, system blue and green for actions; cool shadows.`],
+img:[`Scene de gradient ca „mediu”, pictograme rotunde pe ferestre; fără fotografii pline pe tot ecranul.`,`Gradient scenes as the “environment”, rounded icons on windows; no full-bleed photography.`],
+nav:[`Un rail vertical de taburi lipit pe marginea ferestrei active (ornament); pe telefon, taburile trec jos sub fereastră.`,`A vertical tab rail attached to the active window edge (ornament); tabs drop below the window on phones.`],
+mot:[`Mișcare pe z și opacitate, 420ms, fără bounce; paralaxă de 6–10px la cursor.`,`Motion on z and opacity, 420ms, no bounce; 6–10px pointer parallax.`],
+ix:[`Ferestrele pot fi aduse în față/trimise în spate; cursorul creează strălucire; ornamentul lateral schimbă conținutul.`,`Windows can be brought forward or sent back; the pointer casts a glow; the side ornament switches content.`],
+avoid:[`Umbre identice pe toate planurile, rotații 3D agresive, text pe fundal translucid fără contrast, ferestre fără margini.`,`Identical shadows on every plane, aggressive 3D rotation, text on translucent ground without contrast, borderless windows.`]},
+resp:[`Desktop: trei planuri. Tabletă: două planuri. Telefon: ferestrele devin carduri stivuite cu adâncime simulată prin scalare și umbră.`,`Desktop: three planes. Tablet: two planes. Phone: windows become stacked cards with depth simulated by scale and shadow.`]
+};

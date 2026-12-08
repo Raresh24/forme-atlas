@@ -1,0 +1,21 @@
+export default {
+id:'synthwave-grid', name:['Synthwave Grid','Synthwave Grid'], al:'synthwave,outrun,vaporwave,retrowave,80s neon,sunset grid',
+desc:[`Apus de soare în perspectivă, grilă neon și violet de noapte. Estetica anilor '80 reimaginată pentru web.`,`A perspective sunset, a neon grid and night purple. The 1980s aesthetic reimagined for the web.`],
+cats:'retro,futuristic', tags:[`grilă în perspectivă,soare,neon roz-cyan,violet,cromuri,mișcare înainte`,`perspective grid,sun,pink-cyan neon,purple,chrome type,forward motion`],
+cx:3, mo:4, ix:3, th:'dark', mood:'neon', proj:'landing,portfolio,game',
+pros:[`Atmosferă foarte clară;Ușor de animat în CSS;Memorabil`,`Very clear atmosphere;Easy to animate in CSS;Memorable`],
+cons:[`Clișeu dacă e folosit fără idee;Text pe neon cere atenție`,`Cliché without a concept;Text on neon needs care`],
+pal:['#1A0B3B','#2A1459','#F6EEFF','#FF2E97','#00E5FF','#B9A3E8'], x:['#FFD166'],
+font:{d:'Orbitron',dw:700,b:'Exo 2',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[16,1.333],r:'4px',bd:'2px solid #FF2E97',sh:'0 0 18px rgba(255,46,151,.6)',tex:[`Grilă în perspectivă, linii de scanare, sol reflectorizant`,`Perspective grid, scanlines, reflective ground`],sp:8,grid:[`Scenă centrală cu orizont la 55%; conținut într-un panou central`,`Centred scene with the horizon at 55%; content in a central panel`],dur:'300ms',ease:'cubic-bezier(.4,0,.2,1)',comps:'Sun,Perspective grid,Neon title,Glow button,Speed slider',st:[`hover: contur neon crește; active: flash roz de 100ms; focus: contur cyan`,`hover: neon outline grows; active: 100ms pink flash; focus: cyan outline`]},
+lay:'centered', shape:'sharp', dens:3, expr:9, orig:6, sim:'neon-maximalism,dark-futuristic,y2k-chrome', cov:'16/10',
+bp:{comp:[`Un soare dungat în spatele unui orizont, grila fugind spre privitor, titlu cromat și un panou de conținut plutind deasupra.`,`A striped sun behind a horizon, the grid running toward the viewer, a chrome headline and a content panel floating above.`],
+type:[`Orbitron 700 cu litere spațiate pentru titluri, Exo 2 17px pentru text; titlul principal cu gradient roz–galben.`,`Spaced Orbitron 700 for headings, Exo 2 17px for text; the main title in a pink-to-yellow gradient.`],
+color:[`Violet de noapte, roz neon, cyan, galben-auriu pentru soare; textul rămâne alb-lavandă.`,`Night purple, neon pink, cyan, golden yellow for the sun; text stays lavender-white.`],
+img:[`Scene vectoriale: soare, munți-linie, palmieri siluetă; fără fotografii realiste.`,`Vector scenes: sun, line mountains, palm silhouettes; no realistic photography.`],
+nav:[`Linkuri cu glow într-o bară translucidă sus; pe telefon, meniu complet-ecran cu soarele în fundal.`,`Glowing links in a translucent top bar; a full-screen menu with the sun behind on phones.`],
+mot:[`Grila se mișcă spre privitor continuu (viteză reglabilă); soarele pulsează; fără mișcări bruște.`,`The grid moves toward the viewer continuously (adjustable speed); the sun pulses; no abrupt moves.`],
+ix:[`Slider de viteză a grilei; comutator zi/noapte-apus; titlu care pâlpâie la hover; panou de pistă audio simulat.`,`A grid speed slider; a dusk/night toggle; a title that flickers on hover; a mock audio-track panel.`],
+avoid:[`Fundal alb, culori calde pastel, text lung pe neon, mai mult de două culori de neon pe element.`,`White ground, warm pastels, long text on neon, more than two neon colours per element.`]},
+resp:[`Desktop: scenă completă. Tabletă: scenă mai înaltă. Telefon: soare mic, grilă cu mai puține linii, panou pe toată lățimea.`,`Desktop: full scene. Tablet: taller scene. Phone: smaller sun, fewer grid lines, full-width panel.`]
+};

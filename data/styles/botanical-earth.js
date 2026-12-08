@@ -1,0 +1,21 @@
+export default {
+id:'botanical-earth', name:['Botanic & Teracotă','Botanical Earth'], al:'botanical,earthy,natural,terracotta,olive,herbarium,plant,eco,organic brand',
+desc:[`Pământuri calde, ilustrații de plante și texturi naturale. Aspectul unui herbar frumos aranjat.`,`Warm earth tones, plant illustrations and natural textures. The look of a beautifully arranged herbarium.`],
+cats:'organic,editorial,craft', tags:[`terracotă,măsliniu,ilustrații botanice,hârtie naturală,serif cald,etichete herbar`,`terracotta,olive,botanical illustration,natural paper,warm serif,herbarium labels`],
+cx:2, mo:2, ix:3, th:'light', mood:'earth', proj:'shop,blog,landing,education,portfolio',
+pros:[`Încredere și căldură;Potrivit pentru sustenabilitate;Ușor de citit`,`Trust and warmth;Fits sustainability;Easy to read`],
+cons:[`Poate părea previzibil;Cere ilustrații de calitate`,`Can feel predictable;Needs quality illustration`],
+pal:['#DDE5CF','#F4F5E8','#26291C','#3F5E2C','#B5532E','#59614A'],
+font:{d:'Young Serif',dw:400,b:'Work Sans',bw:400,df:'serif',bf:'sans'},
+dna:{sc:[17,1.25],r:'14px',bd:'1px solid rgba(43,42,30,.2)',sh:'0 6px 18px rgba(79,111,58,.15)',tex:[`Hârtie cu fibre, margini ușor neregulate; ilustrații botanice cu linie fină`,`Fibrous paper, slightly irregular edges; fine-line botanical illustration`],sp:8,grid:[`8 coloane cu carduri de produs/specimen; etichete tip herbar`,`8 columns with product/specimen cards; herbarium-style labels`],dur:'320ms',ease:'cubic-bezier(.3,.7,.2,1)',comps:'Specimen card,Leaf divider,Label tag,Care chip,Growth slider',st:[`hover: frunzele se mișcă ușor; active: culoare mai profundă; focus: contur măsliniu`,`hover: leaves sway; active: deeper colour; focus: olive outline`]},
+lay:'asym', shape:'organic', dens:3, expr:6, orig:5, sim:'organic-fluid,wabi-sabi-minimal,editorial-magazine', cov:'3/4',
+bp:{comp:[`Titlu serif lângă o ilustrație mare de plantă, un rând de carduri-specimen cu etichete și un ghid de îngrijire cu filtre.`,`A serif title beside a large plant illustration, a row of specimen cards with labels and a care guide with filters.`],
+type:[`Young Serif la 40–72px, Work Sans 17px; etichete mici în majuscule spațiate, ca pe un herbar.`,`Young Serif at 40–72px, Work Sans 17px; small spaced capitals for herbarium-style labels.`],
+color:[`Fundal verde-salvie pal, verde-măslin, teracotă și maro-pământ; fără verzi neon.`,`Pale sage-green ground, olive green, terracotta and earth brown; no neon greens.`],
+img:[`Ilustrații botanice cu linie fină (SVG), fotografii cu lumină naturală, texturi de hârtie și sol.`,`Fine-line botanical illustrations (SVG), natural-light photographs, paper and soil textures.`],
+nav:[`Bară caldă cu linkuri serif și un coș mic; secțiunile se anunță prin frunze-separator; pe telefon, meniu în foaie.`,`A warm bar with serif links and a small basket; sections announced by leaf dividers; a sheet menu on phones.`],
+mot:[`Frunze care se legănă lent (4–6s), reveal de 320ms; fără mișcări bruște.`,`Leaves swaying slowly (4–6s), 320ms reveals; no abrupt movement.`],
+ix:[`Ghid de îngrijire: alegi lumina și apa și apar plantele potrivite; slider de creștere a plantei; carduri-specimen care se întorc.`,`A care guide: pick light and water and matching plants appear; a plant growth slider; specimen cards that flip.`],
+avoid:[`Verzi neon, gradiente tehnologice, ilustrații stock repetitive, fonturi geometrice, culori reci.`,`Neon greens, techy gradients, repetitive stock illustration, geometric fonts, cold colours.`]},
+resp:[`Desktop: ilustrație + text pe 8 coloane. Tabletă: ilustrația sub titlu. Telefon: carduri-specimen într-o coloană, filtre în foaie.`,`Desktop: illustration plus text on 8 columns. Tablet: illustration under the title. Phone: one-column specimen cards, filters in a sheet.`]
+};

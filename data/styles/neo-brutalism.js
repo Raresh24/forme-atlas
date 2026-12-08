@@ -1,0 +1,21 @@
+export default {
+id:'neo-brutalism', name:['Neo-Brutalism','Neo-Brutalism'], al:'neobrutalism,brutalism,brutalist,hard shadow,sticker ui,raw ui',
+desc:[`Borduri groase, umbre dure fără blur și culori plate, aproape încăpățânate. Interfața pare un set de autocolante lipite pe hârtie.`,`Thick borders, hard blur-free shadows and flat, almost stubborn colour. The interface feels like stickers pasted onto paper.`],
+cats:'bold,playful', tags:[`borduri groase,umbre offset,culori plate,tipografie grea,asimetrie,autocolante`,`thick borders,offset shadows,flat colour,heavy type,asymmetry,stickers`],
+cx:2, mo:2, ix:3, th:'light', mood:'vivid', proj:'portfolio,landing,shop,education,blog',
+pros:[`Memorabil instant;Rapid de implementat;Contrast excelent`,`Instantly memorable;Fast to implement;Excellent contrast`],
+cons:[`Obositor pe pagini lungi;Greu de făcut „elegant”`,`Tiring on long pages;Hard to make feel upscale`],
+pal:['#FFF4E0','#FFFFFF','#111111','#FF5C39','#3D5AFE','#6B6455'], x:['#FFD43B'],
+font:{d:'Space Grotesk',dw:700,b:'Space Mono',bw:400,df:'sans',bf:'mono'},
+dna:{sc:[17,1.333],r:'0',bd:'3px solid #111111',sh:'6px 6px 0 #111111',tex:[`Fără texturi; hârtie plată, eventual puncte discrete`,`No textures; flat paper, optional faint dot grid`],sp:8,grid:[`12 coloane, goluri de 24px, blocuri care ies conștient din grilă`,`12 columns, 24px gutters, blocks deliberately breaking the grid`],dur:'140ms',ease:'cubic-bezier(.3,1.4,.5,1)',comps:'Sticker button,Offset card,Tab bar,Accordion,Marquee',st:[`hover: umbra se scurtează și elementul se mută cu 2px; active: elementul se lipește de pagină (umbră 0)`,`hover: shadow shortens and element shifts 2px; active: element presses flat (shadow 0)`]},
+lay:'split', shape:'sharp', dens:3, expr:9, orig:7, sim:'memphis-pop,anti-design-chaos,swiss-grid,dopamine-playful', cov:'4/3',
+bp:{comp:[`Primul ecran e o bandă asimetrică: titlu uriaș în stânga, autocolant rotit 4° în dreapta, marquee tăiat de marginea de jos.`,`First screen is an asymmetric band: oversized headline left, a sticker rotated 4° right, a marquee clipped at the bottom edge.`],
+type:[`Grotesque grea (700) pentru titluri la 56–96px, monospațiat pentru etichete și corp; majuscule scurte pentru butoane.`,`Heavy grotesque (700) for 56–96px headings, monospace for labels and body; short uppercase for buttons.`],
+color:[`Fundal crem, text negru pur, un accent portocaliu-roșu și unul albastru electric; fiecare card are o singură culoare plină.`,`Cream ground, pure black text, one orange-red and one electric-blue accent; every card carries exactly one flat fill.`],
+img:[`Ilustrații plate, decupaje cu contur negru, capturi de ecran în cadre cu bordură; fără fotografii moi sau gradient.`,`Flat illustrations, black-outlined cut-outs, screenshots in bordered frames; no soft photography or gradients.`],
+nav:[`Bară sus cu borduri groase, linkuri-pastilă cu umbră offset; pe telefon, meniu complet-ecran cu butoane uriașe.`,`Top bar with thick borders and pill links with offset shadow; on phones a full-screen menu with oversized buttons.`],
+mot:[`Mișcări scurte și elastice (140ms, overshoot mic); marquee continuu cu pauză la hover.`,`Short springy moves (140ms, slight overshoot); continuous marquee that pauses on hover.`],
+ix:[`Butoane-autocolant care se „apasă”; comutator de preț cu bloc glisant; acordeon cu bordură care se îngroașă.`,`Sticker buttons that press flat; a price toggle with a sliding block; accordions whose border thickens when open.`],
+avoid:[`Gradiente, blur, umbre moi, colțuri rotunjite mari, culori pastel, iconițe subțiri.`,`Gradients, blur, soft shadows, large radii, pastel colours, hairline icons.`]},
+resp:[`Desktop: două coloane asimetrice. Tabletă: titlul trece deasupra, autocolantul rămâne suprapus. Telefon: o coloană, umbre reduse la 4px, marquee pe un rând.`,`Desktop: two asymmetric columns. Tablet: headline moves above, sticker stays overlapping. Phone: one column, shadows reduced to 4px, single-row marquee.`]
+};

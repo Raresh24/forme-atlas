@@ -1,0 +1,21 @@
+export default {
+id:'noir-cinematic', name:['Noir Cinematic','Noir Cinematic'], al:'film noir,cinematic,letterbox,movie ui,subtitles,dramatic dark,cinema,film',
+desc:[`Ecran lat cu benzi negre, lumină dramatică și subtitrări. Fiecare secțiune e o scenă cu timp propriu.`,`A widescreen with black bars, dramatic light and subtitles. Every section is a scene with its own timing.`],
+cats:'narrative,luxury,immersive', tags:[`letterbox,contrast dramatic,subtitrări,scene,bandă de film,roșu semnal`,`letterbox,dramatic contrast,subtitles,scenes,film strip,signal red`],
+cx:3, mo:4, ix:3, th:'dark', mood:'dark', proj:'portfolio,landing,blog,shop',
+pros:[`Dramatism și încredere;Excelent pentru regizori și fotografi;Ritm clar`,`Drama and confidence;Great for directors and photographers;Clear pacing`],
+cons:[`Necesită imagini foarte bune;Contrast scăzut în zone întunecate`,`Needs superb imagery;Low contrast in dark areas`],
+pal:['#0A0A0B','#141416','#ECE7DD','#C1121F','#8D99AE','#A09A8E'],
+font:{d:'Bebas Neue',dw:400,b:'Courier Prime',bw:400,df:'sans',bf:'mono'},
+dna:{sc:[17,1.414],r:'0',bd:'1px solid rgba(236,231,221,.14)',sh:'0 0 120px rgba(0,0,0,.8) inset',tex:[`Vignetă, grăunte de film 6%, benzi negre 12vh sus și jos`,`Vignette, 6% film grain, 12vh black bars top and bottom`],sp:8,grid:[`Cadre 21:9 centrate; titluri în terțimea inferioară (regula treimilor)`,`Centred 21:9 frames; titles on the lower third (rule of thirds)`],dur:'700ms',ease:'cubic-bezier(.4,0,.2,1)',comps:'Letterbox frame,Subtitle line,Scene index,Film strip,Timecode',st:[`hover: cadrul se luminează; active: tăietură rapidă de 120ms; focus: contur roșu`,`hover: frame brightens; active: 120ms quick cut; focus: red outline`]},
+lay:'split', shape:'sharp', dens:2, expr:7, orig:6, sim:'scrollytelling,spotlight-cursor,art-deco-luxe', cov:'16/10',
+bp:{comp:[`Un cadru 21:9 cu titlul în treimea inferioară ca subtitrare, un timecode în colț și o bandă de film cu scene dedesubt.`,`A 21:9 frame with the title in the lower third like a subtitle, a timecode in the corner and a film strip of scenes beneath.`],
+type:[`Bebas Neue la 56–140px cu spațiere largă, Courier Prime 18px pentru subtitrări și text.`,`Bebas Neue at 56–140px with wide tracking, Courier Prime 18px for subtitles and text.`],
+color:[`Negru, alb-os, roșu semnal pentru accente rare și gri-oțel pentru text secundar.`,`Black, bone white, signal red for rare accents and steel grey for secondary text.`],
+img:[`Fotografii dramatice alb-negru cu un singur punct de lumină; benzi de film ca navigare.`,`Dramatic black-and-white photographs with a single light source; film strips as navigation.`],
+nav:[`Bandă de film cu scene numerotate; săgeți ca „timeline”; pe telefon, scene pe verticală și un timecode lipit sus.`,`A film strip of numbered scenes; arrows as a timeline; vertical scenes with a pinned timecode on phones.`],
+mot:[`Tranziții lente (700ms), fade-uri prin negru, tăieturi rapide la schimbarea scenei; subtitrări care apar rând cu rând.`,`Slow 700ms transitions, fades through black, quick cuts on scene change; subtitles appearing line by line.`],
+ix:[`Cursor de timeline care schimbă scena; subtitrări activabile; bandă de film cu miniaturi; mod „cinema” cu bare mai late.`,`A timeline scrubber that changes scene; toggleable subtitles; a thumbnail film strip; a “cinema” mode with wider bars.`],
+avoid:[`Culori vii, colțuri rotunjite, carduri cu umbre, text mic gri pe negru, mai mult de un punct roșu pe ecran.`,`Vivid colour, rounded corners, shadowed cards, small grey text on black, more than one red accent per screen.`]},
+resp:[`Desktop: cadru 21:9 + bandă. Tabletă: cadru 16:9. Telefon: cadru 4:5 cu benzi mai subțiri, scene derulabile pe orizontală.`,`Desktop: 21:9 frame plus strip. Tablet: 16:9 frame. Phone: 4:5 frame with thinner bars, horizontally scrolling scenes.`]
+};

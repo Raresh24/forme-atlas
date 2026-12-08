@@ -1,0 +1,21 @@
+export default {
+id:'risograph-duotone', name:['Risograph Duotone','Risograph Duotone'], al:'riso,risograph,duotone,overprint,print zine,misregistration,zine',
+desc:[`Două cerneluri care se suprapun pe hârtie, cu decalaje de tipar și grăunte. Aspectul unui zine tipărit cu mâna.`,`Two inks overprinting on paper with misregistration and grain. The look of a hand-printed zine.`],
+cats:'craft,bold,editorial', tags:[`duotone,suprapunere multiply,decalaj de tipar,grăunte,hârtie`,`duotone,multiply overprint,misregistration,grain,paper`],
+cx:2, mo:2, ix:3, th:'light', mood:'vivid', proj:'portfolio,blog,education,shop,landing',
+pros:[`Identitate puternică cu doar două culori;Ieftin ca imagini;Cald și imperfect`,`Strong identity with two colours;Cheap on assets;Warm and imperfect`],
+cons:[`Paletă restrânsă;Poate reduce lizibilitatea dacă decalajul e mare`,`Narrow palette;Heavy misregistration can hurt legibility`],
+pal:['#F4EEE2','#FBF7EE','#1F2A7A','#FF48B0','#0078BF','#5B5F8F'],
+font:{d:'Archivo Black',dw:400,b:'Courier Prime',bw:400,df:'sans',bf:'mono'},
+dna:{sc:[17,1.414],r:'0',bd:'2px solid #1F2A7A',sh:'3px 3px 0 #FF48B0',tex:[`mix-blend-mode: multiply pe cerneluri, grăunte SVG (feTurbulence) pe hârtie, decalaj de 2–3px între straturi`,`mix-blend-mode: multiply on inks, SVG grain (feTurbulence) on paper, 2–3px offset between layers`],sp:8,grid:[`Afiș pe 6 coloane cu blocuri de culoare care se suprapun`,`Poster on six columns with overlapping colour blocks`],dur:'260ms',ease:'cubic-bezier(.3,.7,.2,1)',comps:'Ink block,Overprint photo,Stamp,Label tag,Registration marks',st:[`hover: straturile se suprapun mai exact (decalaj → 0); active: culoarea se inversează în cealaltă cerneală`,`hover: layers align more precisely (offset → 0); active: colour swaps to the other ink`]},
+lay:'editorial', shape:'sharp', dens:3, expr:8, orig:8, sim:'comic-halftone,paper-collage,neo-brutalism,grainy-gradient', cov:'3/4',
+bp:{comp:[`Un afiș cu două blocuri de culoare suprapuse, o fotografie duotone, titlu uriaș și semne de registru în colțuri.`,`A poster with two overlapping colour blocks, a duotone photograph, a huge title and registration marks in the corners.`],
+type:[`Archivo Black pentru titluri la 56–120px, Courier Prime 16px pentru text; titluri uneori suprapuse în ambele cerneluri.`,`Archivo Black for 56–120px titles, Courier Prime 16px for text; titles sometimes overprinted in both inks.`],
+color:[`Hârtie crem, albastru-cerneală și roz fluorescent; suprapunerea lor creează o a treia nuanță violet.`,`Cream paper, ink blue and fluorescent pink; where they overlap a third violet appears.`],
+img:[`Fotografii convertite în duotone cu tramă și grăunte; ilustrații în două cerneluri.`,`Photographs converted to duotone with halftone and grain; two-ink illustrations.`],
+nav:[`Etichete de hârtie rotunde sau dreptunghiulare ca linkuri; pe telefon, listă de etichete într-o coloană.`,`Round or rectangular paper labels as links; a one-column list of labels on phones.`],
+mot:[`Straturi care alunecă 260ms până la înregistrare; fără animații continue.`,`Layers sliding for 260ms into registration; no continuous animation.`],
+ix:[`Selector de perechi de cerneluri (albastru/roz, verde/portocaliu); slider de decalaj; fotografie care se retipărește la hover.`,`An ink-pair picker (blue/pink, green/orange); a misregistration slider; a photo that “reprints” on hover.`],
+avoid:[`Mai mult de două cerneluri, gradiente netede, umbre blur, fotografii color, text lung la decalaj mare.`,`More than two inks, smooth gradients, blur shadows, colour photography, long text under heavy misregistration.`]},
+resp:[`Desktop: afiș pe două jumătăți. Tabletă: blocuri stivuite. Telefon: o coloană, decalajul scade la 1px pentru lizibilitate.`,`Desktop: poster in two halves. Tablet: stacked blocks. Phone: one column, offset reduced to 1px for legibility.`]
+};

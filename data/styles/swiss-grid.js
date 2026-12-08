@@ -1,0 +1,21 @@
+export default {
+id:'swiss-grid', name:['Swiss Grid','Swiss Grid'], al:'swiss,international typographic style,grid,helvetica style,tipografie elvețiană',
+desc:[`Grilă vizibilă, ierarhie strictă și o singură culoare de accent. Ordinea devine principalul element decorativ.`,`A visible grid, strict hierarchy and a single accent colour. Order itself becomes the main decoration.`],
+cats:'minimal,editorial', tags:[`grilă vizibilă,cifre mari,aliniere stânga,un singur accent,spațiu alb activ`,`visible grid,big numerals,flush-left,one accent,active whitespace`],
+cx:2, mo:1, ix:2, th:'both', mood:'mono', proj:'portfolio,blog,landing,education,saas',
+pros:[`Foarte lizibil;Se scalează curat;Atemporal`,`Very legible;Scales cleanly;Timeless`],
+cons:[`Poate părea rece;Cere disciplină la conținut`,`Can feel cold;Demands content discipline`],
+pal:['#F4F4F0','#FFFFFF','#0A0A0A','#E4002B','#0A0A0A','#5A5A55'], palDark:['#0B0B0B','#151515','#F4F4F0','#FF3B52','#F4F4F0','#A5A5A0'],
+font:{d:'Archivo',dw:800,b:'Inter',bw:400,df:'sans',bf:'sans'},
+dna:{sc:[16,1.5],r:'0',bd:'1px solid #0A0A0A',sh:'none',tex:[`Fără texturi; linii fine de 1px care arată grila`,`No textures; 1px rules that expose the grid`],sp:8,grid:[`12 coloane vizibile, goluri 16px, linie de bază de 8px`,`12 visible columns, 16px gutters, 8px baseline`],dur:'200ms',ease:'cubic-bezier(.2,0,0,1)',comps:'Index list,Ruled table,Numeral heading,Underline link,Grid toggle',st:[`hover: linia de sub rând devine accent; focus: contur de 2px; activ: numărul se colorează`,`hover: the row rule turns accent; focus: 2px outline; active: numeral takes the accent`]},
+lay:'grid', shape:'sharp', dens:4, expr:4, orig:4, sim:'editorial-magazine,data-dense-dashboard', cov:'3/4',
+bp:{comp:[`Șase coloane de conținut peste o grilă de 12 vizibilă; titlurile ocupă 8 coloane, textul 4, aliniate la stânga pe aceeași linie de bază.`,`Content on six columns over a visible 12-column grid; headings span 8, text spans 4, all flush-left on one baseline.`],
+type:[`Grotesque în trei trepte (96/24/16px), cifre uriașe pentru indexare, fără italic; spațiere negativă la titluri.`,`Grotesque in three steps (96/24/16px), huge numerals for indexing, no italics; negative tracking on headings.`],
+color:[`Alb-cald, negru, un roșu semnal folosit de maximum 3 ori pe ecran.`,`Warm white, black, one signal red used at most three times per screen.`],
+img:[`Fotografii alb-negru sau duotone, mereu aliniate la grilă, fără colțuri rotunjite și fără umbre.`,`Black-and-white or duotone photography, always snapped to the grid, no rounding, no shadows.`],
+nav:[`Index numerotat fix în stânga; pe telefon devine o listă numerotată sus, cu rânduri de 56px.`,`Fixed numbered index on the left; on phones a numbered list on top with 56px rows.`],
+mot:[`Aproape static: tranziții de 200ms pe culoare și poziție, fără parallax.`,`Almost static: 200ms transitions on colour and position, no parallax.`],
+ix:[`Buton care arată/ascunde grila; sortare a listei pe coloane; rând care se extinde cu o linie accent.`,`A button that shows/hides the grid; column sorting for the list; rows that expand with an accent rule.`],
+avoid:[`Umbre, rotunjiri, iconițe decorative, mai mult de un accent, text centrat pe paragrafe lungi.`,`Shadows, rounding, decorative icons, more than one accent, centred long paragraphs.`]},
+resp:[`Desktop: 12 coloane. Tabletă: 8 coloane, index sus. Telefon: 4 coloane, numere mari rămân dar scad la 64px.`,`Desktop: 12 columns. Tablet: 8 columns, index on top. Phone: 4 columns, numerals stay but shrink to 64px.`]
+};

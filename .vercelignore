@@ -1,0 +1,6 @@
+audit/
+tools/
+prompts/
+node_modules/
+.fonttmp/
+*.zip

@@ -1,0 +1,58 @@
+# Neo-Brutalism — refine
+
+## A. Role and objective
+Act as a senior UX/UI designer, art director and frontend developer. The project already uses the “Neo-Brutalism” style. Context: project type unspecified (state it as an assumption); contexts suited to the style: Portfolio, Landing page, Shop, Education, Blog. Audit and refine it: typography, consistency, spacing, hierarchy, states, motion, responsive behaviour and performance. Keep the identity and base structure and reuse suitable components; do not rewrite what works.
+
+## B. Visual direction
+Thick borders, hard blur-free shadows and flat, almost stubborn colour. The interface feels like stickers pasted onto paper.
+Defining traits: thick borders, offset shadows, flat colour, heavy type, asymmetry, stickers.
+Colour atmosphere: Vivid. Shape language: Sharp. Theme: light.
+Imagery direction: Flat illustrations, black-outlined cut-outs, screenshots in bordered frames; no soft photography or gradients.
+The direction already exists: strengthen it through consistency and finesse, not through new decorative elements.
+
+## C. Design system
+Typography: headings — Space Grotesk (700), fallback system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; body — Space Mono (400), fallback ui-monospace, "SF Mono", Menlo, Consolas, monospace.
+Scale: base 17px, ratio 1.333 → h1 53.7px (fluid, using clamp()), h2 40.3px, h3 30.2px, h4 22.7px, body 17px, small 12.8px. Heavy grotesque (700) for 56–96px headings, monospace for labels and body; short uppercase for buttons.
+Palette (HEX): Background #FFF4E0 · Surface #FFFFFF · Text #111111 · Accent #FF5C39 · Accent 2 #3D5AFE · Muted text #6B6455.
+Contrast: text on background 17.3:1; text on surface 18.9:1; accent on background 2.8:1 (use the accent only for large or UI elements at 3:1 minimum, not for small text).
+Cream ground, pure black text, one orange-red and one electric-blue accent; every card carries exactly one flat fill.
+Spacing: unit 8px (multiples); density: medium.
+Shapes and borders: radius 0; border 3px solid #111111; shadow 6px 6px 0 #111111.
+Texture: No textures; flat paper, optional faint dot grid.
+Core components: Sticker button, Offset card, Tab bar, Accordion, Marquee.
+CSS tokens: --bg: #FFF4E0; --surface: #FFFFFF; --text: #111111; --accent: #FF5C39; --accent-2: #3D5AFE; --muted: #6B6455.
+Compare the current values with the tokens below, report deviations and fix them; merge near-identical values into one token.
+
+## D. Layout and visual architecture
+Composition: First screen is an asymmetric band: oversized headline left, a sticker rotated 4° right, a marquee clipped at the bottom edge.
+Navigation: Top bar with thick borders and pill links with offset shadow; on phones a full-screen menu with oversized buttons.
+Grid: 12 columns, 24px gutters, blocks deliberately breaking the grid.
+Arrangement: Split.
+Do not move the base structure (The essential pages inferred from the requirements). Adjust visual order, alignment, vertical rhythm and density; remove sections that repeat the same solution.
+Reading order and DOM order stay logical regardless of visual placement.
+
+## E. Interactivity
+Motion intensity: BALANCED. Use motion for feedback, hierarchy and state transitions; at most one continuous effect per screen, with a stop control.
+Interactivity level: MEDIUM. Include the style's signature interactions in the main zones and micro-feedback on controls.
+Motion language: Short springy moves (140ms, slight overshoot); continuous marquee that pauses on hover.
+Signature interactions: Sticker buttons that press flat; a price toggle with a sliding block; accordions whose border thickens when open.
+Motion tokens: default duration 140ms, easing cubic-bezier(.3,1.4,.5,1).
+States: hover: shadow shortens and element shifts 2px; active: element presses flat (shadow 0)
+For each interaction describe the element, trigger (hover, focus, click, drag, scroll), outcome, duration and easing where relevant.
+Under prefers-reduced-motion or with animations switched off, replace motion with a static equivalent (colour change, outline, final position) and keep every control functional. Every hover-based interaction has a touch and keyboard equivalent; every gesture (swipe, drag) has an explicit control.
+Inventory existing interactions, complete missing states (focus, active, disabled, error) and unify durations and easings; remove motion that serves no purpose.
+
+## F. Responsive behaviour
+Device behaviour: Desktop: two asymmetric columns. Tablet: headline moves above, sticker stays overlapping. Phone: one column, shadows reduced to 4px, single-row marquee.
+Checkpoints: 360 / 375 px (phone), 768 px (tablet), 1280 px (desktop), 1920 px (large screen). Touch targets of at least 44px, no accidental horizontal scroll, at least 16px text on phones.
+Fix problematic breakpoints without changing the overall structure.
+
+## G. Negative rules
+Style-specific: Gradients, blur, soft shadows, large radii, pastel colours, hairline icons.
+Do not add components that dilute the style or hurt legibility; no generic stock images, visible lorem ipsum or invented data presented as real; leave no truncated text, elements that look interactive but do nothing, or accidental horizontal scrolling.
+Do not change the visual identity, routes or data structure.
+
+## H. Implementation and verification
+Begin with a list of issues ordered by severity, then apply small, verifiable changes; do not change architecture, routes or logic. Accessibility: at least 4.5:1 contrast, visible focus, 44px targets, prefers-reduced-motion. Performance: measure before and after (image size, layout shift, JavaScript). Verification: repeat browser tests at 360, 375, 768, 1280 and 1920 px and report what improved, what remains and what you chose not to touch.
+Technology: choose the simplest solution suited to the project.
+Style-specific acceptance criterion: Sticker buttons that press flat; a price toggle with a sliding block; accordions whose border thickens when open. Verify that it really works with mouse, touch and keyboard and that it has a reduced-motion equivalent.
